@@ -1,0 +1,373 @@
+====================================================
+GSE328363 - CONFLICTING SAMPLES SUMMARY
+====================================================
+
+Samples examined:
+2-1, 2-2, 2-3, 2-4, 4-1, 4-2, 4-3, 4-4
+
+----------------------------------------------------
+BIOLOGICAL SAMPLE: 2-1 
+----------------------------------------------------
+
+Number of cells: 2243 
+
+Genotype:
+
+Wac+/-     WT 
+   422   1821 
+
+Sex:
+
+   F    M 
+1821  422 
+
+Tissue:
+
+CTX-HC 
+  2243 
+
+Timepoint:
+
+ P14 
+2243 
+
+InternalMultiplex_Group:
+
+                2 2 (but w. 4 hash) 
+              422              1821 
+
+Used_Hash:
+
+#1_CMO(covalent)_ACCCACCAGTAAGAC 
+                            2243 
+
+File:
+
+GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+                                      2243 
+
+----------------------------------------------------
+BIOLOGICAL SAMPLE: 2-2 
+----------------------------------------------------
+
+Number of cells: 959 
+
+Genotype:
+
+Wac+/-     WT 
+   484    475 
+
+Sex:
+
+  F   M 
+484 475 
+
+Tissue:
+
+CTX-HC 
+   959 
+
+Timepoint:
+
+P14 
+959 
+
+InternalMultiplex_Group:
+
+                2 2 (but w. 4 hash) 
+              484               475 
+
+Used_Hash:
+
+#2_CMO(covalent)_GGTCGAGAGCATTCA 
+                             959 
+
+File:
+
+GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+                                       959 
+
+----------------------------------------------------
+BIOLOGICAL SAMPLE: 2-3 
+----------------------------------------------------
+
+Number of cells: 1936 
+
+Genotype:
+
+Bckdk-/- Kdm6b+/- 
+    1462      474 
+
+Sex:
+
+   M 
+1936 
+
+Tissue:
+
+CTX-HC 
+  1936 
+
+Timepoint:
+
+ P14 
+1936 
+
+InternalMultiplex_Group:
+
+                2 2 (but w. 4 hash) 
+              474              1462 
+
+Used_Hash:
+
+#3_CMO(covalent)_CTTGCCGCATGTCAT 
+                            1936 
+
+File:
+
+GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+                                      1936 
+
+----------------------------------------------------
+BIOLOGICAL SAMPLE: 2-4 
+----------------------------------------------------
+
+Number of cells: 1742 
+
+Genotype:
+
+Kdm6b+/- Setd5+/- 
+     716     1026 
+
+Sex:
+
+   F 
+1742 
+
+Tissue:
+
+CTX-HC 
+  1742 
+
+Timepoint:
+
+ P14 
+1742 
+
+InternalMultiplex_Group:
+
+                2 2 (but w. 4 hash) 
+              716              1026 
+
+Used_Hash:
+
+#4_CMO(covalent)_AAAGCATTCTTCACG 
+                            1742 
+
+File:
+
+GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+                                      1742 
+
+----------------------------------------------------
+BIOLOGICAL SAMPLE: 4-1 
+----------------------------------------------------
+
+Number of cells: 1969 
+
+Genotype:
+
+Cul3+/-      WT 
+    500    1469 
+
+Sex:
+
+   F    M 
+1469  500 
+
+Tissue:
+
+CTX-HC 
+  1969 
+
+Timepoint:
+
+ P14 
+1969 
+
+InternalMultiplex_Group:
+
+                4 4 (but w. 4 hash) 
+              500              1469 
+
+Used_Hash:
+
+#1_CMO(covalent)_ACCCACCAGTAAGAC 
+                            1969 
+
+File:
+
+GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+                                      1969 
+
+----------------------------------------------------
+BIOLOGICAL SAMPLE: 4-2 
+----------------------------------------------------
+
+Number of cells: 1807 
+
+Genotype:
+
+Bckdk-/-  Cul3+/- 
+    1191      616 
+
+Sex:
+
+   F 
+1807 
+
+Tissue:
+
+CTX-HC 
+  1807 
+
+Timepoint:
+
+ P14 
+1807 
+
+InternalMultiplex_Group:
+
+                4 4 (but w. 4 hash) 
+              616              1191 
+
+Used_Hash:
+
+#2_CMO(covalent)_GGTCGAGAGCATTCA 
+                            1807 
+
+File:
+
+GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+                                      1807 
+
+----------------------------------------------------
+BIOLOGICAL SAMPLE: 4-3 
+----------------------------------------------------
+
+Number of cells: 1438 
+
+Genotype:
+
+ Kdm6b+/- Ptchd1-/y 
+      477       961 
+
+Sex:
+
+   M 
+1438 
+
+Tissue:
+
+CTX-HC 
+  1438 
+
+Timepoint:
+
+ P14 
+1438 
+
+InternalMultiplex_Group:
+
+                4 4 (but w. 4 hash) 
+              477               961 
+
+Used_Hash:
+
+#3_CMO(covalent)_CTTGCCGCATGTCAT 
+                            1438 
+
+File:
+
+GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+                                      1438 
+
+----------------------------------------------------
+BIOLOGICAL SAMPLE: 4-4 
+----------------------------------------------------
+
+Number of cells: 2447 
+
+Genotype:
+
+Kdm6b+/- Setd5+/- 
+     701     1746 
+
+Sex:
+
+   F    M 
+ 701 1746 
+
+Tissue:
+
+CTX-HC 
+  2447 
+
+Timepoint:
+
+ P14 
+2447 
+
+InternalMultiplex_Group:
+
+                4 4 (but w. 4 hash) 
+              701              1746 
+
+Used_Hash:
+
+#4_CMO(covalent)_AAAGCATTCTTCACG 
+                            2447 
+
+File:
+
+GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+                                      2447 
+
+====================================================
+UNIQUE METADATA COMBINATIONS
+====================================================
+
+ InternalSample_name  genotype sex tissue timepoint InternalMultiplex_Group
+                 2-1        WT   F CTX-HC       P14       2 (but w. 4 hash)
+                 2-1    Wac+/-   M CTX-HC       P14                       2
+                 2-2        WT   M CTX-HC       P14       2 (but w. 4 hash)
+                 2-2    Wac+/-   F CTX-HC       P14                       2
+                 2-3  Bckdk-/-   M CTX-HC       P14       2 (but w. 4 hash)
+                 2-3  Kdm6b+/-   M CTX-HC       P14                       2
+                 2-4  Kdm6b+/-   F CTX-HC       P14                       2
+                 2-4  Setd5+/-   F CTX-HC       P14       2 (but w. 4 hash)
+                 4-1   Cul3+/-   M CTX-HC       P14                       4
+                 4-1        WT   F CTX-HC       P14       4 (but w. 4 hash)
+                 4-2  Bckdk-/-   F CTX-HC       P14       4 (but w. 4 hash)
+                 4-2   Cul3+/-   F CTX-HC       P14                       4
+                 4-3  Kdm6b+/-   M CTX-HC       P14                       4
+                 4-3 Ptchd1-/y   M CTX-HC       P14       4 (but w. 4 hash)
+                 4-4  Kdm6b+/-   F CTX-HC       P14                       4
+                 4-4  Setd5+/-   M CTX-HC       P14       4 (but w. 4 hash)
+                        Used_Hash                                       file
+ #1_CMO(covalent)_ACCCACCAGTAAGAC GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #1_CMO(covalent)_ACCCACCAGTAAGAC GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #2_CMO(covalent)_GGTCGAGAGCATTCA GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #2_CMO(covalent)_GGTCGAGAGCATTCA GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #3_CMO(covalent)_CTTGCCGCATGTCAT GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #3_CMO(covalent)_CTTGCCGCATGTCAT GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #4_CMO(covalent)_AAAGCATTCTTCACG GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #4_CMO(covalent)_AAAGCATTCTTCACG GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #1_CMO(covalent)_ACCCACCAGTAAGAC GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #1_CMO(covalent)_ACCCACCAGTAAGAC GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #2_CMO(covalent)_GGTCGAGAGCATTCA GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #2_CMO(covalent)_GGTCGAGAGCATTCA GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #3_CMO(covalent)_CTTGCCGCATGTCAT GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #3_CMO(covalent)_CTTGCCGCATGTCAT GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #4_CMO(covalent)_AAAGCATTCTTCACG GSE328363_cx_p14_diet_seurat_RNA_assay.rds
+ #4_CMO(covalent)_AAAGCATTCTTCACG GSE328363_cx_p14_diet_seurat_RNA_assay.rds

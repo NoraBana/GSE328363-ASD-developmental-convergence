@@ -1,0 +1,83 @@
+tissue	timepoint	cell_type	direction	n_convergent_genes
+CTX-HC	P14	Astrocytes	up	2
+CTX-HC	P14	CA1-Subiculum PN	down	1
+CTX-HC	P14	Claustrum	up	1
+CTX-HC	P14	Hippocampus	down	1
+CTX-HC	P14	Hippocampus	up	3
+CTX-HC	P14	Int Pvalb	up	1
+CTX-HC	P14	Int Sst	up	1
+CTX-HC	P14	Layer II/III	down	26
+CTX-HC	P14	Layer II/III	up	27
+CTX-HC	P14	Layer IV	down	6
+CTX-HC	P14	Layer IV	up	5
+CTX-HC	P14	Layer V	down	1
+CTX-HC	P14	Layer V	up	5
+CTX-HC	P14	Layer V/VI ET	down	6
+CTX-HC	P14	Layer V/VI ET	up	13
+CTX-HC	P14	Layer V/VI NP	down	4
+CTX-HC	P14	Layer V/VI NP	up	4
+CTX-HC	P14	Layer VI	down	9
+CTX-HC	P14	Layer VI	up	13
+CTX-HC	P14	Layer VI CThPN	down	2
+CTX-HC	P14	Layer VI CThPN	up	15
+CTX-HC	P14	OPCs	up	1
+CTX-HC	P14	Oligo post-mitotic	up	1
+CTX-HC	P14	Vend	up	9
+CTX-HC	P4	Astrocytes (immature)	down	50
+CTX-HC	P4	Astrocytes (immature)	up	110
+CTX-HC	P4	CA1-Subiculum PN	down	17
+CTX-HC	P4	CA1-Subiculum PN	up	3
+CTX-HC	P4	Ependyma	down	15
+CTX-HC	P4	Ependyma	up	7
+CTX-HC	P4	Ganglionic eminences	down	1
+CTX-HC	P4	Ganglionic eminences	up	5
+CTX-HC	P4	Hippocampus	down	27
+CTX-HC	P4	Hippocampus	up	16
+CTX-HC	P4	Int CGE (Vip)	down	10
+CTX-HC	P4	Int CGE (Vip)	up	11
+CTX-HC	P4	Int MGE (Pvalb)	down	56
+CTX-HC	P4	Int MGE (Pvalb)	up	36
+CTX-HC	P4	Int MGE (Sst)	down	40
+CTX-HC	P4	Int MGE (Sst)	up	25
+CTX-HC	P4	Layer I (Cajal-Retzius)	up	1
+CTX-HC	P4	Layer II/IV	down	413
+CTX-HC	P4	Layer II/IV	up	184
+CTX-HC	P4	Layer V/VI CThPN	down	112
+CTX-HC	P4	Layer V/VI CThPN	up	58
+CTX-HC	P4	Layer V/VI DLCPN	down	160
+CTX-HC	P4	Layer V/VI DLCPN	up	62
+CTX-HC	P4	Layer V/VI NP	down	117
+CTX-HC	P4	Layer V/VI NP	up	64
+CTX-HC	P4	Microglia	up	13
+CTX-HC	P4	OPCs	down	26
+CTX-HC	P4	OPCs	up	13
+CTX-HC	P4	Oligo pre-myelinated	up	1
+CTX-HC	P4	VLMC	down	3
+CTX-HC	P4	VLMC	up	9
+CTX-HC	P4	Vend	down	10
+CTX-HC	P4	Vend	up	1
+Cerebellum	P4	Astrocytes	down	2
+Cerebellum	P4	Choroid Plexus	down	93
+Cerebellum	P4	Choroid Plexus	up	2
+Cerebellum	P4	Endothelial cells_stalk	up	10
+Cerebellum	P4	Ependymal cells	up	1
+Cerebellum	P4	Golgi cells	down	2
+Cerebellum	P4	Golgi cells	up	2
+Cerebellum	P4	Granule cells	down	2
+Cerebellum	P4	MLI	down	10
+Cerebellum	P4	MLI	up	1
+Cerebellum	P4	Myelin-forming OPCs	down	8
+Cerebellum	P4	PLI	down	1
+Forebrain	E14.5	Cortical Plate	down	75
+Forebrain	E14.5	Cortical Plate	up	23
+Forebrain	E14.5	Cortical hem	down	5
+Forebrain	E14.5	Cortical hem	up	16
+Forebrain	E14.5	Ganglionic eminences	down	2
+Forebrain	E14.5	Ganglionic eminences	up	1
+Forebrain	E14.5	RG	down	35
+Forebrain	E14.5	RG	up	7
+Forebrain	E14.5	SVZ (migrating)	down	24
+Forebrain	E14.5	SVZ (migrating)	up	7
+Forebrain	E14.5	SVZ (proliferating)	down	3
+Forebrain	E14.5	int Progenitors	down	5
+Forebrain	E14.5	int Progenitors	up	2

@@ -1,0 +1,1158 @@
+gene	max_n_models	directions	models	n_contexts	contexts
+Brinp2	9	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Negr1	8	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Ependyma | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; Forebrain | E14.5 | Cortical Plate | up
+Actr3b	7	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Arhgap44	7	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Astn2	7	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	5	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | OPCs | down ; Cerebellum | P4 | Choroid Plexus | down
+Atp2c1	7	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Camk2a	7	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Car10	7	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	5	CTX-HC | P14 | Layer IV | down ; CTX-HC | P14 | Layer VI | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Col23a1	7	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Setd5+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Csmd1	7	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	8	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | OPCs | down ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical hem | down
+Gabra1	7	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-,Wac+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Kcnip4	7	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	8	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Int CGE (Vip) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | Microglia | up ; CTX-HC | P4 | OPCs | down ; CTX-HC | P4 | VLMC | up
+Lncpint	7	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Pde8b	7	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Pld5	7	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Prr16	7	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+AC149090.1	6	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	9	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int CGE (Vip) | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Camk1d	6	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-,Trip12+/-,Usp7+/-,Wac+/-	15	CTX-HC | P14 | Astrocytes | up ; CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P14 | OPCs | up ; CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int CGE (Vip) | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | OPCs | down ; CTX-HC | P4 | Vend | down
+Cdh12	6	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	5	CTX-HC | P14 | Layer VI CThPN | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Cntnap2	6	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Wac+/-	6	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Myelin-forming OPCs | down
+Dlgap2	6	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	5	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Gm15155	6	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Gm20713	6	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Gm3764	6	up	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Gpc5	6	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | OPCs | down ; Cerebellum | P4 | Choroid Plexus | down
+Il1rapl1	6	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	7	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Kctd16	6	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Layer II/IV | down
+L3mbtl3	6	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Mlip	6	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Mpp6	6	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | Cortical Plate | down
+Myrip	6	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nrp1	6	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | Cortical Plate | down
+Ntm	6	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Setd5+/-,Trip12+/-,Wac+/-	8	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Ganglionic eminences | up ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | OPCs | down ; Cerebellum | P4 | Choroid Plexus | down
+Rorb	6	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rtn1	6	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	11	CTX-HC | P14 | Claustrum | up ; CTX-HC | P14 | Hippocampus | up ; CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer IV | up ; CTX-HC | P14 | Layer V | up ; CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P14 | Layer V/VI NP | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up
+Tuba1a	6	up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	7	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Tubb5	6	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	11	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up ; CTX-HC | P4 | OPCs | up
+Vav3	6	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Actb	5	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	8	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up ; CTX-HC | P4 | OPCs | up
+Atp2b2	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Atrnl1	5	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+B3galt1	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Brinp3	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Granule cells | down
+Cacna1c	5	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down
+Casp3	5	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up
+Cdkl5	5	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Chgb	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Cmss1	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	10	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int CGE (Vip) | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | OPCs | down
+Cnksr2	5	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	9	CTX-HC | P14 | Vend | up ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | VLMC | up
+Cntn4	5	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	7	CTX-HC | P14 | Layer V/VI NP | down ; CTX-HC | P14 | Layer VI | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Dalrd3	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Dcbld2	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Frmpd4	5	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Setd5+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | MLI | down
+Fstl4	5	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Gabrb1	5	down	Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | down ; Forebrain | E14.5 | Cortical hem | down ; Forebrain | E14.5 | RG | down
+Gabrb2	5	down	Ash1l+/-,Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; Cerebellum | P4 | Choroid Plexus | down
+Galnt18	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Gm15283	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | OPCs | down
+Gm16599	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Setd5+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Gm26917	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	10	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int CGE (Vip) | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | OPCs | down
+Gm34544	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Gm38393	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Gm42418	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	14	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Ependyma | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int CGE (Vip) | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | OPCs | down ; CTX-HC | P4 | VLMC | down ; CTX-HC | P4 | Vend | down
+Gpam	5	down	Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Usp7+/-,Wac+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Gpr158	5	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Hecw2	5	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down
+Hexb	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	5	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Hsp90aa1	5	up	Ash1l+/-,Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | up
+Idh1	5	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ipcef1	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Itga8	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Jarid2	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Kirrel3	5	down	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Lingo2	5	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Setd5+/-,Trip12+/-,Usp7+/-,Wac+/-	5	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | Microglia | up ; Cerebellum | P4 | Choroid Plexus | down
+Mapk10	5	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Mapt	5	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	5	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Mllt3	5	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	4	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Nnat	5	up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	5	CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up ; CTX-HC | P4 | OPCs | up
+Osbp2	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Oxr1	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down
+Pcdh11x	5	down	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Pcsk2	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	4	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Prkcb	5	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | OPCs | down
+Rims2	5	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	8	CTX-HC | P14 | Astrocytes | up ; CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Rora	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) | down ; Forebrain | E14.5 | RG | down
+Rsrc1	5	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rtl4	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | OPCs | down
+Slc38a1	5	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Wac+/-	1	CTX-HC | P4 | Layer II/IV | up
+Sorbs2	5	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	4	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P14 | Layer V/VI ET | down ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down
+Sorcs2	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Sox4	5	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	4	CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | OPCs | up
+St6gal1	5	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Stxbp5l	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	4	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Thsd4	5	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Thsd7a	5	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Thsd7b	5	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | OPCs | down ; Cerebellum | P4 | MLI | down
+Unc5d	5	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | Cortical Plate | down
+Zfp407	5	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+2900026A02Rik	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+4930419G24Rik	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+4930445B16Rik	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+A230006K03Rik	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	5	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | MLI | down
+AY036118	4	down	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	15	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Ependyma | down ; CTX-HC | P4 | Ganglionic eminences | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int CGE (Vip) | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | OPCs | down ; CTX-HC | P4 | VLMC | down ; CTX-HC | P4 | Vend | down
+Actg1	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	8	CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Adcy8	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Add3	4	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Adgrl3	4	down	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Alk	4	down	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Ankrd10	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Anks1b	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	5	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P14 | Vend | up ; CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up
+Antxr2	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+App	4	down	Bckdk-/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Arpp21	4	down,up	Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Microglia | up ; Cerebellum | P4 | Choroid Plexus | down
+Atp13a4	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Atp1b1	4	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P4 | Layer II/IV | down
+Atp2a2	4	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Basp1	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	6	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Brinp1	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down
+C77080	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Ccser1	4	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P14 | Layer IV | up ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int MGE (Pvalb) | down
+Cdc42bpa	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Clmp	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; Forebrain | E14.5 | Cortical Plate | down
+Clu	4	down	Ash1l+/-,Cul3+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma | down
+Cntn5	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	3	CTX-HC | P14 | Layer VI | down ; CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down
+Cntn6	4	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; Cerebellum | P4 | Choroid Plexus | down
+Cntnap5a	4	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Usp7+/-	5	CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | MLI | down
+Cpeb4	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Layer II/IV | down
+Cpne4	4	down	Ash1l+/-,Bckdk-/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Csmd2	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; Cerebellum | P4 | Choroid Plexus | down
+Csmd3	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	4	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Microglia | up ; Cerebellum | P4 | Choroid Plexus | down
+Csnk1e	4	up	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ctnnd2	4	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Ependyma | up ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Dgki	4	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Dync1i1	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Eml5	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Esrrg	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Fam155a	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up
+Fam171a2	4	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Fdps	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up
+Frmd4b	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	5	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up ; Forebrain | E14.5 | SVZ (migrating) | down
+Gabbr2	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Galnt13	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	6	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Gm12709	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm15564	4	down	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Gm31356	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Gm48747	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | down
+Gpcpd1	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gpm6a	4	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Grb14	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gria1	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Grik2	4	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	4	CTX-HC | P4 | VLMC | up ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up ; Forebrain | E14.5 | RG | down
+Grin2a	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	5	CTX-HC | P14 | Layer V/VI NP | up ; CTX-HC | P14 | Vend | up ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Grm1	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down
+Grm5	4	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Setd5+/-,Wac+/-	3	CTX-HC | P14 | Vend | up ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Myelin-forming OPCs | down
+Id2	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Inpp4b	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Jpt1	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	6	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Kcnd2	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	3	CTX-HC | P4 | Int MGE (Pvalb) | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up
+Kcnma1	4	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-,Usp7+/-	5	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Forebrain | E14.5 | Cortical Plate | down
+Kcnq3	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Kcnt1	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Kcnt2	4	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Kif26b	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | up
+Krt12	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Lars2	4	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-	9	CTX-HC | P14 | Int Pvalb | up ; CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Las1l	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Letm2	4	up	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Lrba	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Lrp1b	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P14 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Lrrc4c	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Lrrtm4	4	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | down ; Cerebellum | P4 | Choroid Plexus | down
+Lsamp	4	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Ganglionic eminences | up ; CTX-HC | P4 | Layer V/VI CThPN | down ; Cerebellum | P4 | Choroid Plexus | down
+Luzp2	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer V/VI CThPN | up
+Map7	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Mdga2	4	down	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Mgat5	4	down	Ash1l+/-,Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Myef2	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	5	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Myt1l	4	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down
+Nell1	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Layer II/IV | down
+Neto1	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nfia	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Nkain2	4	down,up	Ash1l+/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | OPCs | up ; Cerebellum | P4 | Choroid Plexus | down
+Nrg1	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Usp7+/-,Wac+/-	7	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up ; Cerebellum | P4 | Myelin-forming OPCs | down ; Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Nrg3	4	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Setd5+/-,Wac+/-	8	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Ependyma | up ; CTX-HC | P4 | Ganglionic eminences | up ; CTX-HC | P4 | VLMC | up ; Cerebellum | P4 | Astrocytes | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Myelin-forming OPCs | down ; Forebrain | E14.5 | Cortical Plate | down
+Nrxn1	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Opcml	4	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | OPCs | down ; Cerebellum | P4 | Choroid Plexus | down
+Oprm1	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Otud7a	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Pantr1	4	up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Peg3	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Phf20l1	4	down	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Pitpnm3	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Plppr4	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Pnpt1	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Sst) | down
+Prex2	4	down	Cul3+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Ptprg	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down
+Ptprt	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Int CGE (Vip) | down ; CTX-HC | P4 | OPCs | down ; Forebrain | E14.5 | Cortical Plate | down
+Ptprz1	4	down,up	Ash1l+/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; Forebrain | E14.5 | Cortical Plate | down
+Rac3	4	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Rack1	4	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Ralyl	4	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; Cerebellum | P4 | Choroid Plexus | down
+Rbfox1	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	8	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | OPCs | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up ; Cerebellum | P4 | Myelin-forming OPCs | down ; Forebrain | E14.5 | Cortical Plate | down
+Rcan2	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rian	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Rims1	4	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	5	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Rngtt	4	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Robo1	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | CA1-Subiculum PN | up ; CTX-HC | P4 | Layer V/VI CThPN | down ; Cerebellum | P4 | Choroid Plexus | down
+Rpl13a	4	up	Ash1l+/-,Bckdk-/-,Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Rpl8	4	up	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Rps4x	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Rps6	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Rps6ka2	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Rtl1	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Runx1t1	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | Cortical Plate | down
+Ryr2	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Sh3gl2	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Sipa1l1	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Slc1a2	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P14 | Oligo post-mitotic | up ; CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | down
+Slc1a3	4	down,up	Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | up
+Slco1c1	4	down	Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Stx16	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Stxbp5	4	down	Bckdk-/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Sv2b	4	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Syn2	4	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Syne1	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | down
+Tenm2	4	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Thrb	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Tmem132b	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; Forebrain | E14.5 | RG | down
+Tnr	4	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | OPCs | down
+Trim9	4	down	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | down
+Tsen2	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Tubb2b	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	6	CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Tubb3	4	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	8	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Ubr3	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Wdr33	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Wdr43	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Zfp804a	4	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | up
+Zranb2	4	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+2610316D01Rik	3	up	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+4930467D21Rik	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+4930590L20Rik	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+4932438A13Rik	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+5330434G04Rik	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+9330159F19Rik	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	4	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+9630028H03Rik	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Aak1	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Abca1	3	down	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Adam22	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Adgrb3	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Wac+/-	3	CTX-HC | P4 | Int MGE (Pvalb) | down ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | RG | down
+Agbl4	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Alcam	3	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Layer V/VI CThPN | up
+Alg5	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Amph	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Angpt1	3	down	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | down
+Ank2	3	down,up	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Ependyma | up ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Ano4	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Ap2a2	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	4	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Apba1	3	down	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Aplp1	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Arhgap15	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Arhgap26	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	4	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Asic2	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Microglia | up
+Astn1	3	down	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Atat1	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Atp1a1	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Atp5k	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Atp5mpl	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Atp6v0c	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	5	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer V | up ; CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P4 | Layer II/IV | down
+Atp9b	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+B230209E15Rik	3	down	Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+BC065397	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Brd9	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+C130071C03Rik	3	down	Bckdk-/-,Cul3+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+C1qtnf4	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Cacna1d	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Cacna1e	3	down,up	Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down
+Cadm2	3	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	3	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Ependyma | up ; Forebrain | E14.5 | Cortical Plate | down
+Cadps2	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P14 | Layer V/VI ET | down ; CTX-HC | P14 | Layer VI CThPN | down ; CTX-HC | P4 | Layer II/IV | down
+Ccdc47	3	down	Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Cck	3	down	Bckdk-/-,Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Cd2ap	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Cdc20b	3	up	Bckdk-/-,Cul3+/-,Trip12+/-	1	Cerebellum | P4 | Ependymal cells | up
+Cdk5r2	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Cdk8	3	down	Bckdk-/-,Cul3+/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Cdkl2	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Chrm3	3	down	Ash1l+/-,Bckdk-/-,Kmt5b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; Cerebellum | P4 | Choroid Plexus | down
+Clstn2	3	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; Forebrain | E14.5 | Cortical Plate | down
+Cntn3	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer V/VI NP | down
+Comt	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Cpt1c	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Cspg5	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Ctnna2	3	down	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Ctnna3	3	down	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Cuedc2	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Dab1	3	down,up	Cul3+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	CTX-HC | P4 | Microglia | up ; Cerebellum | P4 | Choroid Plexus | down
+Dcc	3	down,up	Ash1l+/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | VLMC | up ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Ganglionic eminences | up
+Dctd	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ddost	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Dennd1a	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | Cortical Plate | down
+Diaph2	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Dlg1	3	down	Bckdk-/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down
+Dlgap1	3	down	Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III | down ; Forebrain | E14.5 | Cortical Plate | down
+Dmd	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	6	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Dnah14	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Dock3	3	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Dock5	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Dok6	3	down	Hnrnpu+/-,Kdm6b+/-,Setd5+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Dpp10	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	5	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | Microglia | up ; Forebrain | E14.5 | Cortical Plate | down
+Dpp6	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down
+Dpysl3	3	up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up ; CTX-HC | P4 | OPCs | up
+E530011L22Rik	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Ecrg4	3	down	Ash1l+/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Ependyma | down
+Eef1a1	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	15	CTX-HC | P14 | Hippocampus | up ; CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer IV | up ; CTX-HC | P14 | Layer V | up ; CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up ; CTX-HC | P4 | OPCs | up
+Efr3a	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Emc10	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Emid1	3	down	Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Enox1	3	down	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Epha5	3	down,up	Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P14 | Vend | up ; CTX-HC | P4 | VLMC | up ; Cerebellum | P4 | Choroid Plexus | down
+Epm2a	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Erbb4	3	up	Ash1l+/-,Cul3+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-	4	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Vend | up ; Forebrain | E14.5 | Cortical Plate | up
+Eya4	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Fars2	3	down	Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Fbxl7	3	up	Cul3+/-,Ptchd1-/y,Setd5+/-	1	CTX-HC | P4 | Ependyma | up
+Fbxw7	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Fgf12	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Fgf13	3	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down
+Fgf14	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	5	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | OPCs | down ; Forebrain | E14.5 | Cortical Plate | down
+Fmnl2	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Fndc9	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Frmd4a	3	down	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Gabra4	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | RG | down
+Gabrb3	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gabrg3	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Microglia | up
+Gda	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Glp2r	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gls	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Glt8d1	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Gm10800	3	down	Ash1l+/-,Bckdk-/-,Kdm6b+/-	1	Cerebellum | P4 | Golgi cells | down
+Gm11149	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Gm15577	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm15813	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm16105	3	down	Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm20275	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Gm26871	3	up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-	3	CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up
+Gm27008	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm29237	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm30382	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer V/VI NP | up
+Gm33228	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Gm45159	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm47283	3	down	Ash1l+/-,Kdm6b+/-,Ptchd1-/y	4	CTX-HC | P4 | Int MGE (Pvalb) | down ; Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down ; Forebrain | E14.5 | int Progenitors | down
+Gm9801	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Gnas	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Gnb2	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Gpc6	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gpr37l1	3	down	Cul3+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Grb10	3	up	Bckdk-/-,Hnrnpu+/-,Setd5+/-	1	Forebrain | E14.5 | Cortical hem | up
+Gria2	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	4	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; Cerebellum | P4 | Choroid Plexus | down
+Gria4	3	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	3	CTX-HC | P14 | Layer IV | down ; CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down
+Grid1	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | OPCs | down
+Grid2	3	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	4	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down
+Grik1	3	down	Bckdk-/-,Hnrnpu+/-,Kmt5b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down
+Grik4	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | CA1-Subiculum PN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Grin1	3	down	Bckdk-/-,Cul3+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Grin2b	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Setd5+/-,Trip12+/-,Wac+/-	8	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | VLMC | up ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Myelin-forming OPCs | down
+Grm8	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Gtdc1	3	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; Forebrain | E14.5 | Cortical Plate | down
+Hapln1	3	down	Cul3+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Int CGE (Vip) | down
+Hba-a1	3	down	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Vend | down
+Hcn3	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Hdac9	3	down,up	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; Forebrain | E14.5 | Cortical hem | up
+Hes1	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Hlcs	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Hs3st2	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Hs6st2	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Sst) | down ; Forebrain | E14.5 | Cortical Plate | down
+Hs6st3	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Hspa8	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	6	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up ; CTX-HC | P4 | OPCs | up
+Htra1	3	down	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | down ; Forebrain | E14.5 | RG | down
+Icam5	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Il1rapl2	3	down,up	Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Sst) | down
+Iqgap2	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Kalrn	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; Forebrain | E14.5 | Cortical Plate | down
+Kcnb2	3	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Hippocampus | down ; Cerebellum | P4 | Choroid Plexus | down
+Kcnh1	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Kcnh5	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Kcnh8	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | OPCs | down
+Kcnj3	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Kcnj9	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Kcnn2	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Hippocampus | down
+Kdm2b	3	up	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Lnpk	3	down	Ash1l+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Lrrc7	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	5	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Lrrtm3	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ly6h	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer VI | up
+Lysmd4	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Maco1	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Magt1	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Malat1	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Hippocampus | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Maml2	3	up	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Mapk1	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+March1	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Marcksl1	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Mbd5	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Mef2c	3	down	Ash1l+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Meis2	3	down	Ash1l+/-,Kdm6b+/-,Setd5+/-,Trip12+/-	2	Cerebellum | P4 | MLI | down ; Cerebellum | P4 | PLI | down
+Mfsd4a	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Mia	3	down	Kdm6b+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma | down
+Moxd1	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Msmo1	3	up	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Mt3	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Mtcl1	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Myo18a	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nalcn	3	down	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Ncam2	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; Cerebellum | P4 | Choroid Plexus | down
+Ndrg4	3	down	Bckdk-/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | down
+Nedd4l	3	up	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Nfix	3	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | RG | down
+Ngef	3	down	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Nhsl2	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nlgn1	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; Cerebellum | P4 | Choroid Plexus | down
+Nmt1	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Nptn	3	down	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Nrxn3	3	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Usp7+/-,Wac+/-	6	CTX-HC | P14 | Layer VI | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up ; Cerebellum | P4 | Myelin-forming OPCs | down
+Ntrk3	3	down	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Nup93	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nyap2	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Olfm3	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Pabpc4	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Pafah1b3	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Pcdh9	3	down	Bckdk-/-,Kdm6b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Pcsk1n	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	7	CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Pcsk2os2	3	down	Bckdk-/-,Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Pde10a	3	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	3	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Layer II/IV | up ; Cerebellum | P4 | Choroid Plexus | down
+Pde4b	3	down	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	3	CTX-HC | P14 | Layer V/VI ET | down ; CTX-HC | P4 | CA1-Subiculum PN | down ; Cerebellum | P4 | Choroid Plexus | down
+Pdzrn3	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Pgbd5	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Pigt	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Plcb1	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	5	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | SVZ (migrating) | down ; Forebrain | E14.5 | int Progenitors | down
+Plxdc2	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-	2	CTX-HC | P4 | CA1-Subiculum PN | down ; Forebrain | E14.5 | SVZ (proliferating) | down
+Pou2f2	3	up	Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Pparg	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ppfia2	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	5	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Prmt1	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Prmt8	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Psd3	3	down	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Hippocampus | down
+Pspc1	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Ptbp2	3	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Ptprd	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Setd5+/-,Trip12+/-,Usp7+/-	5	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Layer V/VI NP | down ; CTX-HC | P4 | VLMC | up ; Cerebellum | P4 | MLI | down
+Ptprn	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Ptprn2	3	down	Ash1l+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+R3hdm1	3	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Ralgapa2	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Rasgef1b	3	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down
+Rasgrf2	3	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Rasgrp1	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Rbmx	3	up	Bckdk-/-,Cul3+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Rgs7	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-	4	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Rimbp2	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rmdn1	3	up	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Rnasek	3	down	Bckdk-/-,Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Rnf5	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Robo2	3	up	Cul3+/-,Hnrnpu+/-,Kmt5b+/-,Ptchd1-/y	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | OPCs | up ; Forebrain | E14.5 | RG | up
+Rpgr	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rpl38	3	down	Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Rps21	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Rps29	3	down	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	4	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Rps7	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | up ; Forebrain | E14.5 | Cortical Plate | up
+Rps9	3	up	Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Rufy2	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Sash1	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | down
+Scg3	3	down	Cul3+/-,Kdm6b+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Schip1	3	down	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Scn8a	3	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Sept3	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Sgcd	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | RG | down
+Shank2	3	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Slc12a5	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Slc25a27	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	5	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Slc6a7	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Smpd3	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Snhg11	3	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	7	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Snhg14	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Choroid Plexus | down
+Sorbs2os	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Sorcs3	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Sox11	3	up	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up
+Sox12	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Spock1	3	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | Cortical Plate | down
+Ssbp3	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ssx2ip	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+St8sia4	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+St8sia5	3	down	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Strbp	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Sytl2	3	down	Bckdk-/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Tacc1	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Taf15	3	down	Ash1l+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Taf1d	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Tbr1	3	up	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Tcf25	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Tead1	3	down	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+Tenm1	3	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down
+Tex10	3	down	Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Timm44	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Tmem131l	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Tmem68	3	down	Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Tnfrsf19	3	down	Bckdk-/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Triobp	3	up	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI NP | up
+Trpc3	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Trpc6	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | down
+Ttr	3	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-,Usp7+/-	6	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | OPCs | up ; Cerebellum | P4 | Choroid Plexus | up ; Cerebellum | P4 | Golgi cells | up ; Forebrain | E14.5 | Cortical hem | up
+Tubb2a	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer V | up ; CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P4 | Int MGE (Pvalb) | up
+Ube2e2	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Uchl1	3	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	5	CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Veph1	3	down	Cul3+/-,Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Ganglionic eminences | down
+Wasf1	3	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Xkr4	3	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up
+Zdhhc21	3	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Zfp46	3	down	Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+mt-Atp6	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Ependyma | down ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Vend | down ; Forebrain | E14.5 | SVZ (migrating) | up
+mt-Atp8	3	down	Hnrnpu+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+mt-Co2	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	5	CTX-HC | P4 | Ependyma | down ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Layer I (Cajal-Retzius) | up ; CTX-HC | P4 | Vend | down ; Forebrain | E14.5 | SVZ (migrating) | up
+mt-Co3	3	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Ependyma | down ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Vend | down ; Forebrain | E14.5 | SVZ (migrating) | up
+mt-Nd1	3	down,up	Bckdk-/-,Cul3+/-,Kmt5b+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Vend | down
+mt-Nd3	3	down	Bckdk-/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Vend | down
+1700025G04Rik	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+1700111E14Rik	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+1810013L24Rik	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+2010300C02Rik	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+2600014E21Rik	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+4632427E13Rik	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+4833422C13Rik	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+4921524J17Rik	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+4921539H07Rik	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+4930570G19Rik	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | down
+4930587E11Rik	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+6330403K07Rik	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+8030451A03Rik	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+9130024F11Rik	2	down	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+A230077H06Rik	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | down
+A530058N18Rik	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | down
+A830018L16Rik	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+A830036E02Rik	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+AW554918	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Abca8b	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Abr	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Acly	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Acot7	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Adamtsl1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Adarb2	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Adgrl2	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Adgrv1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Adra1a	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | down
+Adrm1	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Aff4	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ahi1	2	down	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Airn	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Akr1a1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Angptl3	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ank3	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Ankrd26	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ano3	2	down	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Apoe	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Arhgef9	2	down	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Armc9	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Armcx5	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Arpc1a	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Arx	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | up
+Asap1	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Asxl2	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Atp11b	2	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Atp11c	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Atp2b1	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Atp6v1h	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Atp7a	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Atp8a1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Atxn1	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+B230216N24Rik	2	down	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+B230334C09Rik	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+B3galt2	2	down	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN | down
+B4gat1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | up
+B930036N10Rik	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+BC052040	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Bcar3	2	down	Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Bcl11b	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Bcl2	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Bsg	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI CThPN | up
+C030017B01Rik	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+C1ql3	2	down	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Cacna1b	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Cacna2d3	2	down,up	Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P14 | Vend | up ; CTX-HC | P4 | Layer II/IV | down
+Cacnb4	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Cacng4	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Cadm1	2	down	Ash1l+/-,Bckdk-/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus | down ; CTX-HC | P4 | Int MGE (Sst) | down
+Cadps	2	down	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down
+Calm1	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Caln1	2	up	Cul3+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-	2	CTX-HC | P14 | Layer IV | up ; CTX-HC | P4 | Astrocytes (immature) | up
+Camk2d	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Camk2g	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Camk2n1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Camkv	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Cbfa2t2	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ccdc39	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ccn3	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ccsap	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Cct3	2	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Cct7	2	up	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Cd81	2	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | OPCs | up
+Cd9	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature) | up
+Cdh10	2	down	Kdm6b+/-,Setd5+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Cdh11	2	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | Cortical hem | up
+Cdh18	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI | down
+Cdh8	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Cdh9	2	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Cdk4	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Cdk6	2	down	Kdm6b+/-,Setd5+/-	1	Forebrain | E14.5 | SVZ (proliferating) | down
+Cdkal1	2	down	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Cdr1os	2	down	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Hippocampus | down
+Cebpz	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Celf2	2	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | up ; Forebrain | E14.5 | RG | down
+Celf4	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Cenpv	2	up	Bckdk-/-,Hnrnpu+/-	3	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Cep112	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer V/VI NP | down
+Cers6	2	down	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Cfl1	2	up	Bckdk-/-,Trip12+/-	4	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up
+Chd3	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Chd4	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Chrna7	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Cited2	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Cks2	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | up
+Clic6	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Clta	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Cnih3	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Cntnap3	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Cntnap5b	2	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Usp7+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down ; Forebrain | E14.5 | Cortical Plate | down
+Cntnap5c	2	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Col11a1	2	down	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Col19a1	2	down	Bckdk-/-,Setd5+/-	1	CTX-HC | P14 | Layer II/III | down
+Col25a1	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Sst) | down
+Cox4i1	2	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up
+Cox6a1	2	up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | Cortical Plate | up
+Cpe	2	down	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Cpne6	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Crip2	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Crmp1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Csrnp3	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Cttnbp2	2	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P14 | Layer II/III | down ; Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Cwh43	2	down	Bckdk-/-,Wac+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Cyp7b1	2	down	Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+D430041D05Rik	2	down	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-	2	Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Daam2	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Dapk1	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Dbi	2	down	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma | down
+Dclk1	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Dclk2	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Dctn1	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ddah2	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ddhd1	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Ddx5	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Dennd4a	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Dennd5b	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Dgkb	2	down	Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-	4	CTX-HC | P14 | CA1-Subiculum PN | down ; CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Dgkg	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Dkk2	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Dlc1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Dlg2	2	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down
+Dnajc3	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+Dnm1l	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Dock11	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+Dock9	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | OPCs | down
+Dok5	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Dpyd	2	down	Bckdk-/-,Cul3+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | OPCs | down
+Dpysl5	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Draxin	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+Dscam	2	down,up	Cul3+/-,Kdm6b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Microglia | up ; Cerebellum | P4 | Choroid Plexus | down
+Dscaml1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+Dtna	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Ebf1	2	down	Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Ecpas	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Edil3	2	down	Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | CA1-Subiculum PN | down
+Eef2	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Egfem1	2	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Microglia | up ; Forebrain | E14.5 | RG | down
+Ehbp1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Eif4a1	2	up	Bckdk-/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Eipr1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Elavl3	2	up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Elk3	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Elmo1	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | down
+Eno1	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Enpp2	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Epha6	2	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P14 | Layer V/VI ET | down ; CTX-HC | P14 | Vend | up ; CTX-HC | P4 | Layer II/IV | down
+Epha7	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Ephb1	2	down	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Cerebellum | P4 | Choroid Plexus | down
+Erc2	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ergic3	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Etl4	2	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Eya1	2	down	Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | Astrocytes (immature) | down ; Forebrain | E14.5 | RG | down
+Ezh2	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+F3	2	down	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Fabp7	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature) | up
+Faim	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Fam133b	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Fam135b	2	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Fam189a1	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Fam81a	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Fat1	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Fbn2	2	up	Hnrnpu+/-,Trip12+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Fer	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Fhit	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+Fhod3	2	down	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Filip1l	2	down	Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Fkbp8	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Fmn1	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | down
+Focad	2	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	3	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer V/VI NP | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Foxp2	2	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | Cortical Plate | down
+Fras1	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Frmd5	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Fscn1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Ftl1	2	up	Bckdk-/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Fut9	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Fxyd6	2	up	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Gabrg1	2	down,up	Cul3+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Layer II/IV | up
+Galnt17	2	down	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | RG | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Galntl6	2	down,up	Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y	3	CTX-HC | P14 | Vend | up ; CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Choroid Plexus | down
+Gap43	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Gapdh	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Gas7	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gatb	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gbe1	2	down	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Gm11110	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Gm13830	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Gm13883	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm15083	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm16183	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm19410	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm19461	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm20642	2	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Int MGE (Pvalb) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Gm20646	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm20752	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm20754	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia | up
+Gm26512	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Gm26749	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Gm28905	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm32647	2	down	Bckdk-/-,Cul3+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Sst) | down ; Cerebellum | P4 | Golgi cells | down
+Gm37459	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm42303	2	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI NP | down
+Gm4258	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Gm43948	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm45904	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Gm47350	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm48321	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm48742	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+Gm49575	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm5441	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Gm5468	2	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Gmip	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Gpc3	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Gphn	2	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Gpm6b	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Gpr156	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Gpr27	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Gramd1b	2	down	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Grcc10	2	up	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Gria3	2	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer V/VI ET | down ; CTX-HC | P4 | Layer II/IV | down
+Grin3a	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Grm3	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Int CGE (Vip) | up
+Grm7	2	up	Cul3+/-,Kmt5b+/-,Ptchd1-/y	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Ganglionic eminences | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Oligo pre-myelinated | up
+Gtpbp2	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+H2afz	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Hcn1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Hdac8	2	down	Cul3+/-,Kdm6b+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Hectd2os	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Hecw1	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Hivep2	2	down	Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Hmmr	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | up
+Homer1	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P14 | Layer V/VI NP | up
+Hs3st4	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer V/VI NP | down
+Hs3st5	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Hsp90ab1	2	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Int Sst | up ; CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer IV | up ; CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P14 | Layer VI CThPN | up
+Htr1f	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Htr2c	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Igfbp2	2	up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up ; Cerebellum | P4 | Choroid Plexus | up
+Igip	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Igsf11	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Il1rap	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Il34	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ildr2	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ina	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Iqcm	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Iqsec1	2	down	Ash1l+/-,Bckdk-/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Islr2	2	up	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Itgav	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | down
+Itm2b	2	down	Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | down ; CTX-HC | P4 | Ependyma | down
+Itpr1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Jak2	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Jmjd7	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Kcnab1	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Kcnc2	2	down	Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Kcnh7	2	down	Ash1l+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Kcnk2	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Sst) | up
+Kcnk9	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Kcnn3	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+Kcnq5	2	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P14 | Layer IV | down ; CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | Endothelial cells_stalk | up
+Kcnv1	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Kdm4c	2	down	Ash1l+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Khdrbs2	2	up	Bckdk-/-,Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Khdrbs3	2	up	Ash1l+/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Sst) | up
+Kif23	2	up	Cul3+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | up
+Kifap3	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Kit	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int CGE (Vip) | down
+Klf9	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Klhl1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Klhl32	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Kmt2a	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Sst) | down
+Krit1	2	up	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Ksr2	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+L3mbtl4	2	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Layer II/IV | up
+Lama4	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Lancl3	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+Large1	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Larp1	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Lcorl	2	down	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ldb2	2	up	Kdm6b+/-,Setd5+/-	1	CTX-HC | P14 | Layer V/VI ET | up
+Ldha	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Ldlrad4	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Leng9	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Lgi1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Limch1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Lin7a	2	down	Bckdk-/-,Trip12+/-	2	CTX-HC | P14 | Layer IV | down ; CTX-HC | P4 | Layer II/IV | down
+Lncppara	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Lnx1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Lrfn5	2	down,up	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P14 | Vend | up ; CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | MLI | down
+Ltbp1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+Luc7l2	2	down	Cul3+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Macrod2	2	down	Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Macrod2os1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Magi1	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Map1b	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Map4	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Marcks	2	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	5	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | Cortical Plate | up ; Forebrain | E14.5 | SVZ (migrating) | up
+Mbnl2	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Mcrip1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Mctp1	2	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | up ; Forebrain | E14.5 | Cortical Plate | down
+Mcu	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Mdfic	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Mef2a	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Meg3	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Mex3a	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+Mgat4c	2	down	Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-	3	CTX-HC | P14 | Layer V/VI ET | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Mid1	2	down	Cul3+/-,Hnrnpu+/-	1	Forebrain | E14.5 | RG | down
+Mif	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Mios	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Mir99ahg	2	down	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Mirg	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | down
+Mitf	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Mki67	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | up
+Mmd2	2	down	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Mon1a	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Morf4l2	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Mpp7	2	down	Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+Mri1	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Mrps9	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Msi2	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Msra	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Myo16	2	up	Bckdk-/-,Setd5+/-	1	CTX-HC | P14 | Layer II/III | up
+Myt1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Naaladl2	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nasp	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Nav2	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Nav3	2	down	Hnrnpu+/-,Kdm6b+/-,Wac+/-	3	Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | SVZ (migrating) | down
+Nbas	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Nbea	2	down	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nceh1	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ncoa7	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Ndfip1	2	down	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Ndn	2	up	Bckdk-/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Ndrg1	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ndst3	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Hippocampus | down
+Ndufa8	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Nectin3	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Nell2	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Nfe2l1	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nfib	2	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Microglia | up ; Forebrain | E14.5 | RG | down
+Nfkb2	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nhs	2	up	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | int Progenitors | up
+Nkain3	2	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Sst) | down
+Nktr	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Nme7	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nol4	2	down	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Nos1ap	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nova1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Npas2	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Npas3	2	down	Bckdk-/-,Setd5+/-	1	Cerebellum | P4 | Granule cells | down
+Npdc1	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Sst) | up
+Nr1d1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Nr2f1	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Nr2f2	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Nr3c2	2	down,up	Bckdk-/-,Hnrnpu+/-,Setd5+/-	2	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Layer II/IV | down
+Nrcam	2	up	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Ntf3	2	up	Kdm6b+/-,Trip12+/-	1	CTX-HC | P4 | CA1-Subiculum PN | up
+Ntng1	2	down	Bckdk-/-,Ptchd1-/y	1	CTX-HC | P14 | Layer VI | down
+Ntrk2	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Nudt13	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Nwd2	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Nxn	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Nxph1	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Odf2	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Sst) | down
+Osbpl6	2	down	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | Ganglionic eminences | down
+Pak2	2	up	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Pak3	2	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Pak7	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Pam	2	down	Hnrnpu+/-,Setd5+/-	1	Forebrain | E14.5 | RG | down
+Paqr8	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Pax3	2	up	Bckdk-/-,Trip12+/-	1	Cerebellum | P4 | MLI | up
+Pbx3	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Pcbp1	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Pcca	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Pcdh15	2	down,up	Cul3+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; Forebrain | E14.5 | RG | down
+Pcsk5	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Pde7b	2	down	Bckdk-/-,Hnrnpu+/-,Setd5+/-	2	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Layer II/IV | down
+Pebp1	2	up	Bckdk-/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer VI CThPN | up
+Pex5l	2	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-	4	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI CThPN | down
+Pgam1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI | up
+Pgk1	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Pgrmc1	2	up	Bckdk-/-,Trip12+/-	3	CTX-HC | P14 | Layer V/VI ET | up ; CTX-HC | P14 | Layer V/VI NP | up ; CTX-HC | P14 | Layer VI | up
+Phactr2	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Phb2	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Phf20	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Pias2	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Pkp4	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Plcl1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Plppr1	2	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) | up ; Forebrain | E14.5 | Cortical Plate | down
+Podxl2	2	up	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Ppia	2	up	Bckdk-/-,Cul3+/-,Trip12+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer V/VI NP | up
+Ppm1h	2	down	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ppp1r14b	2	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | Cortical Plate | up
+Ppp1r14c	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Prag1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Prdx2	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+Prepl	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Sst) | down
+Prickle1	2	down	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Prkca	2	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III | down ; Forebrain | E14.5 | RG | down
+Prkg1	2	down	Hnrnpu+/-,Setd5+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | Cortical hem | down
+Prune2	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Ptgds	2	down	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | VLMC | down
+Ptn	2	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-,Usp7+/-	3	CTX-HC | P4 | Int CGE (Vip) | up ; Forebrain | E14.5 | Cortical hem | down ; Forebrain | E14.5 | int Progenitors | up
+Ptprk	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Pxdn	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+R3hdm2	2	down	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Rab28	2	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Rab40b	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rai14	2	down	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Rapgef5	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Rarres2	2	down	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma | down
+Rasa2	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Rasgef1a	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rb1	2	down	Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Rbfox3	2	down	Bckdk-/-,Cul3+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI NP | down ; Cerebellum | P4 | Myelin-forming OPCs | down
+Rbm24	2	down	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rcor1	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Reln	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Reps2	2	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | down ; Forebrain | E14.5 | Cortical Plate | down
+Rev1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Rgs20	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | down
+Rgs4	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rgs6	2	down	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Rhoq	2	up	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature) | up
+Ric8b	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Rmst	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rnaseh2a	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Rnf182	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Rp9	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Rpl10	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Rpl10a	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Rpl11	2	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	3	CTX-HC | P4 | Int MGE (Sst) | up ; Forebrain | E14.5 | Cortical Plate | up ; Forebrain | E14.5 | RG | up
+Rpl13	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | up
+Rpl14	2	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	4	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up ; Forebrain | E14.5 | Cortical Plate | up
+Rpl15	2	up	Ash1l+/-,Bckdk-/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Rpl18	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Rpl18a	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Rpl19	2	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P4 | Int MGE (Pvalb) | up
+Rpl29	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Rpl37	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Rpl4	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Rpl7	2	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	3	CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; Forebrain | E14.5 | Cortical Plate | up
+Rpl7a	2	up	Bckdk-/-,Trip12+/-	3	CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Rplp0	2	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up
+Rplp2	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | down
+Rps10	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+Rps16	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Rps27a	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Rps3	2	up	Bckdk-/-,Trip12+/-	5	CTX-HC | P14 | Layer VI CThPN | up ; CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Rps3a1	2	up	Bckdk-/-,Trip12+/-	3	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Rps5	2	up	Bckdk-/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Rps8	2	up	Bckdk-/-,Cul3+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | OPCs | up
+Rpsa	2	up	Bckdk-/-,Trip12+/-	4	CTX-HC | P14 | Hippocampus | up ; CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P14 | Layer VI CThPN | up
+Rrp1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | up
+Ryr3	2	down	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Samd12	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Sap30	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Satb2	2	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Wac+/-	4	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int CGE (Vip) | up ; CTX-HC | P4 | Layer II/IV | up ; Forebrain | E14.5 | Cortical Plate | down
+Scg5	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Scn2a	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Scn3a	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Scn9a	2	up	Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Scube1	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer IV | down
+Sdk1	2	up	Bckdk-/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Sec62	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Selenow	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Sema5a	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Sema6a	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Serinc1	2	up	Bckdk-/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer VI CThPN | up
+Serpinf1	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature) | up
+Serpini1	2	up	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Setbp1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Sf3b1	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Sgcz	2	down	Kdm6b+/-,Kmt5b+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Sgip1	2	down	Bckdk-/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Sh3yl1	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Shc3	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Shtn1	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Sirpa	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Skp1a	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | up
+Slc16a11	2	down	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | down
+Slc24a2	2	down	Bckdk-/-,Setd5+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P14 | Layer V | down
+Slc24a3	2	down	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	3	CTX-HC | P4 | Int MGE (Sst) | down ; CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | RG | down
+Slc24a4	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Slc25a4	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | up
+Slc27a3	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Slc2a13	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | down
+Slc35b2	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Slc35f4	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Slc38a2	2	up	Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Slc3a2	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Slc4a10	2	down	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Slc4a4	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Slc6a1	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Slc6a15	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Slc8a1	2	down	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-	2	Cerebellum | P4 | Choroid Plexus | down ; Forebrain | E14.5 | Cortical Plate | down
+Slc9a9	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Slit2	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Slit3	2	down,up	Bckdk-/-,Cul3+/-,Ptchd1-/y,Usp7+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer II/IV | down ; Forebrain | E14.5 | Cortical hem | up
+Smarca2	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | down
+Smarcd3	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN | up
+Smyd3	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Snap25	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Snca	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Snhg9	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Snrnp70	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Snrpc	2	up	Bckdk-/-,Cul3+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up
+Sntg1	2	down	Bckdk-/-,Trip12+/-	1	Cerebellum | P4 | MLI | down
+Snx13	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Sobp	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating) | down
+Son	2	down	Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Sorl1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Sox2	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature) | up
+Sox6	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV | up
+Sparcl1	2	down	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Spats2l	2	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Speg	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Sphkap	2	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III | down ; CTX-HC | P4 | Layer II/IV | down
+Spink10	2	up	Bckdk-/-,Cul3+/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; Cerebellum | P4 | Golgi cells | up
+Spock3	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Ssbp2	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+St6galnac5	2	up	Cul3+/-,Setd5+/-	1	CTX-HC | P4 | Ganglionic eminences | up
+Stip1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Stk19	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Stmn1	2	up	Bckdk-/-,Cul3+/-,Trip12+/-	4	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer V/VI CThPN | up
+Stmn2	2	up	Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Astrocytes (immature) | up
+Stmn3	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | up
+Stmn4	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | up
+Stox2	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | down
+Stum	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Sulf1	2	up	Hnrnpu+/-,Setd5+/-	1	Forebrain | E14.5 | Cortical hem | up
+Supt20	2	up	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | up
+Syt1	2	down,up	Ash1l+/-,Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P14 | Layer VI | down ; CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Syt13	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Syt16	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Syt4	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Syt5	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Tafa1	2	down,up	Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Astrocytes (immature) | up ; Cerebellum | P4 | MLI | down
+Tafa2	2	down,up	Bckdk-/-,Cul3+/-,Ptchd1-/y,Setd5+/-	3	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | VLMC | up ; Cerebellum | P4 | MLI | down
+Tbc1d30	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Tbl1xr1	2	down	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Tcf4	2	down	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | RG | down ; Forebrain | E14.5 | int Progenitors | down
+Tecr	2	up	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P14 | Layer V | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up
+Telo2	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Tenm3	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Tenm4	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia | up
+Tes	2	up	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV | up
+Tfrc	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Thoc1	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Tia1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | up
+Timmdc1	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Timp4	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Tjp1	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III | down
+Tle4	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Tmcc1	2	up	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Tmeff2	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Tmem108	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Tmem132d	2	down	Bckdk-/-,Cul3+/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV | down ; CTX-HC | P4 | Layer V/VI DLCPN | down ; CTX-HC | P4 | OPCs | down
+Tmem178	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN | down
+Tmem178b	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI CThPN | up
+Tmem200a	2	down	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Tmem50a	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb) | up
+Tmsb4x	2	up	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG | up
+Top2b	2	down	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV | down
+Tpt1	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer V/VI ET | up
+Tra2a	2	up	Bckdk-/-,Hnrnpu+/-	5	CTX-HC | P4 | Astrocytes (immature) | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Trhde	2	down	Bckdk-/-,Trip12+/-,Wac+/-	2	CTX-HC | P14 | Layer II/III | down ; Cerebellum | P4 | Astrocytes | down
+Trim2	2	down	Hnrnpu+/-,Kdm6b+/-	3	Forebrain | E14.5 | Cortical Plate | down ; Forebrain | E14.5 | RG | down ; Forebrain | E14.5 | int Progenitors | down
+Trip12	2	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN | down ; CTX-HC | P4 | Layer V/VI NP | down
+Trpm3	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Trps1	2	down	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer VI | down ; CTX-HC | P4 | Layer V/VI DLCPN | down
+Tsc22d2	2	down	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature) | down
+Tsn	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Tspan6	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Ttc28	2	up	Kdm6b+/-,Wac+/-	1	CTX-HC | P4 | Ependyma | up
+Ttc7b	2	down	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Tubb4b	2	down,up	Bckdk-/-,Ptchd1-/y,Trip12+/-,Wac+/-	2	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P4 | Ependyma | down
+Ubb	2	up	Bckdk-/-,Trip12+/-	11	CTX-HC | P14 | Layer II/III | up ; CTX-HC | P14 | Layer VI | up ; CTX-HC | P4 | CA1-Subiculum PN | up ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Int MGE (Pvalb) | up ; CTX-HC | P4 | Int MGE (Sst) | up ; CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI CThPN | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up ; CTX-HC | P4 | OPCs | up
+Ube3a	2	down	Cul3+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Unc13c	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | OPCs | down
+Unc5c	2	down	Kdm6b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus | down
+Uqcr11	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP | down
+Usp16	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Usp50	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Vat1l	2	up	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem | up
+Vcam1	2	down	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | down
+Vegfa	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Vmn2r85	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Vps13b	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Vps37d	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Vstm2l	2	down	Bckdk-/-,Wac+/-	1	CTX-HC | P4 | Layer II/IV | down
+Vxn	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Wdr17	2	down	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III | down ; Forebrain | E14.5 | RG | down
+Wnt9a	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Wsb1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Wwc1	2	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-	2	CTX-HC | P14 | Layer V/VI ET | up ; Forebrain | E14.5 | RG | down
+Ybx1	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Ydjc	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Ywhaz	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Zbtb20	2	down,up	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	6	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up ; Forebrain | E14.5 | RG | down ; Forebrain | E14.5 | SVZ (migrating) | down ; Forebrain | E14.5 | SVZ (proliferating) | down ; Forebrain | E14.5 | int Progenitors | down
+Zcchc12	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Sst) | up
+Zdhhc14	2	down	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate | down
+Zeb1	2	down,up	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | OPCs | down
+Zfhx4	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | down
+Zfp536	2	up	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature) | up
+Zfp692	2	up	Bckdk-/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI DLCPN | up ; CTX-HC | P4 | Layer V/VI NP | up
+Zfp707	2	up	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV | up
+Zfp846	2	up	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP | up
+Zfp867	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN | up
+Zfpm2	2	down,up	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus | down ; Cerebellum | P4 | Endothelial cells_stalk | up
+Zmat4	2	down	Bckdk-/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P14 | Layer IV | down ; CTX-HC | P14 | Layer VI | down
+Znrf1	2	up	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | up
+Zpbp	2	down	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV | down
+Zswim5	2	up	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV | up ; CTX-HC | P4 | Layer V/VI NP | up
+mt-Cytb	2	down,up	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Ependyma | down ; CTX-HC | P4 | Hippocampus | up ; Forebrain | E14.5 | SVZ (migrating) | up
+mt-Nd2	2	down,up	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Ependyma | down ; CTX-HC | P4 | Hippocampus | up ; CTX-HC | P4 | Vend | down ; Forebrain | E14.5 | SVZ (migrating) | up
+mt-Nd4	2	down,up	Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Ependyma | down ; Forebrain | E14.5 | SVZ (migrating) | up

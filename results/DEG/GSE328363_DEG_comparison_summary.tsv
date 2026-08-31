@@ -1,0 +1,832 @@
+tissue	timepoint	cell_type	genotype	WT_n	mutant_n	n_genes	significant_FDR05	up_FDR05	down_FDR05
+Cerebellum	P4	Golgi cells	Ash1l+/-	3	3	15360	1	0	1
+Cerebellum	P4	Golgi cells	Bckdk-/-	3	3	16218	835	410	425
+Cerebellum	P4	Golgi cells	Cul3+/-	3	3	15119	0	0	0
+Cerebellum	P4	Golgi cells	Hnrnpu+/-	3	3	15277	1	1	0
+Cerebellum	P4	Golgi cells	Kdm6b+/-	3	3	15856	3	1	2
+Cerebellum	P4	Golgi cells	Kmt5b+/-	3	3	15492	0	0	0
+Cerebellum	P4	Golgi cells	Ptchd1-/y	3	3	14915	0	0	0
+Cerebellum	P4	Golgi cells	Setd5+/-	3	3	14643	0	0	0
+Cerebellum	P4	Golgi cells	Trip12+/-	3	3	15712	0	0	0
+Cerebellum	P4	Golgi cells	Usp7+/-	3	3	14664	0	0	0
+Cerebellum	P4	Golgi cells	Wac+/-	3	3	14565	0	0	0
+Cerebellum	P4	MLI	Ash1l+/-	3	3	10447	1	0	1
+Cerebellum	P4	MLI	Bckdk-/-	3	3	11235	65	29	36
+Cerebellum	P4	MLI	Cul3+/-	3	3	9182	0	0	0
+Cerebellum	P4	MLI	Hnrnpu+/-	3	3	10371	0	0	0
+Cerebellum	P4	MLI	Kdm6b+/-	3	3	11054	0	0	0
+Cerebellum	P4	MLI	Kmt5b+/-	3	3	10539	0	0	0
+Cerebellum	P4	MLI	Ptchd1-/y	3	3	9612	0	0	0
+Cerebellum	P4	MLI	Setd5+/-	3	3	9389	10	1	9
+Cerebellum	P4	MLI	Trip12+/-	3	3	11027	11	1	10
+Cerebellum	P4	MLI	Usp7+/-	3	3	9960	1	0	1
+Cerebellum	P4	MLI	Wac+/-	3	3	9656	0	0	0
+Cerebellum	P4	Fibroblasts	Ash1l+/-	3	3	7498	0	0	0
+Cerebellum	P4	Fibroblasts	Bckdk-/-	3	3	8301	115	10	105
+Cerebellum	P4	Fibroblasts	Cul3+/-	3	3	8021	0	0	0
+Cerebellum	P4	Fibroblasts	Hnrnpu+/-	3	3	7845	0	0	0
+Cerebellum	P4	Fibroblasts	Kdm6b+/-	3	3	8059	0	0	0
+Cerebellum	P4	Fibroblasts	Kmt5b+/-	3	3	7193	0	0	0
+Cerebellum	P4	Fibroblasts	Ptchd1-/y	3	3	7013	0	0	0
+Cerebellum	P4	Fibroblasts	Setd5+/-	3	3	6366	0	0	0
+Cerebellum	P4	Fibroblasts	Trip12+/-	3	3	8073	0	0	0
+Cerebellum	P4	Fibroblasts	Usp7+/-	3	3	7069	0	0	0
+Cerebellum	P4	Fibroblasts	Wac+/-	3	3	7017	0	0	0
+Cerebellum	P4	PLI	Ash1l+/-	3	3	7481	1	0	1
+Cerebellum	P4	PLI	Bckdk-/-	3	3	8106	14	9	5
+Cerebellum	P4	PLI	Cul3+/-	3	3	6968	0	0	0
+Cerebellum	P4	PLI	Hnrnpu+/-	3	3	6054	0	0	0
+Cerebellum	P4	PLI	Kdm6b+/-	3	3	8065	2	1	1
+Cerebellum	P4	PLI	Kmt5b+/-	3	3	6547	0	0	0
+Cerebellum	P4	PLI	Ptchd1-/y	3	3	5758	0	0	0
+Cerebellum	P4	PLI	Setd5+/-	3	3	6604	1	0	1
+Cerebellum	P4	PLI	Trip12+/-	3	3	7869	1	0	1
+Cerebellum	P4	PLI	Usp7+/-	3	3	5745	0	0	0
+Cerebellum	P4	PLI	Wac+/-	3	3	5602	0	0	0
+Cerebellum	P4	Bergmann Glia	Ash1l+/-	3	3	11912	0	0	0
+Cerebellum	P4	Bergmann Glia	Bckdk-/-	3	3	12515	459	149	310
+Cerebellum	P4	Bergmann Glia	Cul3+/-	3	3	11964	0	0	0
+Cerebellum	P4	Bergmann Glia	Hnrnpu+/-	3	3	12470	0	0	0
+Cerebellum	P4	Bergmann Glia	Kdm6b+/-	3	3	12812	0	0	0
+Cerebellum	P4	Bergmann Glia	Kmt5b+/-	3	3	12491	0	0	0
+Cerebellum	P4	Bergmann Glia	Ptchd1-/y	3	3	12332	0	0	0
+Cerebellum	P4	Bergmann Glia	Setd5+/-	3	3	12388	0	0	0
+Cerebellum	P4	Bergmann Glia	Trip12+/-	3	3	12486	0	0	0
+Cerebellum	P4	Bergmann Glia	Usp7+/-	3	3	12280	0	0	0
+Cerebellum	P4	Bergmann Glia	Wac+/-	3	3	12063	0	0	0
+Cerebellum	P4	Granule cells	Ash1l+/-	3	3	13646	0	0	0
+Cerebellum	P4	Granule cells	Bckdk-/-	3	3	14113	136	83	53
+Cerebellum	P4	Granule cells	Cul3+/-	3	3	13060	0	0	0
+Cerebellum	P4	Granule cells	Hnrnpu+/-	3	3	13348	1	0	1
+Cerebellum	P4	Granule cells	Kdm6b+/-	3	3	13976	0	0	0
+Cerebellum	P4	Granule cells	Kmt5b+/-	3	3	13757	0	0	0
+Cerebellum	P4	Granule cells	Ptchd1-/y	3	3	13222	0	0	0
+Cerebellum	P4	Granule cells	Setd5+/-	3	3	13223	2	0	2
+Cerebellum	P4	Granule cells	Trip12+/-	3	3	14325	0	0	0
+Cerebellum	P4	Granule cells	Usp7+/-	3	3	13283	0	0	0
+Cerebellum	P4	Granule cells	Wac+/-	3	3	13162	0	0	0
+Cerebellum	P4	Astrocytes	Ash1l+/-	3	3	10031	1	0	1
+Cerebellum	P4	Astrocytes	Bckdk-/-	3	3	11498	416	125	291
+Cerebellum	P4	Astrocytes	Cul3+/-	3	3	10657	0	0	0
+Cerebellum	P4	Astrocytes	Hnrnpu+/-	3	3	10591	0	0	0
+Cerebellum	P4	Astrocytes	Kdm6b+/-	3	3	11248	0	0	0
+Cerebellum	P4	Astrocytes	Kmt5b+/-	3	3	10540	0	0	0
+Cerebellum	P4	Astrocytes	Ptchd1-/y	3	3	9808	0	0	0
+Cerebellum	P4	Astrocytes	Setd5+/-	3	3	10203	0	0	0
+Cerebellum	P4	Astrocytes	Trip12+/-	3	3	11114	0	0	0
+Cerebellum	P4	Astrocytes	Usp7+/-	3	3	10363	0	0	0
+Cerebellum	P4	Astrocytes	Wac+/-	3	3	10416	1	0	1
+Cerebellum	P4	OPCs	Ash1l+/-	3	3	6239	0	0	0
+Cerebellum	P4	OPCs	Bckdk-/-	3	3	8074	2	2	0
+Cerebellum	P4	OPCs	Cul3+/-	3	3	6019	0	0	0
+Cerebellum	P4	OPCs	Hnrnpu+/-	3	3	5682	0	0	0
+Cerebellum	P4	OPCs	Kdm6b+/-	3	3	7555	0	0	0
+Cerebellum	P4	OPCs	Kmt5b+/-	3	3	5794	0	0	0
+Cerebellum	P4	OPCs	Ptchd1-/y	3	3	6039	0	0	0
+Cerebellum	P4	OPCs	Setd5+/-	3	3	5530	0	0	0
+Cerebellum	P4	OPCs	Trip12+/-	3	3	6684	0	0	0
+Cerebellum	P4	OPCs	Usp7+/-	3	3	6269	0	0	0
+Cerebellum	P4	OPCs	Wac+/-	3	3	4960	0	0	0
+Cerebellum	P4	Choroid Plexus	Ash1l+/-	3	3	5109	2	0	2
+Cerebellum	P4	Choroid Plexus	Bckdk-/-	3	3	5327	37	4	33
+Cerebellum	P4	Choroid Plexus	Cul3+/-	3	3	5711	0	0	0
+Cerebellum	P4	Choroid Plexus	Hnrnpu+/-	3	3	5300	7	0	7
+Cerebellum	P4	Choroid Plexus	Kdm6b+/-	3	3	5627	121	4	117
+Cerebellum	P4	Choroid Plexus	Kmt5b+/-	3	3	4965	84	0	84
+Cerebellum	P4	Choroid Plexus	Ptchd1-/y	3	3	5770	0	0	0
+Cerebellum	P4	Choroid Plexus	Setd5+/-	3	3	5287	2	0	2
+Cerebellum	P4	Choroid Plexus	Trip12+/-	3	3	5691	13	1	12
+Cerebellum	P4	Choroid Plexus	Usp7+/-	3	3	4978	0	0	0
+Cerebellum	P4	Choroid Plexus	Wac+/-	3	3	4675	84	0	84
+Cerebellum	P4	Purkinje cells	Ash1l+/-	3	3	7971	0	0	0
+Cerebellum	P4	Purkinje cells	Bckdk-/-	3	3	9612	15	8	7
+Cerebellum	P4	Purkinje cells	Cul3+/-	3	2	6756	0	0	0
+Cerebellum	P4	Purkinje cells	Hnrnpu+/-	3	3	8927	0	0	0
+Cerebellum	P4	Purkinje cells	Kdm6b+/-	3	3	8345	0	0	0
+Cerebellum	P4	Purkinje cells	Kmt5b+/-	3	3	8473	0	0	0
+Cerebellum	P4	Purkinje cells	Ptchd1-/y	3	3	7186	1	1	0
+Cerebellum	P4	Purkinje cells	Setd5+/-	3	3	7971	0	0	0
+Cerebellum	P4	Purkinje cells	Trip12+/-	3	3	8812	0	0	0
+Cerebellum	P4	Purkinje cells	Usp7+/-	3	3	8338	0	0	0
+Cerebellum	P4	Purkinje cells	Wac+/-	3	3	7391	1	1	0
+Cerebellum	P4	Endothelial cells_stalk	Ash1l+/-	3	2	2912	0	0	0
+Cerebellum	P4	Endothelial cells_stalk	Bckdk-/-	3	3	3032	0	0	0
+Cerebellum	P4	Endothelial cells_stalk	Cul3+/-	3	2	1199	0	0	0
+Cerebellum	P4	Endothelial cells_stalk	Hnrnpu+/-	3	3	3150	58	58	0
+Cerebellum	P4	Endothelial cells_stalk	Kdm6b+/-	3	3	2907	20	20	0
+Cerebellum	P4	Endothelial cells_stalk	Kmt5b+/-	3	3	3595	0	0	0
+Cerebellum	P4	Endothelial cells_stalk	Ptchd1-/y	3	3	1736	0	0	0
+Cerebellum	P4	Endothelial cells_stalk	Setd5+/-	3	3	2834	0	0	0
+Cerebellum	P4	Endothelial cells_stalk	Trip12+/-	3	3	2871	0	0	0
+Cerebellum	P4	Endothelial cells_stalk	Usp7+/-	3	3	2906	0	0	0
+Cerebellum	P4	Endothelial cells_stalk	Wac+/-	3	3	2797	0	0	0
+Cerebellum	P4	Microglia	Ash1l+/-	3	3	4294	0	0	0
+Cerebellum	P4	Microglia	Bckdk-/-	3	3	5157	7	7	0
+Cerebellum	P4	Microglia	Cul3+/-	3	3	4838	0	0	0
+Cerebellum	P4	Microglia	Hnrnpu+/-	3	3	5182	0	0	0
+Cerebellum	P4	Microglia	Kdm6b+/-	3	3	4978	0	0	0
+Cerebellum	P4	Microglia	Kmt5b+/-	3	3	3881	0	0	0
+Cerebellum	P4	Microglia	Ptchd1-/y	3	3	3811	0	0	0
+Cerebellum	P4	Microglia	Setd5+/-	3	3	4311	0	0	0
+Cerebellum	P4	Microglia	Trip12+/-	3	3	4457	0	0	0
+Cerebellum	P4	Microglia	Usp7+/-	3	2	3912	0	0	0
+Cerebellum	P4	Microglia	Wac+/-	3	3	3673	0	0	0
+Cerebellum	P4	Ependymal cells	Ash1l+/-	2	3	4302	0	0	0
+Cerebellum	P4	Ependymal cells	Bckdk-/-	2	3	5897	7	6	1
+Cerebellum	P4	Ependymal cells	Cul3+/-	2	3	5243	9	9	0
+Cerebellum	P4	Ependymal cells	Hnrnpu+/-	2	3	5142	0	0	0
+Cerebellum	P4	Ependymal cells	Kdm6b+/-	2	3	5449	0	0	0
+Cerebellum	P4	Ependymal cells	Kmt5b+/-	2	2	3810	0	0	0
+Cerebellum	P4	Ependymal cells	Ptchd1-/y	2	3	4721	0	0	0
+Cerebellum	P4	Ependymal cells	Setd5+/-	2	3	4483	0	0	0
+Cerebellum	P4	Ependymal cells	Trip12+/-	2	3	6048	1	1	0
+Cerebellum	P4	Ependymal cells	Usp7+/-	2	3	4601	0	0	0
+Cerebellum	P4	Ependymal cells	Wac+/-	2	3	3347	0	0	0
+Cerebellum	P4	Myelin-forming OPCs	Ash1l+/-	3	3	9675	0	0	0
+Cerebellum	P4	Myelin-forming OPCs	Bckdk-/-	3	3	9733	79	17	62
+Cerebellum	P4	Myelin-forming OPCs	Cul3+/-	3	3	8516	5	0	5
+Cerebellum	P4	Myelin-forming OPCs	Hnrnpu+/-	3	3	9021	0	0	0
+Cerebellum	P4	Myelin-forming OPCs	Kdm6b+/-	3	3	9735	0	0	0
+Cerebellum	P4	Myelin-forming OPCs	Kmt5b+/-	3	3	9679	0	0	0
+Cerebellum	P4	Myelin-forming OPCs	Ptchd1-/y	3	3	8974	0	0	0
+Cerebellum	P4	Myelin-forming OPCs	Setd5+/-	3	3	8704	7	0	7
+Cerebellum	P4	Myelin-forming OPCs	Trip12+/-	3	3	9345	1	0	1
+Cerebellum	P4	Myelin-forming OPCs	Usp7+/-	3	3	8912	1	1	0
+Cerebellum	P4	Myelin-forming OPCs	Wac+/-	3	3	8440	0	0	0
+Cerebellum	P4	Pericytes	Ash1l+/-	3	3	1199	0	0	0
+Cerebellum	P4	Pericytes	Bckdk-/-	3	3	1231	2	2	0
+Cerebellum	P4	Pericytes	Cul3+/-	3	3	942	0	0	0
+Cerebellum	P4	Pericytes	Hnrnpu+/-	3	3	742	0	0	0
+Cerebellum	P4	Pericytes	Kdm6b+/-	3	3	1695	0	0	0
+Cerebellum	P4	Pericytes	Kmt5b+/-	3	2	1309	0	0	0
+Cerebellum	P4	Pericytes	Ptchd1-/y	3	3	1103	13	13	0
+Cerebellum	P4	Pericytes	Setd5+/-	3	3	1498	0	0	0
+Cerebellum	P4	Pericytes	Trip12+/-	3	3	1014	0	0	0
+Cerebellum	P4	Pericytes	Usp7+/-	3	3	847	0	0	0
+Cerebellum	P4	Pericytes	Wac+/-	3	3	1078	0	0	0
+Cerebellum	P4	UBC	Ash1l+/-	2	3	1146	0	0	0
+Cerebellum	P4	UBC	Bckdk-/-	2	3	1744	1	1	0
+Cerebellum	P4	UBC	Cul3+/-	2	3	1879	0	0	0
+Cerebellum	P4	UBC	Hnrnpu+/-	2	3	1806	0	0	0
+Cerebellum	P4	UBC	Kdm6b+/-	2	3	1429	0	0	0
+Cerebellum	P4	UBC	Kmt5b+/-	2	3	1179	0	0	0
+Cerebellum	P4	UBC	Ptchd1-/y	2	3	847	0	0	0
+Cerebellum	P4	UBC	Setd5+/-	2	2	1161	0	0	0
+Cerebellum	P4	UBC	Trip12+/-	2	3	1869	0	0	0
+Cerebellum	P4	UBC	Usp7+/-	2	3	2510	0	0	0
+Cerebellum	P4	UBC	Wac+/-	2	3	1005	0	0	0
+Forebrain	E14.5	RG	Ash1l+/-	6	6	13893	0	0	0
+Forebrain	E14.5	RG	Bckdk-/-	6	6	13797	0	0	0
+Forebrain	E14.5	RG	Cul3+/-	6	7	14854	4	2	2
+Forebrain	E14.5	RG	Hnrnpu+/-	6	6	14694	133	37	96
+Forebrain	E14.5	RG	Kdm6b+/-	6	7	15031	109	35	74
+Forebrain	E14.5	RG	Kmt5b+/-	6	6	14717	1	1	0
+Forebrain	E14.5	RG	Ptchd1-/y	6	3	13714	2	0	2
+Forebrain	E14.5	RG	Setd5+/-	6	6	14338	6	0	6
+Forebrain	E14.5	RG	Trip12+/-	6	7	14454	0	0	0
+Forebrain	E14.5	RG	Usp7+/-	6	6	13939	2	0	2
+Forebrain	E14.5	RG	Wac+/-	6	6	14369	0	0	0
+Forebrain	E14.5	Interneurons MGE	Ash1l+/-	6	6	12167	0	0	0
+Forebrain	E14.5	Interneurons MGE	Bckdk-/-	6	6	11083	0	0	0
+Forebrain	E14.5	Interneurons MGE	Cul3+/-	6	7	12770	0	0	0
+Forebrain	E14.5	Interneurons MGE	Hnrnpu+/-	6	6	11592	2	0	2
+Forebrain	E14.5	Interneurons MGE	Kdm6b+/-	6	7	11849	0	0	0
+Forebrain	E14.5	Interneurons MGE	Kmt5b+/-	6	6	11382	1	0	1
+Forebrain	E14.5	Interneurons MGE	Ptchd1-/y	6	3	11818	2	0	2
+Forebrain	E14.5	Interneurons MGE	Setd5+/-	6	6	10880	1	0	1
+Forebrain	E14.5	Interneurons MGE	Trip12+/-	6	7	12456	0	0	0
+Forebrain	E14.5	Interneurons MGE	Usp7+/-	6	6	11934	16	12	4
+Forebrain	E14.5	Interneurons MGE	Wac+/-	6	6	13042	1	1	0
+Forebrain	E14.5	int Progenitors	Ash1l+/-	6	6	10706	1	0	1
+Forebrain	E14.5	int Progenitors	Bckdk-/-	6	6	10462	0	0	0
+Forebrain	E14.5	int Progenitors	Cul3+/-	6	7	11272	0	0	0
+Forebrain	E14.5	int Progenitors	Hnrnpu+/-	6	6	11192	18	5	13
+Forebrain	E14.5	int Progenitors	Kdm6b+/-	6	7	11409	26	11	15
+Forebrain	E14.5	int Progenitors	Kmt5b+/-	6	6	11307	0	0	0
+Forebrain	E14.5	int Progenitors	Ptchd1-/y	6	3	10151	1	0	1
+Forebrain	E14.5	int Progenitors	Setd5+/-	6	6	10950	0	0	0
+Forebrain	E14.5	int Progenitors	Trip12+/-	6	7	11358	0	0	0
+Forebrain	E14.5	int Progenitors	Usp7+/-	6	6	10531	1	1	0
+Forebrain	E14.5	int Progenitors	Wac+/-	6	6	11179	0	0	0
+Forebrain	E14.5	Ganglionic eminences	Ash1l+/-	6	6	11663	2	2	0
+Forebrain	E14.5	Ganglionic eminences	Bckdk-/-	6	6	10624	0	0	0
+Forebrain	E14.5	Ganglionic eminences	Cul3+/-	6	7	12292	1	0	1
+Forebrain	E14.5	Ganglionic eminences	Hnrnpu+/-	6	6	11624	16	1	15
+Forebrain	E14.5	Ganglionic eminences	Kdm6b+/-	6	7	11901	6	2	4
+Forebrain	E14.5	Ganglionic eminences	Kmt5b+/-	6	6	10455	1	0	1
+Forebrain	E14.5	Ganglionic eminences	Ptchd1-/y	6	3	11229	4	0	4
+Forebrain	E14.5	Ganglionic eminences	Setd5+/-	6	6	10577	0	0	0
+Forebrain	E14.5	Ganglionic eminences	Trip12+/-	6	7	11794	0	0	0
+Forebrain	E14.5	Ganglionic eminences	Usp7+/-	6	6	11524	0	0	0
+Forebrain	E14.5	Ganglionic eminences	Wac+/-	6	6	12462	3	3	0
+Forebrain	E14.5	Cortical Plate	Ash1l+/-	6	6	15938	5	3	2
+Forebrain	E14.5	Cortical Plate	Bckdk-/-	6	6	15490	1	0	1
+Forebrain	E14.5	Cortical Plate	Cul3+/-	6	7	15968	0	0	0
+Forebrain	E14.5	Cortical Plate	Hnrnpu+/-	6	6	15596	272	96	176
+Forebrain	E14.5	Cortical Plate	Kdm6b+/-	6	7	15717	235	100	135
+Forebrain	E14.5	Cortical Plate	Kmt5b+/-	6	6	16247	0	0	0
+Forebrain	E14.5	Cortical Plate	Ptchd1-/y	6	3	15141	4	0	4
+Forebrain	E14.5	Cortical Plate	Setd5+/-	6	6	15501	7	0	7
+Forebrain	E14.5	Cortical Plate	Trip12+/-	6	7	16299	1	1	0
+Forebrain	E14.5	Cortical Plate	Usp7+/-	6	6	15444	34	14	20
+Forebrain	E14.5	Cortical Plate	Wac+/-	6	6	16078	0	0	0
+Forebrain	E14.5	SVZ (proliferating)	Ash1l+/-	6	6	8612	0	0	0
+Forebrain	E14.5	SVZ (proliferating)	Bckdk-/-	6	6	8441	0	0	0
+Forebrain	E14.5	SVZ (proliferating)	Cul3+/-	6	7	9855	1	0	1
+Forebrain	E14.5	SVZ (proliferating)	Hnrnpu+/-	6	6	10454	9	1	8
+Forebrain	E14.5	SVZ (proliferating)	Kdm6b+/-	6	7	10329	17	11	6
+Forebrain	E14.5	SVZ (proliferating)	Kmt5b+/-	6	6	9996	0	0	0
+Forebrain	E14.5	SVZ (proliferating)	Ptchd1-/y	6	3	8426	1	0	1
+Forebrain	E14.5	SVZ (proliferating)	Setd5+/-	6	6	9596	2	0	2
+Forebrain	E14.5	SVZ (proliferating)	Trip12+/-	6	7	9575	0	0	0
+Forebrain	E14.5	SVZ (proliferating)	Usp7+/-	6	6	8818	0	0	0
+Forebrain	E14.5	SVZ (proliferating)	Wac+/-	6	6	9369	0	0	0
+Forebrain	E14.5	SVZ (migrating)	Ash1l+/-	6	6	11502	1	0	1
+Forebrain	E14.5	SVZ (migrating)	Bckdk-/-	6	6	11470	0	0	0
+Forebrain	E14.5	SVZ (migrating)	Cul3+/-	6	7	12112	0	0	0
+Forebrain	E14.5	SVZ (migrating)	Hnrnpu+/-	6	6	11904	72	23	49
+Forebrain	E14.5	SVZ (migrating)	Kdm6b+/-	6	7	12020	72	15	57
+Forebrain	E14.5	SVZ (migrating)	Kmt5b+/-	6	6	12238	0	0	0
+Forebrain	E14.5	SVZ (migrating)	Ptchd1-/y	6	3	11268	1	0	1
+Forebrain	E14.5	SVZ (migrating)	Setd5+/-	6	6	11875	1	0	1
+Forebrain	E14.5	SVZ (migrating)	Trip12+/-	6	7	12060	0	0	0
+Forebrain	E14.5	SVZ (migrating)	Usp7+/-	6	6	11451	3	1	2
+Forebrain	E14.5	SVZ (migrating)	Wac+/-	6	6	12057	0	0	0
+Forebrain	E14.5	Pericytes	Ash1l+/-	5	5	2542	0	0	0
+Forebrain	E14.5	Pericytes	Bckdk-/-	5	5	1448	0	0	0
+Forebrain	E14.5	Pericytes	Cul3+/-	5	7	3173	0	0	0
+Forebrain	E14.5	Pericytes	Hnrnpu+/-	5	4	2431	0	0	0
+Forebrain	E14.5	Pericytes	Kdm6b+/-	5	6	3548	0	0	0
+Forebrain	E14.5	Pericytes	Kmt5b+/-	5	5	1851	0	0	0
+Forebrain	E14.5	Pericytes	Ptchd1-/y	5	3	2611	8	8	0
+Forebrain	E14.5	Pericytes	Setd5+/-	5	3	1379	1	1	0
+Forebrain	E14.5	Pericytes	Trip12+/-	5	7	3488	0	0	0
+Forebrain	E14.5	Pericytes	Usp7+/-	5	5	2976	0	0	0
+Forebrain	E14.5	Pericytes	Wac+/-	5	5	3192	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Ash1l+/-	6	6	9086	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Bckdk-/-	6	6	8193	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Cul3+/-	6	7	9339	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Hnrnpu+/-	6	6	8514	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Kdm6b+/-	6	7	8904	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Kmt5b+/-	6	6	9194	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Ptchd1-/y	6	3	7611	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Setd5+/-	6	6	8224	1	0	1
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Trip12+/-	6	7	9326	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Usp7+/-	6	6	8122	0	0	0
+Forebrain	E14.5	Layer I (Cajal-Retzius)	Wac+/-	6	6	9438	0	0	0
+Forebrain	E14.5	Cortical hem	Ash1l+/-	6	6	6034	0	0	0
+Forebrain	E14.5	Cortical hem	Bckdk-/-	6	5	4442	3	3	0
+Forebrain	E14.5	Cortical hem	Cul3+/-	6	7	6705	0	0	0
+Forebrain	E14.5	Cortical hem	Hnrnpu+/-	6	3	5821	10	4	6
+Forebrain	E14.5	Cortical hem	Kdm6b+/-	6	7	7010	10	6	4
+Forebrain	E14.5	Cortical hem	Kmt5b+/-	6	6	6531	0	0	0
+Forebrain	E14.5	Cortical hem	Ptchd1-/y	6	3	4262	0	0	0
+Forebrain	E14.5	Cortical hem	Setd5+/-	6	4	4950	24	21	3
+Forebrain	E14.5	Cortical hem	Trip12+/-	6	7	6144	0	0	0
+Forebrain	E14.5	Cortical hem	Usp7+/-	6	4	5367	33	27	6
+Forebrain	E14.5	Cortical hem	Wac+/-	6	6	5885	0	0	0
+Forebrain	E14.5	Microglia	Ash1l+/-	4	5	1289	0	0	0
+Forebrain	E14.5	Microglia	Bckdk-/-	4	3	973	0	0	0
+Forebrain	E14.5	Microglia	Cul3+/-	4	6	1921	0	0	0
+Forebrain	E14.5	Microglia	Hnrnpu+/-	4	3	1285	0	0	0
+Forebrain	E14.5	Microglia	Kdm6b+/-	4	6	1622	0	0	0
+Forebrain	E14.5	Microglia	Kmt5b+/-	4	6	2120	0	0	0
+Forebrain	E14.5	Microglia	Ptchd1-/y	4	3	1270	0	0	0
+Forebrain	E14.5	Microglia	Setd5+/-	4	2	865	0	0	0
+Forebrain	E14.5	Microglia	Trip12+/-	4	6	2165	1	1	0
+Forebrain	E14.5	Microglia	Usp7+/-	4	5	1050	0	0	0
+Forebrain	E14.5	Microglia	Wac+/-	4	5	1388	0	0	0
+Forebrain	E14.5	Polydendrocytes	Ash1l+/-	4	4	2011	0	0	0
+Forebrain	E14.5	Polydendrocytes	Cul3+/-	4	4	1400	0	0	0
+Forebrain	E14.5	Polydendrocytes	Kdm6b+/-	4	4	1460	0	0	0
+Forebrain	E14.5	Polydendrocytes	Kmt5b+/-	4	3	1750	0	0	0
+Forebrain	E14.5	Polydendrocytes	Trip12+/-	4	5	1717	0	0	0
+Forebrain	E14.5	Polydendrocytes	Wac+/-	4	4	1558	0	0	0
+CTX-HC	P14	Microglia	Ash1l+/-	7	8	13071	0	0	0
+CTX-HC	P14	Microglia	Bckdk-/-	7	6	11965	0	0	0
+CTX-HC	P14	Microglia	Cul3+/-	7	8	13498	0	0	0
+CTX-HC	P14	Microglia	Hnrnpu+/-	7	6	13023	0	0	0
+CTX-HC	P14	Microglia	Kdm6b+/-	7	6	12190	0	0	0
+CTX-HC	P14	Microglia	Kmt5b+/-	7	6	12565	0	0	0
+CTX-HC	P14	Microglia	Ptchd1-/y	7	3	11712	0	0	0
+CTX-HC	P14	Microglia	Setd5+/-	7	6	12738	0	0	0
+CTX-HC	P14	Microglia	Trip12+/-	7	6	12953	0	0	0
+CTX-HC	P14	Microglia	Usp7+/-	7	6	12641	0	0	0
+CTX-HC	P14	Microglia	Wac+/-	7	6	12356	0	0	0
+CTX-HC	P14	Layer V/VI ET	Ash1l+/-	7	8	13174	0	0	0
+CTX-HC	P14	Layer V/VI ET	Bckdk-/-	7	6	12974	69	27	42
+CTX-HC	P14	Layer V/VI ET	Cul3+/-	7	8	12880	1	0	1
+CTX-HC	P14	Layer V/VI ET	Hnrnpu+/-	7	6	12956	4	2	2
+CTX-HC	P14	Layer V/VI ET	Kdm6b+/-	7	6	12349	28	24	4
+CTX-HC	P14	Layer V/VI ET	Kmt5b+/-	7	6	12621	0	0	0
+CTX-HC	P14	Layer V/VI ET	Ptchd1-/y	7	3	12602	1	1	0
+CTX-HC	P14	Layer V/VI ET	Setd5+/-	7	6	13014	27	25	2
+CTX-HC	P14	Layer V/VI ET	Trip12+/-	7	6	13007	61	43	18
+CTX-HC	P14	Layer V/VI ET	Usp7+/-	7	6	12853	0	0	0
+CTX-HC	P14	Layer V/VI ET	Wac+/-	7	6	12412	0	0	0
+CTX-HC	P14	Vend	Ash1l+/-	7	8	6384	0	0	0
+CTX-HC	P14	Vend	Bckdk-/-	7	6	8457	0	0	0
+CTX-HC	P14	Vend	Cul3+/-	7	8	7079	0	0	0
+CTX-HC	P14	Vend	Hnrnpu+/-	7	6	6416	0	0	0
+CTX-HC	P14	Vend	Kdm6b+/-	7	6	6225	13	10	3
+CTX-HC	P14	Vend	Kmt5b+/-	7	6	6539	0	0	0
+CTX-HC	P14	Vend	Ptchd1-/y	7	3	6689	59	59	0
+CTX-HC	P14	Vend	Setd5+/-	7	6	7330	0	0	0
+CTX-HC	P14	Vend	Trip12+/-	7	6	6572	0	0	0
+CTX-HC	P14	Vend	Usp7+/-	7	6	6368	0	0	0
+CTX-HC	P14	Vend	Wac+/-	7	6	5832	0	0	0
+CTX-HC	P14	Astrocytes	Ash1l+/-	7	8	12945	0	0	0
+CTX-HC	P14	Astrocytes	Bckdk-/-	7	6	13295	32	5	27
+CTX-HC	P14	Astrocytes	Cul3+/-	7	8	12784	1	0	1
+CTX-HC	P14	Astrocytes	Hnrnpu+/-	7	6	12862	0	0	0
+CTX-HC	P14	Astrocytes	Kdm6b+/-	7	6	12524	4	4	0
+CTX-HC	P14	Astrocytes	Kmt5b+/-	7	6	12810	10	10	0
+CTX-HC	P14	Astrocytes	Ptchd1-/y	7	3	12572	0	0	0
+CTX-HC	P14	Astrocytes	Setd5+/-	7	6	13209	0	0	0
+CTX-HC	P14	Astrocytes	Trip12+/-	7	6	12925	0	0	0
+CTX-HC	P14	Astrocytes	Usp7+/-	7	6	12870	4	3	1
+CTX-HC	P14	Astrocytes	Wac+/-	7	6	12579	0	0	0
+CTX-HC	P14	Layer VI CThPN	Ash1l+/-	7	8	13910	0	0	0
+CTX-HC	P14	Layer VI CThPN	Bckdk-/-	7	6	13794	100	55	45
+CTX-HC	P14	Layer VI CThPN	Cul3+/-	7	8	13903	1	0	1
+CTX-HC	P14	Layer VI CThPN	Hnrnpu+/-	7	6	13654	2	1	1
+CTX-HC	P14	Layer VI CThPN	Kdm6b+/-	7	6	13264	3	1	2
+CTX-HC	P14	Layer VI CThPN	Kmt5b+/-	7	6	13518	0	0	0
+CTX-HC	P14	Layer VI CThPN	Ptchd1-/y	7	3	13314	0	0	0
+CTX-HC	P14	Layer VI CThPN	Setd5+/-	7	6	13905	2	2	0
+CTX-HC	P14	Layer VI CThPN	Trip12+/-	7	6	13877	40	31	9
+CTX-HC	P14	Layer VI CThPN	Usp7+/-	7	6	13647	5	5	0
+CTX-HC	P14	Layer VI CThPN	Wac+/-	7	6	13283	0	0	0
+CTX-HC	P14	Layer II/III	Ash1l+/-	7	8	14793	0	0	0
+CTX-HC	P14	Layer II/III	Bckdk-/-	7	6	14920	189	78	111
+CTX-HC	P14	Layer II/III	Cul3+/-	7	8	14527	0	0	0
+CTX-HC	P14	Layer II/III	Hnrnpu+/-	7	6	14585	8	1	7
+CTX-HC	P14	Layer II/III	Kdm6b+/-	7	6	14204	15	14	1
+CTX-HC	P14	Layer II/III	Kmt5b+/-	7	6	14371	2	2	0
+CTX-HC	P14	Layer II/III	Ptchd1-/y	7	3	14329	0	0	0
+CTX-HC	P14	Layer II/III	Setd5+/-	7	6	14683	20	15	5
+CTX-HC	P14	Layer II/III	Trip12+/-	7	6	15004	114	64	50
+CTX-HC	P14	Layer II/III	Usp7+/-	7	6	14611	0	0	0
+CTX-HC	P14	Layer II/III	Wac+/-	7	6	14202	1	1	0
+CTX-HC	P14	Layer IV	Ash1l+/-	7	8	14339	0	0	0
+CTX-HC	P14	Layer IV	Bckdk-/-	7	6	14251	105	58	47
+CTX-HC	P14	Layer IV	Cul3+/-	7	8	13978	1	0	1
+CTX-HC	P14	Layer IV	Hnrnpu+/-	7	6	14065	1	0	1
+CTX-HC	P14	Layer IV	Kdm6b+/-	7	6	13667	36	30	6
+CTX-HC	P14	Layer IV	Kmt5b+/-	7	6	13865	1	1	0
+CTX-HC	P14	Layer IV	Ptchd1-/y	7	3	13871	1	0	1
+CTX-HC	P14	Layer IV	Setd5+/-	7	6	14297	11	10	1
+CTX-HC	P14	Layer IV	Trip12+/-	7	6	14244	17	9	8
+CTX-HC	P14	Layer IV	Usp7+/-	7	6	13897	0	0	0
+CTX-HC	P14	Layer IV	Wac+/-	7	6	13705	1	1	0
+CTX-HC	P14	Int Vip	Ash1l+/-	7	8	8275	0	0	0
+CTX-HC	P14	Int Vip	Bckdk-/-	7	6	8406	0	0	0
+CTX-HC	P14	Int Vip	Cul3+/-	7	8	8822	3	1	2
+CTX-HC	P14	Int Vip	Hnrnpu+/-	7	6	7959	0	0	0
+CTX-HC	P14	Int Vip	Kdm6b+/-	7	6	7643	0	0	0
+CTX-HC	P14	Int Vip	Kmt5b+/-	7	6	7441	0	0	0
+CTX-HC	P14	Int Vip	Ptchd1-/y	7	3	7420	0	0	0
+CTX-HC	P14	Int Vip	Setd5+/-	7	6	8135	1	1	0
+CTX-HC	P14	Int Vip	Trip12+/-	7	6	8993	0	0	0
+CTX-HC	P14	Int Vip	Usp7+/-	7	6	7917	0	0	0
+CTX-HC	P14	Int Vip	Wac+/-	7	6	7055	0	0	0
+CTX-HC	P14	Int Sst	Ash1l+/-	7	8	11949	0	0	0
+CTX-HC	P14	Int Sst	Bckdk-/-	7	6	12108	6	3	3
+CTX-HC	P14	Int Sst	Cul3+/-	7	8	11651	1	0	1
+CTX-HC	P14	Int Sst	Hnrnpu+/-	7	6	11919	2	1	1
+CTX-HC	P14	Int Sst	Kdm6b+/-	7	6	11470	2	2	0
+CTX-HC	P14	Int Sst	Kmt5b+/-	7	6	11443	0	0	0
+CTX-HC	P14	Int Sst	Ptchd1-/y	7	3	11294	0	0	0
+CTX-HC	P14	Int Sst	Setd5+/-	7	6	11884	0	0	0
+CTX-HC	P14	Int Sst	Trip12+/-	7	6	11968	2	2	0
+CTX-HC	P14	Int Sst	Usp7+/-	7	6	11794	0	0	0
+CTX-HC	P14	Int Sst	Wac+/-	7	6	11273	7	7	0
+CTX-HC	P14	Layer V	Ash1l+/-	7	8	13438	0	0	0
+CTX-HC	P14	Layer V	Bckdk-/-	7	6	13358	77	45	32
+CTX-HC	P14	Layer V	Cul3+/-	7	8	13197	0	0	0
+CTX-HC	P14	Layer V	Hnrnpu+/-	7	6	13285	0	0	0
+CTX-HC	P14	Layer V	Kdm6b+/-	7	6	12896	0	0	0
+CTX-HC	P14	Layer V	Kmt5b+/-	7	6	13040	0	0	0
+CTX-HC	P14	Layer V	Ptchd1-/y	7	3	12854	0	0	0
+CTX-HC	P14	Layer V	Setd5+/-	7	6	13177	0	0	0
+CTX-HC	P14	Layer V	Trip12+/-	7	6	13614	24	18	6
+CTX-HC	P14	Layer V	Usp7+/-	7	6	13140	0	0	0
+CTX-HC	P14	Layer V	Wac+/-	7	6	12846	0	0	0
+CTX-HC	P14	Layer V/VI NP	Ash1l+/-	7	8	14669	0	0	0
+CTX-HC	P14	Layer V/VI NP	Bckdk-/-	7	6	14891	73	41	32
+CTX-HC	P14	Layer V/VI NP	Cul3+/-	7	8	14473	1	0	1
+CTX-HC	P14	Layer V/VI NP	Hnrnpu+/-	7	6	14558	2	2	0
+CTX-HC	P14	Layer V/VI NP	Kdm6b+/-	7	6	14218	9	8	1
+CTX-HC	P14	Layer V/VI NP	Kmt5b+/-	7	6	14260	1	1	0
+CTX-HC	P14	Layer V/VI NP	Ptchd1-/y	7	3	13957	0	0	0
+CTX-HC	P14	Layer V/VI NP	Setd5+/-	7	6	14681	0	0	0
+CTX-HC	P14	Layer V/VI NP	Trip12+/-	7	6	14628	18	11	7
+CTX-HC	P14	Layer V/VI NP	Usp7+/-	7	6	14481	0	0	0
+CTX-HC	P14	Layer V/VI NP	Wac+/-	7	6	14231	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Ash1l+/-	7	7	3551	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Bckdk-/-	7	6	4612	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Cul3+/-	7	6	3042	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Hnrnpu+/-	7	5	4935	1	1	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Kdm6b+/-	7	5	5009	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Kmt5b+/-	7	6	5224	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Ptchd1-/y	7	3	4643	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Setd5+/-	7	6	3302	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Trip12+/-	7	6	4243	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Usp7+/-	7	5	3177	0	0	0
+CTX-HC	P14	Layer I (Cajal-Retzius)	Wac+/-	7	6	4283	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Ash1l+/-	7	8	9522	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Bckdk-/-	7	6	9567	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Cul3+/-	7	8	10078	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Hnrnpu+/-	7	6	9405	3	3	0
+CTX-HC	P14	Oligo post-mitotic	Kdm6b+/-	7	6	9822	15	13	2
+CTX-HC	P14	Oligo post-mitotic	Kmt5b+/-	7	6	9578	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Ptchd1-/y	7	3	8882	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Setd5+/-	7	6	9430	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Trip12+/-	7	6	9536	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Usp7+/-	7	6	9651	0	0	0
+CTX-HC	P14	Oligo post-mitotic	Wac+/-	7	6	9262	0	0	0
+CTX-HC	P14	Ependyma	Ash1l+/-	7	4	2110	0	0	0
+CTX-HC	P14	Ependyma	Bckdk-/-	7	5	3065	0	0	0
+CTX-HC	P14	Ependyma	Cul3+/-	7	6	2046	0	0	0
+CTX-HC	P14	Ependyma	Hnrnpu+/-	7	6	1805	0	0	0
+CTX-HC	P14	Ependyma	Kdm6b+/-	7	5	1217	0	0	0
+CTX-HC	P14	Ependyma	Kmt5b+/-	7	5	1794	0	0	0
+CTX-HC	P14	Ependyma	Ptchd1-/y	7	3	1573	0	0	0
+CTX-HC	P14	Ependyma	Setd5+/-	7	5	2040	0	0	0
+CTX-HC	P14	Ependyma	Trip12+/-	7	5	1840	0	0	0
+CTX-HC	P14	Ependyma	Usp7+/-	7	5	1517	0	0	0
+CTX-HC	P14	Ependyma	Wac+/-	7	6	1467	0	0	0
+CTX-HC	P14	Hippocampus	Ash1l+/-	7	8	13758	0	0	0
+CTX-HC	P14	Hippocampus	Bckdk-/-	7	6	13967	100	36	64
+CTX-HC	P14	Hippocampus	Cul3+/-	7	8	13415	0	0	0
+CTX-HC	P14	Hippocampus	Hnrnpu+/-	7	6	13461	0	0	0
+CTX-HC	P14	Hippocampus	Kdm6b+/-	7	6	13323	0	0	0
+CTX-HC	P14	Hippocampus	Kmt5b+/-	7	6	13206	0	0	0
+CTX-HC	P14	Hippocampus	Ptchd1-/y	7	3	13005	0	0	0
+CTX-HC	P14	Hippocampus	Setd5+/-	7	6	13750	0	0	0
+CTX-HC	P14	Hippocampus	Trip12+/-	7	6	13763	11	9	2
+CTX-HC	P14	Hippocampus	Usp7+/-	7	6	13179	1	1	0
+CTX-HC	P14	Hippocampus	Wac+/-	7	6	13157	0	0	0
+CTX-HC	P14	Layer VI	Ash1l+/-	7	8	12871	0	0	0
+CTX-HC	P14	Layer VI	Bckdk-/-	7	6	13049	128	74	54
+CTX-HC	P14	Layer VI	Cul3+/-	7	8	12941	1	1	0
+CTX-HC	P14	Layer VI	Hnrnpu+/-	7	6	12936	7	4	3
+CTX-HC	P14	Layer VI	Kdm6b+/-	7	6	12395	1	1	0
+CTX-HC	P14	Layer VI	Kmt5b+/-	7	6	12649	15	15	0
+CTX-HC	P14	Layer VI	Ptchd1-/y	7	3	12611	3	0	3
+CTX-HC	P14	Layer VI	Setd5+/-	7	6	13120	0	0	0
+CTX-HC	P14	Layer VI	Trip12+/-	7	6	13030	30	20	10
+CTX-HC	P14	Layer VI	Usp7+/-	7	6	12916	1	0	1
+CTX-HC	P14	Layer VI	Wac+/-	7	6	12627	0	0	0
+CTX-HC	P14	OPCs	Ash1l+/-	7	8	11479	0	0	0
+CTX-HC	P14	OPCs	Bckdk-/-	7	6	11475	0	0	0
+CTX-HC	P14	OPCs	Cul3+/-	7	8	11360	0	0	0
+CTX-HC	P14	OPCs	Hnrnpu+/-	7	6	10970	0	0	0
+CTX-HC	P14	OPCs	Kdm6b+/-	7	6	10857	1	1	0
+CTX-HC	P14	OPCs	Kmt5b+/-	7	6	10780	0	0	0
+CTX-HC	P14	OPCs	Ptchd1-/y	7	3	10936	0	0	0
+CTX-HC	P14	OPCs	Setd5+/-	7	6	11335	0	0	0
+CTX-HC	P14	OPCs	Trip12+/-	7	6	11215	0	0	0
+CTX-HC	P14	OPCs	Usp7+/-	7	6	11436	21	19	2
+CTX-HC	P14	OPCs	Wac+/-	7	6	10673	0	0	0
+CTX-HC	P14	Claustrum	Ash1l+/-	7	8	9468	0	0	0
+CTX-HC	P14	Claustrum	Bckdk-/-	7	6	10227	1	1	0
+CTX-HC	P14	Claustrum	Cul3+/-	7	8	9667	0	0	0
+CTX-HC	P14	Claustrum	Hnrnpu+/-	7	6	9265	0	0	0
+CTX-HC	P14	Claustrum	Kdm6b+/-	7	6	8761	0	0	0
+CTX-HC	P14	Claustrum	Kmt5b+/-	7	6	8675	0	0	0
+CTX-HC	P14	Claustrum	Ptchd1-/y	7	3	7851	0	0	0
+CTX-HC	P14	Claustrum	Setd5+/-	7	6	9626	0	0	0
+CTX-HC	P14	Claustrum	Trip12+/-	7	6	9259	1	1	0
+CTX-HC	P14	Claustrum	Usp7+/-	7	6	9292	1	1	0
+CTX-HC	P14	Claustrum	Wac+/-	7	6	8380	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Ash1l+/-	7	8	11920	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Bckdk-/-	7	6	10419	30	0	30
+CTX-HC	P14	Oligo pre-myelinated	Cul3+/-	7	8	11681	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Hnrnpu+/-	7	6	11841	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Kdm6b+/-	7	6	11889	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Kmt5b+/-	7	6	11330	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Ptchd1-/y	7	3	10601	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Setd5+/-	7	6	11319	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Trip12+/-	7	6	11424	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Usp7+/-	7	6	11477	0	0	0
+CTX-HC	P14	Oligo pre-myelinated	Wac+/-	7	6	11102	0	0	0
+CTX-HC	P14	CA1-Subiculum PN	Ash1l+/-	7	8	9349	1	0	1
+CTX-HC	P14	CA1-Subiculum PN	Bckdk-/-	7	6	9448	0	0	0
+CTX-HC	P14	CA1-Subiculum PN	Cul3+/-	7	8	8721	0	0	0
+CTX-HC	P14	CA1-Subiculum PN	Hnrnpu+/-	7	6	8806	1	0	1
+CTX-HC	P14	CA1-Subiculum PN	Kdm6b+/-	7	6	8768	0	0	0
+CTX-HC	P14	CA1-Subiculum PN	Kmt5b+/-	7	6	8553	0	0	0
+CTX-HC	P14	CA1-Subiculum PN	Ptchd1-/y	7	3	7903	0	0	0
+CTX-HC	P14	CA1-Subiculum PN	Setd5+/-	7	6	8997	0	0	0
+CTX-HC	P14	CA1-Subiculum PN	Trip12+/-	7	6	9890	1	0	1
+CTX-HC	P14	CA1-Subiculum PN	Usp7+/-	7	6	8202	0	0	0
+CTX-HC	P14	CA1-Subiculum PN	Wac+/-	7	5	7665	0	0	0
+CTX-HC	P14	VLMC	Ash1l+/-	6	8	6715	0	0	0
+CTX-HC	P14	VLMC	Bckdk-/-	6	6	8568	0	0	0
+CTX-HC	P14	VLMC	Cul3+/-	6	8	8026	0	0	0
+CTX-HC	P14	VLMC	Hnrnpu+/-	6	6	6787	0	0	0
+CTX-HC	P14	VLMC	Kdm6b+/-	6	6	6685	0	0	0
+CTX-HC	P14	VLMC	Kmt5b+/-	6	6	6532	0	0	0
+CTX-HC	P14	VLMC	Ptchd1-/y	6	3	5244	0	0	0
+CTX-HC	P14	VLMC	Setd5+/-	6	6	8000	0	0	0
+CTX-HC	P14	VLMC	Trip12+/-	6	6	6813	0	0	0
+CTX-HC	P14	VLMC	Usp7+/-	6	6	7067	0	0	0
+CTX-HC	P14	VLMC	Wac+/-	6	6	6628	0	0	0
+CTX-HC	P14	Int Pvalb	Ash1l+/-	7	8	12648	0	0	0
+CTX-HC	P14	Int Pvalb	Bckdk-/-	7	6	12376	18	12	6
+CTX-HC	P14	Int Pvalb	Cul3+/-	7	8	12236	0	0	0
+CTX-HC	P14	Int Pvalb	Hnrnpu+/-	7	6	12238	2	1	1
+CTX-HC	P14	Int Pvalb	Kdm6b+/-	7	6	11908	3	2	1
+CTX-HC	P14	Int Pvalb	Kmt5b+/-	7	6	12047	1	1	0
+CTX-HC	P14	Int Pvalb	Ptchd1-/y	7	3	11942	1	0	1
+CTX-HC	P14	Int Pvalb	Setd5+/-	7	6	12656	0	0	0
+CTX-HC	P14	Int Pvalb	Trip12+/-	7	6	12601	10	8	2
+CTX-HC	P14	Int Pvalb	Usp7+/-	7	6	12113	0	0	0
+CTX-HC	P14	Int Pvalb	Wac+/-	7	6	12090	1	0	1
+CTX-HC	P14	Int Sncg (Vip)	Ash1l+/-	7	7	8289	1	1	0
+CTX-HC	P14	Int Sncg (Vip)	Bckdk-/-	7	6	7837	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Cul3+/-	7	7	7502	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Hnrnpu+/-	7	6	7651	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Kdm6b+/-	7	6	7522	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Kmt5b+/-	7	6	7287	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Ptchd1-/y	7	3	7039	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Setd5+/-	7	5	7955	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Trip12+/-	7	6	8067	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Usp7+/-	7	6	7098	0	0	0
+CTX-HC	P14	Int Sncg (Vip)	Wac+/-	7	6	6967	0	0	0
+CTX-HC	P14	Pericytes	Ash1l+/-	5	7	2118	0	0	0
+CTX-HC	P14	Pericytes	Bckdk-/-	5	6	2493	0	0	0
+CTX-HC	P14	Pericytes	Cul3+/-	5	4	1950	0	0	0
+CTX-HC	P14	Pericytes	Hnrnpu+/-	5	6	2429	0	0	0
+CTX-HC	P14	Pericytes	Kdm6b+/-	5	6	1720	0	0	0
+CTX-HC	P14	Pericytes	Kmt5b+/-	5	5	1782	0	0	0
+CTX-HC	P14	Pericytes	Ptchd1-/y	5	3	2005	0	0	0
+CTX-HC	P14	Pericytes	Setd5+/-	5	6	2320	0	0	0
+CTX-HC	P14	Pericytes	Trip12+/-	5	6	2559	0	0	0
+CTX-HC	P14	Pericytes	Usp7+/-	5	6	2441	0	0	0
+CTX-HC	P14	Pericytes	Wac+/-	5	6	1757	0	0	0
+CTX-HC	P14	Int Lamp5	Ash1l+/-	7	8	10186	0	0	0
+CTX-HC	P14	Int Lamp5	Bckdk-/-	7	6	10557	1	0	1
+CTX-HC	P14	Int Lamp5	Cul3+/-	7	8	9885	0	0	0
+CTX-HC	P14	Int Lamp5	Hnrnpu+/-	7	6	9986	0	0	0
+CTX-HC	P14	Int Lamp5	Kdm6b+/-	7	6	9310	0	0	0
+CTX-HC	P14	Int Lamp5	Kmt5b+/-	7	6	9664	0	0	0
+CTX-HC	P14	Int Lamp5	Ptchd1-/y	7	3	9704	0	0	0
+CTX-HC	P14	Int Lamp5	Setd5+/-	7	6	10167	0	0	0
+CTX-HC	P14	Int Lamp5	Trip12+/-	7	6	10211	0	0	0
+CTX-HC	P14	Int Lamp5	Usp7+/-	7	6	9689	0	0	0
+CTX-HC	P14	Int Lamp5	Wac+/-	7	6	9377	0	0	0
+CTX-HC	P14	Choroid Plexus	Ash1l+/-	3	6	2615	0	0	0
+CTX-HC	P14	Choroid Plexus	Bckdk-/-	3	5	3230	0	0	0
+CTX-HC	P14	Choroid Plexus	Cul3+/-	3	6	1990	0	0	0
+CTX-HC	P14	Choroid Plexus	Hnrnpu+/-	3	5	2398	0	0	0
+CTX-HC	P14	Choroid Plexus	Kdm6b+/-	3	4	1745	0	0	0
+CTX-HC	P14	Choroid Plexus	Kmt5b+/-	3	3	1394	0	0	0
+CTX-HC	P14	Choroid Plexus	Ptchd1-/y	3	3	2272	0	0	0
+CTX-HC	P14	Choroid Plexus	Setd5+/-	3	2	1212	0	0	0
+CTX-HC	P14	Choroid Plexus	Trip12+/-	3	5	2579	0	0	0
+CTX-HC	P14	Choroid Plexus	Usp7+/-	3	4	2007	0	0	0
+CTX-HC	P14	Choroid Plexus	Wac+/-	3	6	2273	0	0	0
+CTX-HC	P4	Layer V/VI DLCPN	Ash1l+/-	6	6	14986	46	5	41
+CTX-HC	P4	Layer V/VI DLCPN	Bckdk-/-	6	6	14414	365	136	229
+CTX-HC	P4	Layer V/VI DLCPN	Cul3+/-	6	6	14820	72	34	38
+CTX-HC	P4	Layer V/VI DLCPN	Hnrnpu+/-	6	6	14712	250	74	176
+CTX-HC	P4	Layer V/VI DLCPN	Kdm6b+/-	6	6	14896	0	0	0
+CTX-HC	P4	Layer V/VI DLCPN	Kmt5b+/-	6	6	15629	1	1	0
+CTX-HC	P4	Layer V/VI DLCPN	Ptchd1-/y	6	3	14122	28	9	19
+CTX-HC	P4	Layer V/VI DLCPN	Setd5+/-	6	6	14565	2	1	1
+CTX-HC	P4	Layer V/VI DLCPN	Trip12+/-	6	6	14411	95	31	64
+CTX-HC	P4	Layer V/VI DLCPN	Usp7+/-	6	6	15210	72	5	67
+CTX-HC	P4	Layer V/VI DLCPN	Wac+/-	6	6	14324	2	0	2
+CTX-HC	P4	Layer V/VI CThPN	Ash1l+/-	6	6	13644	4	0	4
+CTX-HC	P4	Layer V/VI CThPN	Bckdk-/-	6	6	13595	291	119	172
+CTX-HC	P4	Layer V/VI CThPN	Cul3+/-	6	6	13572	32	15	17
+CTX-HC	P4	Layer V/VI CThPN	Hnrnpu+/-	6	6	13750	171	46	125
+CTX-HC	P4	Layer V/VI CThPN	Kdm6b+/-	6	6	13868	19	2	17
+CTX-HC	P4	Layer V/VI CThPN	Kmt5b+/-	6	6	13951	0	0	0
+CTX-HC	P4	Layer V/VI CThPN	Ptchd1-/y	6	3	12820	56	31	25
+CTX-HC	P4	Layer V/VI CThPN	Setd5+/-	6	6	13523	1	0	1
+CTX-HC	P4	Layer V/VI CThPN	Trip12+/-	6	6	13736	118	50	68
+CTX-HC	P4	Layer V/VI CThPN	Usp7+/-	6	6	14271	47	6	41
+CTX-HC	P4	Layer V/VI CThPN	Wac+/-	6	6	13355	5	2	3
+CTX-HC	P4	Int MGE (Sst)	Ash1l+/-	6	6	13756	15	3	12
+CTX-HC	P4	Int MGE (Sst)	Bckdk-/-	6	6	13777	152	59	93
+CTX-HC	P4	Int MGE (Sst)	Cul3+/-	6	6	13735	37	20	17
+CTX-HC	P4	Int MGE (Sst)	Hnrnpu+/-	6	6	13539	55	11	44
+CTX-HC	P4	Int MGE (Sst)	Kdm6b+/-	6	6	14028	1	0	1
+CTX-HC	P4	Int MGE (Sst)	Kmt5b+/-	6	6	14033	1	1	0
+CTX-HC	P4	Int MGE (Sst)	Ptchd1-/y	6	3	13159	11	2	9
+CTX-HC	P4	Int MGE (Sst)	Setd5+/-	6	6	13838	0	0	0
+CTX-HC	P4	Int MGE (Sst)	Trip12+/-	6	6	13659	47	22	25
+CTX-HC	P4	Int MGE (Sst)	Usp7+/-	6	6	13866	1	0	1
+CTX-HC	P4	Int MGE (Sst)	Wac+/-	6	6	13281	0	0	0
+CTX-HC	P4	Astrocytes (immature)	Ash1l+/-	6	6	11935	0	0	0
+CTX-HC	P4	Astrocytes (immature)	Bckdk-/-	6	6	11491	40	10	30
+CTX-HC	P4	Astrocytes (immature)	Cul3+/-	6	6	11839	183	140	43
+CTX-HC	P4	Astrocytes (immature)	Hnrnpu+/-	6	6	11487	69	21	48
+CTX-HC	P4	Astrocytes (immature)	Kdm6b+/-	6	6	11828	18	4	14
+CTX-HC	P4	Astrocytes (immature)	Kmt5b+/-	6	6	12318	0	0	0
+CTX-HC	P4	Astrocytes (immature)	Ptchd1-/y	6	3	10779	230	189	41
+CTX-HC	P4	Astrocytes (immature)	Setd5+/-	6	6	11773	0	0	0
+CTX-HC	P4	Astrocytes (immature)	Trip12+/-	6	6	11793	33	11	22
+CTX-HC	P4	Astrocytes (immature)	Usp7+/-	6	6	12137	21	4	17
+CTX-HC	P4	Astrocytes (immature)	Wac+/-	6	6	11537	3	0	3
+CTX-HC	P4	Layer V/VI NP	Ash1l+/-	6	6	13848	0	0	0
+CTX-HC	P4	Layer V/VI NP	Bckdk-/-	6	6	13886	260	108	152
+CTX-HC	P4	Layer V/VI NP	Cul3+/-	6	6	13887	41	21	20
+CTX-HC	P4	Layer V/VI NP	Hnrnpu+/-	6	6	14028	218	60	158
+CTX-HC	P4	Layer V/VI NP	Kdm6b+/-	6	6	14143	7	0	7
+CTX-HC	P4	Layer V/VI NP	Kmt5b+/-	6	6	14337	1	1	0
+CTX-HC	P4	Layer V/VI NP	Ptchd1-/y	6	3	13363	15	4	11
+CTX-HC	P4	Layer V/VI NP	Setd5+/-	6	6	14254	0	0	0
+CTX-HC	P4	Layer V/VI NP	Trip12+/-	6	6	14087	95	41	54
+CTX-HC	P4	Layer V/VI NP	Usp7+/-	6	6	14414	65	5	60
+CTX-HC	P4	Layer V/VI NP	Wac+/-	6	6	13627	3	1	2
+CTX-HC	P4	Int MGE (Pvalb)	Ash1l+/-	6	6	11569	12	3	9
+CTX-HC	P4	Int MGE (Pvalb)	Bckdk-/-	6	6	11291	173	68	105
+CTX-HC	P4	Int MGE (Pvalb)	Cul3+/-	6	6	11714	41	22	19
+CTX-HC	P4	Int MGE (Pvalb)	Hnrnpu+/-	6	6	11690	93	26	67
+CTX-HC	P4	Int MGE (Pvalb)	Kdm6b+/-	6	6	11654	30	2	28
+CTX-HC	P4	Int MGE (Pvalb)	Kmt5b+/-	6	6	12009	0	0	0
+CTX-HC	P4	Int MGE (Pvalb)	Ptchd1-/y	6	3	10692	20	9	11
+CTX-HC	P4	Int MGE (Pvalb)	Setd5+/-	6	6	11626	0	0	0
+CTX-HC	P4	Int MGE (Pvalb)	Trip12+/-	6	6	11387	48	22	26
+CTX-HC	P4	Int MGE (Pvalb)	Usp7+/-	6	6	12068	0	0	0
+CTX-HC	P4	Int MGE (Pvalb)	Wac+/-	6	6	11193	5	2	3
+CTX-HC	P4	Layer II/IV	Ash1l+/-	6	6	15843	35	4	31
+CTX-HC	P4	Layer II/IV	Bckdk-/-	6	6	15314	924	338	586
+CTX-HC	P4	Layer II/IV	Cul3+/-	6	6	15592	232	98	134
+CTX-HC	P4	Layer II/IV	Hnrnpu+/-	6	6	15741	649	200	449
+CTX-HC	P4	Layer II/IV	Kdm6b+/-	6	6	15878	62	13	49
+CTX-HC	P4	Layer II/IV	Kmt5b+/-	6	6	16042	0	0	0
+CTX-HC	P4	Layer II/IV	Ptchd1-/y	6	3	14766	74	46	28
+CTX-HC	P4	Layer II/IV	Setd5+/-	6	6	15797	0	0	0
+CTX-HC	P4	Layer II/IV	Trip12+/-	6	6	15921	268	102	166
+CTX-HC	P4	Layer II/IV	Usp7+/-	6	6	16295	303	55	248
+CTX-HC	P4	Layer II/IV	Wac+/-	6	6	15383	20	5	15
+CTX-HC	P4	OPCs	Ash1l+/-	6	6	11134	0	0	0
+CTX-HC	P4	OPCs	Bckdk-/-	6	6	10859	42	19	23
+CTX-HC	P4	OPCs	Cul3+/-	6	6	11057	57	45	12
+CTX-HC	P4	OPCs	Hnrnpu+/-	6	6	10976	57	19	38
+CTX-HC	P4	OPCs	Kdm6b+/-	6	6	11269	28	4	24
+CTX-HC	P4	OPCs	Kmt5b+/-	6	6	11406	1	1	0
+CTX-HC	P4	OPCs	Ptchd1-/y	6	3	10089	4	3	1
+CTX-HC	P4	OPCs	Setd5+/-	6	6	11075	1	0	1
+CTX-HC	P4	OPCs	Trip12+/-	6	6	11268	21	8	13
+CTX-HC	P4	OPCs	Usp7+/-	6	6	11736	0	0	0
+CTX-HC	P4	OPCs	Wac+/-	6	6	10828	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Ash1l+/-	6	6	5220	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Bckdk-/-	6	6	5611	4	3	1
+CTX-HC	P4	Layer I (Cajal-Retzius)	Cul3+/-	6	6	6072	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Hnrnpu+/-	6	5	6187	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Kdm6b+/-	6	6	6480	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Kmt5b+/-	6	5	5009	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Ptchd1-/y	6	3	4949	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Setd5+/-	6	6	5119	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Trip12+/-	6	6	5317	4	3	1
+CTX-HC	P4	Layer I (Cajal-Retzius)	Usp7+/-	6	6	6670	0	0	0
+CTX-HC	P4	Layer I (Cajal-Retzius)	Wac+/-	6	6	4976	0	0	0
+CTX-HC	P4	CA1-Subiculum PN	Ash1l+/-	5	6	10019	0	0	0
+CTX-HC	P4	CA1-Subiculum PN	Bckdk-/-	5	6	9878	28	6	22
+CTX-HC	P4	CA1-Subiculum PN	Cul3+/-	5	6	9692	1	1	0
+CTX-HC	P4	CA1-Subiculum PN	Hnrnpu+/-	5	6	10136	26	1	25
+CTX-HC	P4	CA1-Subiculum PN	Kdm6b+/-	5	6	10888	4	1	3
+CTX-HC	P4	CA1-Subiculum PN	Kmt5b+/-	5	6	10683	0	0	0
+CTX-HC	P4	CA1-Subiculum PN	Ptchd1-/y	5	3	9300	3	2	1
+CTX-HC	P4	CA1-Subiculum PN	Setd5+/-	5	6	10129	0	0	0
+CTX-HC	P4	CA1-Subiculum PN	Trip12+/-	5	6	10434	8	3	5
+CTX-HC	P4	CA1-Subiculum PN	Usp7+/-	5	6	10726	0	0	0
+CTX-HC	P4	CA1-Subiculum PN	Wac+/-	5	6	10331	1	0	1
+CTX-HC	P4	VLMC	Ash1l+/-	6	6	7641	0	0	0
+CTX-HC	P4	VLMC	Bckdk-/-	6	6	7193	2	0	2
+CTX-HC	P4	VLMC	Cul3+/-	6	6	9319	14	12	2
+CTX-HC	P4	VLMC	Hnrnpu+/-	6	6	7510	1	0	1
+CTX-HC	P4	VLMC	Kdm6b+/-	6	6	8519	0	0	0
+CTX-HC	P4	VLMC	Kmt5b+/-	6	6	8249	0	0	0
+CTX-HC	P4	VLMC	Ptchd1-/y	6	3	8329	142	136	6
+CTX-HC	P4	VLMC	Setd5+/-	6	6	7827	0	0	0
+CTX-HC	P4	VLMC	Trip12+/-	6	6	6831	1	0	1
+CTX-HC	P4	VLMC	Usp7+/-	6	6	7731	0	0	0
+CTX-HC	P4	VLMC	Wac+/-	6	6	7470	0	0	0
+CTX-HC	P4	migrating Neurons	Ash1l+/-	6	6	6202	0	0	0
+CTX-HC	P4	migrating Neurons	Bckdk-/-	6	5	7879	0	0	0
+CTX-HC	P4	migrating Neurons	Cul3+/-	6	6	7394	0	0	0
+CTX-HC	P4	migrating Neurons	Hnrnpu+/-	6	6	8524	0	0	0
+CTX-HC	P4	migrating Neurons	Kdm6b+/-	6	6	8719	0	0	0
+CTX-HC	P4	migrating Neurons	Kmt5b+/-	6	6	7970	0	0	0
+CTX-HC	P4	migrating Neurons	Ptchd1-/y	6	3	6391	0	0	0
+CTX-HC	P4	migrating Neurons	Setd5+/-	6	6	8078	0	0	0
+CTX-HC	P4	migrating Neurons	Trip12+/-	6	6	8155	0	0	0
+CTX-HC	P4	migrating Neurons	Usp7+/-	6	6	8741	0	0	0
+CTX-HC	P4	migrating Neurons	Wac+/-	6	6	7404	0	0	0
+CTX-HC	P4	Hippocampus	Ash1l+/-	6	6	10695	0	0	0
+CTX-HC	P4	Hippocampus	Bckdk-/-	6	6	11664	73	38	35
+CTX-HC	P4	Hippocampus	Cul3+/-	6	6	10714	0	0	0
+CTX-HC	P4	Hippocampus	Hnrnpu+/-	6	6	11276	26	1	25
+CTX-HC	P4	Hippocampus	Kdm6b+/-	6	6	11359	0	0	0
+CTX-HC	P4	Hippocampus	Kmt5b+/-	6	6	11936	0	0	0
+CTX-HC	P4	Hippocampus	Ptchd1-/y	6	3	10824	2	1	1
+CTX-HC	P4	Hippocampus	Setd5+/-	6	6	11433	0	0	0
+CTX-HC	P4	Hippocampus	Trip12+/-	6	6	11213	26	6	20
+CTX-HC	P4	Hippocampus	Usp7+/-	6	6	11475	36	13	23
+CTX-HC	P4	Hippocampus	Wac+/-	6	6	11188	0	0	0
+CTX-HC	P4	Int CGE (Vip)	Ash1l+/-	6	6	10433	0	0	0
+CTX-HC	P4	Int CGE (Vip)	Bckdk-/-	6	6	10410	30	19	11
+CTX-HC	P4	Int CGE (Vip)	Cul3+/-	6	6	10774	25	17	8
+CTX-HC	P4	Int CGE (Vip)	Hnrnpu+/-	6	6	10556	17	1	16
+CTX-HC	P4	Int CGE (Vip)	Kdm6b+/-	6	6	10793	0	0	0
+CTX-HC	P4	Int CGE (Vip)	Kmt5b+/-	6	6	11104	0	0	0
+CTX-HC	P4	Int CGE (Vip)	Ptchd1-/y	6	3	9768	8	5	3
+CTX-HC	P4	Int CGE (Vip)	Setd5+/-	6	6	10528	0	0	0
+CTX-HC	P4	Int CGE (Vip)	Trip12+/-	6	6	10556	17	9	8
+CTX-HC	P4	Int CGE (Vip)	Usp7+/-	6	6	11101	1	0	1
+CTX-HC	P4	Int CGE (Vip)	Wac+/-	6	6	10306	0	0	0
+CTX-HC	P4	Choroid Plexus	Ash1l+/-	2	5	2780	0	0	0
+CTX-HC	P4	Choroid Plexus	Bckdk-/-	2	4	2151	0	0	0
+CTX-HC	P4	Choroid Plexus	Cul3+/-	2	6	3460	0	0	0
+CTX-HC	P4	Choroid Plexus	Hnrnpu+/-	2	2	1987	0	0	0
+CTX-HC	P4	Choroid Plexus	Kdm6b+/-	2	5	2967	1	0	1
+CTX-HC	P4	Choroid Plexus	Kmt5b+/-	2	5	3184	0	0	0
+CTX-HC	P4	Choroid Plexus	Ptchd1-/y	2	3	2073	0	0	0
+CTX-HC	P4	Choroid Plexus	Setd5+/-	2	5	3801	0	0	0
+CTX-HC	P4	Choroid Plexus	Trip12+/-	2	4	2788	0	0	0
+CTX-HC	P4	Choroid Plexus	Usp7+/-	2	2	1514	0	0	0
+CTX-HC	P4	Choroid Plexus	Wac+/-	2	4	1757	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Ash1l+/-	6	6	4256	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Bckdk-/-	6	6	4747	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Cul3+/-	6	6	4906	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Hnrnpu+/-	6	6	4570	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Kdm6b+/-	6	5	4137	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Kmt5b+/-	6	6	8310	1	1	0
+CTX-HC	P4	Oligo pre-myelinated	Ptchd1-/y	6	3	3681	1	1	0
+CTX-HC	P4	Oligo pre-myelinated	Setd5+/-	6	6	4599	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Trip12+/-	6	6	4428	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Usp7+/-	6	6	4423	0	0	0
+CTX-HC	P4	Oligo pre-myelinated	Wac+/-	6	6	4107	0	0	0
+CTX-HC	P4	Astrocytes	Ash1l+/-	6	6	6237	0	0	0
+CTX-HC	P4	Astrocytes	Bckdk-/-	6	6	7294	0	0	0
+CTX-HC	P4	Astrocytes	Cul3+/-	6	6	6944	0	0	0
+CTX-HC	P4	Astrocytes	Hnrnpu+/-	6	6	7415	0	0	0
+CTX-HC	P4	Astrocytes	Kdm6b+/-	6	6	7499	0	0	0
+CTX-HC	P4	Astrocytes	Kmt5b+/-	6	6	6763	0	0	0
+CTX-HC	P4	Astrocytes	Ptchd1-/y	6	3	5243	4	4	0
+CTX-HC	P4	Astrocytes	Setd5+/-	6	6	6727	0	0	0
+CTX-HC	P4	Astrocytes	Trip12+/-	6	6	6907	2	0	2
+CTX-HC	P4	Astrocytes	Usp7+/-	6	6	8201	1	1	0
+CTX-HC	P4	Astrocytes	Wac+/-	6	6	7056	0	0	0
+CTX-HC	P4	Ganglionic eminences	Ash1l+/-	6	6	8189	0	0	0
+CTX-HC	P4	Ganglionic eminences	Bckdk-/-	6	6	8751	0	0	0
+CTX-HC	P4	Ganglionic eminences	Cul3+/-	6	6	8486	16	15	1
+CTX-HC	P4	Ganglionic eminences	Hnrnpu+/-	6	6	8314	2	0	2
+CTX-HC	P4	Ganglionic eminences	Kdm6b+/-	6	6	9244	7	7	0
+CTX-HC	P4	Ganglionic eminences	Kmt5b+/-	6	6	8172	0	0	0
+CTX-HC	P4	Ganglionic eminences	Ptchd1-/y	6	3	6840	5	5	0
+CTX-HC	P4	Ganglionic eminences	Setd5+/-	6	6	8056	10	9	1
+CTX-HC	P4	Ganglionic eminences	Trip12+/-	6	6	8928	6	1	5
+CTX-HC	P4	Ganglionic eminences	Usp7+/-	6	6	9739	0	0	0
+CTX-HC	P4	Ganglionic eminences	Wac+/-	6	6	7792	0	0	0
+CTX-HC	P4	Vend	Ash1l+/-	6	6	6927	0	0	0
+CTX-HC	P4	Vend	Bckdk-/-	6	5	6071	4	0	4
+CTX-HC	P4	Vend	Cul3+/-	6	6	6613	11	3	8
+CTX-HC	P4	Vend	Hnrnpu+/-	6	6	7143	1	0	1
+CTX-HC	P4	Vend	Kdm6b+/-	6	6	7711	0	0	0
+CTX-HC	P4	Vend	Kmt5b+/-	6	6	7631	7	2	5
+CTX-HC	P4	Vend	Ptchd1-/y	6	3	5644	24	1	23
+CTX-HC	P4	Vend	Setd5+/-	6	6	7110	0	0	0
+CTX-HC	P4	Vend	Trip12+/-	6	6	7497	3	0	3
+CTX-HC	P4	Vend	Usp7+/-	6	6	8379	0	0	0
+CTX-HC	P4	Vend	Wac+/-	6	6	5942	0	0	0
+CTX-HC	P4	Ependyma	Ash1l+/-	6	5	5874	6	3	3
+CTX-HC	P4	Ependyma	Bckdk-/-	6	6	4394	0	0	0
+CTX-HC	P4	Ependyma	Cul3+/-	6	6	5478	11	5	6
+CTX-HC	P4	Ependyma	Hnrnpu+/-	6	6	4060	1	0	1
+CTX-HC	P4	Ependyma	Kdm6b+/-	6	5	5412	5	2	3
+CTX-HC	P4	Ependyma	Kmt5b+/-	6	5	3861	0	0	0
+CTX-HC	P4	Ependyma	Ptchd1-/y	6	3	3862	89	65	24
+CTX-HC	P4	Ependyma	Setd5+/-	6	6	3434	1	1	0
+CTX-HC	P4	Ependyma	Trip12+/-	6	6	5344	1	0	1
+CTX-HC	P4	Ependyma	Usp7+/-	6	6	5951	0	0	0
+CTX-HC	P4	Ependyma	Wac+/-	6	6	4585	18	6	12
+CTX-HC	P4	Microglia	Ash1l+/-	6	6	6320	0	0	0
+CTX-HC	P4	Microglia	Bckdk-/-	6	5	5657	2	0	2
+CTX-HC	P4	Microglia	Cul3+/-	6	6	6005	19	18	1
+CTX-HC	P4	Microglia	Hnrnpu+/-	6	6	5883	0	0	0
+CTX-HC	P4	Microglia	Kdm6b+/-	6	6	5434	0	0	0
+CTX-HC	P4	Microglia	Kmt5b+/-	6	6	7651	0	0	0
+CTX-HC	P4	Microglia	Ptchd1-/y	6	3	4949	30	27	3
+CTX-HC	P4	Microglia	Setd5+/-	6	6	6013	0	0	0
+CTX-HC	P4	Microglia	Trip12+/-	6	6	5689	0	0	0
+CTX-HC	P4	Microglia	Usp7+/-	6	6	6117	1	0	1
+CTX-HC	P4	Microglia	Wac+/-	6	6	5428	3	3	0
+CTX-HC	P4	Pericytes	Ash1l+/-	5	6	1934	0	0	0
+CTX-HC	P4	Pericytes	Bckdk-/-	5	6	2050	0	0	0
+CTX-HC	P4	Pericytes	Cul3+/-	5	6	2565	0	0	0
+CTX-HC	P4	Pericytes	Hnrnpu+/-	5	6	2496	0	0	0
+CTX-HC	P4	Pericytes	Kdm6b+/-	5	6	3102	0	0	0
+CTX-HC	P4	Pericytes	Kmt5b+/-	5	6	2148	0	0	0
+CTX-HC	P4	Pericytes	Ptchd1-/y	5	3	2097	27	27	0
+CTX-HC	P4	Pericytes	Setd5+/-	5	5	2413	0	0	0
+CTX-HC	P4	Pericytes	Trip12+/-	5	6	2626	0	0	0
+CTX-HC	P4	Pericytes	Usp7+/-	5	6	3008	0	0	0
+CTX-HC	P4	Pericytes	Wac+/-	5	6	2439	0	0	0

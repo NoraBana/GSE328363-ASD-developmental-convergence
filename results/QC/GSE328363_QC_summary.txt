@@ -1,0 +1,625 @@
+==================================================== 
+GSE328363 - QC SUMMARY 
+==================================================== 
+ 
+This report summarizes QC-related metadata 
+already present in the original Seurat objects. 
+ 
+No cells were filtered. 
+No input files were modified. 
+ 
+---------------------------------------------------- 
+FILE: GSE328363_cb_p4_diet_seurat_RNA_assay.rds 
+---------------------------------------------------- 
+ 
+DATASET 
+Cells: 17584 
+Genes: 32285 
+ 
+BIOLOGICAL INFORMATION 
+Tissue: Cerebellum 
+Timepoint: P4 
+Sex: 
+   M = 17584 
+ 
+GENOTYPE 
+   Bckdk-/- = 3613 
+   Trip12+/- = 2510 
+   Kdm6b+/- = 2234 
+   Ash1l+/- = 1844 
+   Usp7+/- = 1189 
+   WT = 1112 
+   Hnrnpu+/- = 1059 
+   Kmt5b+/- = 1014 
+   Ptchd1-/y = 847 
+   Wac+/- = 774 
+   Cul3+/- = 734 
+   Setd5+/- = 654 
+ 
+FINAL CELL-TYPE ANNOTATION 
+   Golgi cells = 5897 
+   Granule cells = 4609 
+   MLI = 1494 
+   Astrocytes = 1024 
+   Bergmann Glia = 750 
+   OPCs = 676 
+   Fibroblasts = 589 
+   Myelin-forming OPCs = 524 
+   Purkinje cells = 440 
+   PLI = 368 
+   Choroid Plexus = 294 
+   Ependymal cells = 284 
+   Microglia = 206 
+   Endothelial cells_stalk = 186 
+   Pericytes = 122 
+   UBC = 121 
+ 
+DOUBLET INFORMATION 
+doublet_class: 
+   singlet = 17584 
+doublet_class_RNA: 
+   singlet = 17584 
+doublet_class_ATAC: 
+   singlet = 17584 
+ 
+QC METRICS 
+nCount_RNA : 
+  N = 17584 
+  Min = 605 
+  Q1 = 2523 
+  Median = 4544 
+  Mean = 6878.3 
+  Q3 = 7915.2 
+  Max = 138750 
+ 
+nFeature_RNA : 
+  N = 17584 
+  Min = 465 
+  Q1 = 1451 
+  Median = 2142 
+  Mean = 2450.9 
+  Q3 = 3072 
+  Max = 11529 
+ 
+percent.mt : 
+  N = 17584 
+  Min = 0 
+  Q1 = 0.052102 
+  Median = 0.12341 
+  Mean = 0.19909 
+  Q3 = 0.24926 
+  Max = 4.6058 
+ 
+nCount_ATAC : 
+  N = 17584 
+  Min = 292 
+  Q1 = 2245 
+  Median = 4065 
+  Mean = 5748.6 
+  Q3 = 7257 
+  Max = 97003 
+ 
+nFeature_ATAC : 
+  N = 17584 
+  Min = 282 
+  Q1 = 2086.8 
+  Median = 3646 
+  Mean = 4656.6 
+  Q3 = 6086 
+  Max = 41059 
+ 
+nucleosome_signal : 
+  N = 17584 
+  Min = 0.20225 
+  Q1 = 0.50815 
+  Median = 0.56651 
+  Mean = 0.57966 
+  Q3 = 0.63498 
+  Max = 1.3745 
+ 
+nucleosome_percentile : 
+  N = 17584 
+  Min = 0 
+  Q1 = 0.27 
+  Median = 0.53 
+  Mean = 0.52332 
+  Q3 = 0.78 
+  Max = 1 
+ 
+TSS.enrichment : 
+  N = 17584 
+  Min = 1.6384 
+  Q1 = 3.8906 
+  Median = 4.6688 
+  Mean = 4.7728 
+  Q3 = 5.4733 
+  Max = 26.773 
+ 
+TSS.percentile : 
+  N = 17584 
+  Min = 0 
+  Q1 = 0.24 
+  Median = 0.49 
+  Mean = 0.49951 
+  Q3 = 0.76 
+  Max = 1 
+ 
+MISSING VALUES IN QC METRICS 
+   nCount_RNA = 0 
+   nFeature_RNA = 0 
+   percent.mt = 0 
+   nCount_ATAC = 0 
+   nFeature_ATAC = 0 
+   nucleosome_signal = 0 
+   nucleosome_percentile = 0 
+   TSS.enrichment = 0 
+   TSS.percentile = 0 
+ 
+---------------------------------------------------- 
+FILE: GSE328363_cx_e14_diet_seurat_RNA_assay.rds 
+---------------------------------------------------- 
+ 
+DATASET 
+Cells: 66969 
+Genes: 32285 
+ 
+BIOLOGICAL INFORMATION 
+Tissue: Forebrain 
+Timepoint: E14.5 
+Sex: 
+   F = 31964 
+   M = 35005 
+ 
+GENOTYPE 
+   Kdm6b+/- = 7959 
+   Wac+/- = 7897 
+   Kmt5b+/- = 7850 
+   Cul3+/- = 7526 
+   Trip12+/- = 7263 
+   Hnrnpu+/- = 5977 
+   Ash1l+/- = 5062 
+   Bckdk-/- = 4105 
+   Setd5+/- = 3726 
+   Usp7+/- = 3334 
+   WT = 3319 
+   Ptchd1-/y = 2951 
+ 
+FINAL CELL-TYPE ANNOTATION 
+   Cortical Plate = 27019 
+   RG = 14973 
+   SVZ (migrating) = 6507 
+   Interneurons MGE = 5514 
+   int Progenitors = 4626 
+   Ganglionic eminences = 4412 
+   SVZ (proliferating) = 1937 
+   Layer I (Cajal-Retzius) = 1076 
+   Cortical hem = 491 
+   Pericytes = 240 
+   Microglia = 125 
+   Polydendrocytes = 49 
+ 
+DOUBLET INFORMATION 
+doublet_class: 
+   singlet = 66969 
+doublet_class_RNA: 
+   singlet = 66969 
+doublet_class_ATAC: 
+   singlet = 66969 
+ 
+QC METRICS 
+nCount_RNA : 
+  N = 66969 
+  Min = 529 
+  Q1 = 2245 
+  Median = 3117 
+  Mean = 3557.7 
+  Q3 = 4382 
+  Max = 17266 
+ 
+nFeature_RNA : 
+  N = 66969 
+  Min = 453 
+  Q1 = 1387 
+  Median = 1755 
+  Mean = 1859 
+  Q3 = 2218 
+  Max = 5365 
+ 
+percent.mt : 
+  N = 66969 
+  Min = 0 
+  Q1 = 0.27004 
+  Median = 0.57143 
+  Mean = 0.83114 
+  Q3 = 1.1103 
+  Max = 4.9976 
+ 
+nCount_ATAC : 
+  N = 66969 
+  Min = 263 
+  Q1 = 2117 
+  Median = 3783 
+  Mean = 4471.1 
+  Q3 = 5894 
+  Max = 55915 
+ 
+nFeature_ATAC : 
+  N = 66969 
+  Min = 257 
+  Q1 = 1982 
+  Median = 3384 
+  Mean = 3765.5 
+  Q3 = 5027 
+  Max = 25631 
+ 
+nucleosome_signal : 
+  N = 66969 
+  Min = 0.18647 
+  Q1 = 0.46548 
+  Median = 0.50491 
+  Mean = 0.51428 
+  Q3 = 0.55204 
+  Max = 1.1557 
+ 
+nucleosome_percentile : 
+  N = 66969 
+  Min = 0 
+  Q1 = 0.24 
+  Median = 0.49 
+  Mean = 0.49744 
+  Q3 = 0.75 
+  Max = 1 
+ 
+TSS.enrichment : 
+  N = 66969 
+  Min = 1.7411 
+  Q1 = 4.8452 
+  Median = 5.4772 
+  Mean = 5.5574 
+  Q3 = 6.1512 
+  Max = 50.35 
+ 
+TSS.percentile : 
+  N = 66969 
+  Min = 0 
+  Q1 = 0.24 
+  Median = 0.5 
+  Mean = 0.49981 
+  Q3 = 0.76 
+  Max = 1 
+ 
+MISSING VALUES IN QC METRICS 
+   nCount_RNA = 0 
+   nFeature_RNA = 0 
+   percent.mt = 0 
+   nCount_ATAC = 0 
+   nFeature_ATAC = 0 
+   nucleosome_signal = 0 
+   nucleosome_percentile = 0 
+   TSS.enrichment = 0 
+   TSS.percentile = 0 
+ 
+---------------------------------------------------- 
+FILE: GSE328363_cx_p14_diet_seurat_RNA_assay.rds 
+---------------------------------------------------- 
+ 
+DATASET 
+Cells: 59974 
+Genes: 32285 
+ 
+BIOLOGICAL INFORMATION 
+Tissue: CTX-HC 
+Timepoint: P14 
+Sex: 
+   F = 29027 
+   M = 30947 
+ 
+GENOTYPE 
+   Trip12+/- = 6985 
+   WT = 6641 
+   Ash1l+/- = 6119 
+   Hnrnpu+/- = 5961 
+   Bckdk-/- = 5128 
+   Setd5+/- = 4907 
+   Cul3+/- = 4727 
+   Wac+/- = 4449 
+   Kmt5b+/- = 4369 
+   Usp7+/- = 3816 
+   Ptchd1-/y = 3448 
+   Kdm6b+/- = 3424 
+ 
+FINAL CELL-TYPE ANNOTATION 
+   Astrocytes = 7468 
+   Layer II/III = 6320 
+   Layer IV = 5221 
+   Layer V/VI NP = 5100 
+   Layer VI CThPN = 4744 
+   OPCs = 3517 
+   Hippocampus = 3201 
+   Layer VI = 2926 
+   Layer V = 2735 
+   Int Pvalb = 2207 
+   Microglia = 2054 
+   Layer V/VI ET = 1916 
+   Oligo post-mitotic = 1808 
+   Int Sst = 1725 
+   Oligo pre-myelinated = 1530 
+   VLMC = 1312 
+   Int Lamp5 = 1094 
+   Vend = 886 
+   CA1-Subiculum PN = 879 
+   Int Vip = 870 
+   Claustrum = 804 
+   Int Sncg (Vip) = 442 
+   Pericytes = 375 
+   Layer I (Cajal-Retzius) = 350 
+   Choroid Plexus = 263 
+   Ependyma = 227 
+ 
+DOUBLET INFORMATION 
+doublet_class: 
+   singlet = 59974 
+doublet_class_RNA: 
+   singlet = 59974 
+doublet_class_ATAC: 
+   singlet = 59974 
+ 
+QC METRICS 
+nCount_RNA : 
+  N = 59974 
+  Min = 501 
+  Q1 = 2692 
+  Median = 5206 
+  Mean = 6279.5 
+  Q3 = 8284 
+  Max = 141940 
+ 
+nFeature_RNA : 
+  N = 59974 
+  Min = 378 
+  Q1 = 1468 
+  Median = 2259 
+  Mean = 2326.1 
+  Q3 = 3000 
+  Max = 11585 
+ 
+percent.mt : 
+  N = 59974 
+  Min = 0 
+  Q1 = 0.035511 
+  Median = 0.078475 
+  Mean = 0.13944 
+  Q3 = 0.1529 
+  Max = 4.9726 
+ 
+nCount_ATAC : 
+  N = 59974 
+  Min = 201 
+  Q1 = 1800 
+  Median = 2997.5 
+  Mean = 3530.1 
+  Q3 = 4556 
+  Max = 46037 
+ 
+nFeature_ATAC : 
+  N = 59974 
+  Min = 192 
+  Q1 = 1712 
+  Median = 2798 
+  Mean = 3194.8 
+  Q3 = 4164.8 
+  Max = 28473 
+ 
+nucleosome_signal : 
+  N = 59974 
+  Min = 0.15882 
+  Q1 = 0.49942 
+  Median = 0.5642 
+  Mean = 0.57508 
+  Q3 = 0.64188 
+  Max = 1.3295 
+ 
+nucleosome_percentile : 
+  N = 59974 
+  Min = 0 
+  Q1 = 0.27 
+  Median = 0.54 
+  Mean = 0.52683 
+  Q3 = 0.79 
+  Max = 1 
+ 
+TSS.enrichment : 
+  N = 59974 
+  Min = 1.5216 
+  Q1 = 3.4069 
+  Median = 4.1739 
+  Mean = 4.3295 
+  Q3 = 5.0208 
+  Max = 33.766 
+ 
+TSS.percentile : 
+  N = 59974 
+  Min = 0 
+  Q1 = 0.27 
+  Median = 0.55 
+  Mean = 0.52823 
+  Q3 = 0.79 
+  Max = 1 
+ 
+MISSING VALUES IN QC METRICS 
+   nCount_RNA = 0 
+   nFeature_RNA = 0 
+   percent.mt = 0 
+   nCount_ATAC = 0 
+   nFeature_ATAC = 0 
+   nucleosome_signal = 0 
+   nucleosome_percentile = 0 
+   TSS.enrichment = 0 
+   TSS.percentile = 0 
+ 
+---------------------------------------------------- 
+FILE: GSE328363_cx_p4_diet_seurat_RNA_assay.rds 
+---------------------------------------------------- 
+ 
+DATASET 
+Cells: 56260 
+Genes: 32285 
+ 
+BIOLOGICAL INFORMATION 
+Tissue: CTX-HC 
+Timepoint: P4 
+Sex: 
+   F = 25609 
+   M = 30651 
+ 
+GENOTYPE 
+   Kmt5b+/- = 6983 
+   Cul3+/- = 5667 
+   Usp7+/- = 4818 
+   Hnrnpu+/- = 4779 
+   Setd5+/- = 4723 
+   Kdm6b+/- = 4600 
+   Wac+/- = 4586 
+   Trip12+/- = 4571 
+   Bckdk-/- = 4310 
+   Ash1l+/- = 4124 
+   Ptchd1-/y = 3990 
+   WT = 3109 
+ 
+FINAL CELL-TYPE ANNOTATION 
+   Layer II/IV = 10744 
+   Layer V/VI DLCPN = 6990 
+   Layer V/VI CThPN = 5440 
+   Int MGE (Sst) = 4519 
+   Layer V/VI NP = 4495 
+   Astrocytes (immature) = 3982 
+   Int MGE (Pvalb) = 3179 
+   OPCs = 2942 
+   Int CGE (Vip) = 2143 
+   Hippocampus = 1798 
+   CA1-Subiculum PN = 1681 
+   Astrocytes = 1297 
+   Ganglionic eminences = 1294 
+   migrating Neurons = 1242 
+   VLMC = 1130 
+   Microglia = 726 
+   Vend = 681 
+   Layer I (Cajal-Retzius) = 549 
+   Oligo pre-myelinated = 471 
+   Pericytes = 367 
+   Ependyma = 354 
+   Choroid Plexus = 236 
+ 
+DOUBLET INFORMATION 
+doublet_class: 
+   singlet = 56260 
+doublet_class_RNA: 
+   singlet = 56260 
+doublet_class_ATAC: 
+   singlet = 56260 
+ 
+QC METRICS 
+nCount_RNA : 
+  N = 56260 
+  Min = 500 
+  Q1 = 2545 
+  Median = 4213 
+  Mean = 5176.3 
+  Q3 = 6677 
+  Max = 44006 
+ 
+nFeature_RNA : 
+  N = 56260 
+  Min = 385 
+  Q1 = 1489 
+  Median = 2110 
+  Mean = 2254.6 
+  Q3 = 2854 
+  Max = 7901 
+ 
+percent.mt : 
+  N = 56260 
+  Min = 0 
+  Q1 = 0.12412 
+  Median = 0.27165 
+  Mean = 0.44622 
+  Q3 = 0.5499 
+  Max = 4.9948 
+ 
+nCount_ATAC : 
+  N = 56260 
+  Min = 259 
+  Q1 = 1664 
+  Median = 2714.5 
+  Mean = 3223.6 
+  Q3 = 4228 
+  Max = 33536 
+ 
+nFeature_ATAC : 
+  N = 56260 
+  Min = 257 
+  Q1 = 1579 
+  Median = 2522 
+  Mean = 2887 
+  Q3 = 3790 
+  Max = 23014 
+ 
+nucleosome_signal : 
+  N = 56260 
+  Min = 0.24257 
+  Q1 = 0.51159 
+  Median = 0.56556 
+  Mean = 0.57331 
+  Q3 = 0.62561 
+  Max = 1.2953 
+ 
+nucleosome_percentile : 
+  N = 56260 
+  Min = 0 
+  Q1 = 0.26 
+  Median = 0.52 
+  Mean = 0.51384 
+  Q3 = 0.77 
+  Max = 1 
+ 
+TSS.enrichment : 
+  N = 56260 
+  Min = 1.4037 
+  Q1 = 3.6676 
+  Median = 4.3512 
+  Mean = 4.5114 
+  Q3 = 5.1612 
+  Max = 24.842 
+ 
+TSS.percentile : 
+  N = 56260 
+  Min = 0 
+  Q1 = 0.26 
+  Median = 0.52 
+  Mean = 0.51709 
+  Q3 = 0.77 
+  Max = 1 
+ 
+MISSING VALUES IN QC METRICS 
+   nCount_RNA = 0 
+   nFeature_RNA = 0 
+   percent.mt = 0 
+   nCount_ATAC = 0 
+   nFeature_ATAC = 0 
+   nucleosome_signal = 0 
+   nucleosome_percentile = 0 
+   TSS.enrichment = 0 
+   TSS.percentile = 0 
+ 
+==================================================== 
+QC summary finished successfully 
+==================================================== 
+ 
+Files processed: 4 
+Output: results/GSE328363_QC_summary.txt 
+ 
+IMPORTANT: 
+No cells were filtered. 
+No input RDS files were modified. 
+QC thresholds have NOT been chosen yet. 
+ 

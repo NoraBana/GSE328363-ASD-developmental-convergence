@@ -1,0 +1,1296 @@
+gene	direction	max_n_models	models	n_contexts	contexts	mean_log2FC	min_padj	human_gene	hgnc_id
+Brinp2	down	9	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.853355675288576	4.292228789598016e-13	BRINP2	HGNC:13746
+Negr1	down	8	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.6049074787472506	1.344775747515184e-9	NEGR1	HGNC:17302
+Actr3b	down	7	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.7903086315919363	3.964627708349034e-7	ACTR3B	HGNC:17256
+Arhgap44	down	7	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.5754462499340993	8.03921535338919e-6	ARHGAP44	HGNC:29096
+Astn2	down	7	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	5	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | OPCs ; Cerebellum | P4 | Choroid Plexus	-1.719811625787896	8.776059642793949e-7	ASTN2	HGNC:17021
+Atp2c1	down	7	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5141881796316687	9.330711960465254e-4	ATP2C1	HGNC:13211
+Camk2a	down	7	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.8233338016914373	9.406682857905364e-7	CAMK2A	HGNC:1460
+Car10	down	7	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	5	CTX-HC | P14 | Layer IV ; CTX-HC | P14 | Layer VI ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-1.2623608752485769	1.901632751871043e-5	NA	NA
+Col23a1	down	7	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Setd5+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.9727959775279146	0.00150148820676658	COL23A1	HGNC:22990
+Csmd1	down	7	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	8	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs ; Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical hem	-1.348440144581507	3.711214697955976e-7	CSMD1	HGNC:14026
+Gabra1	down	7	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-,Wac+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.8680037347885096	0.0010223877076895	GABRA1	HGNC:4075
+Kcnip4	down	7	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	6	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	-0.8545483473848953	5.948700577586992e-6	KCNIP4	HGNC:30083
+Lncpint	down	7	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-1.5584882133456532	2.9898720967673055e-5	LINC-PINT	HGNC:26885
+Pde8b	down	7	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.96523967830835	8.900787127546555e-5	PDE8B	HGNC:8794
+Pld5	down	7	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.1378416879588171	4.95733239713178e-5	PLD5	HGNC:26879
+Prr16	down	7	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.9410637677083578	3.0517800101171446e-5	PRR16	HGNC:29654
+AC149090.1	down	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	9	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-1.2123657401285473	4.597690107440695e-10	NA	NA
+Camk1d	down	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Wac+/-	11	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs ; CTX-HC | P4 | Vend	-1.154278435888682	1.0377855875268243e-9	CAMK1D	HGNC:19341
+Cdh12	down	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	5	CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.8382994077288175	9.461861555890446e-4	CDH12	HGNC:1751
+Cntnap2	down	6	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Wac+/-	6	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Myelin-forming OPCs	-2.0452558981829028	5.571148205761765e-6	CNTNAP2	HGNC:13830
+Dlgap2	down	6	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	4	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.852237396447813	6.496209189525058e-4	DLGAP2	HGNC:2906
+Gm15155	down	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.988213855551193	1.546590830335135e-4	NA	NA
+Gm20713	down	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.1453705330060304	6.599294842912049e-5	NA	NA
+Gpc5	down	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | OPCs ; Cerebellum | P4 | Choroid Plexus	-2.3284279297968036	2.593519317684217e-4	GPC5	HGNC:4453
+Il1rapl1	down	6	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	7	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-1.0614024921365406	3.175185208306226e-4	IL1RAPL1	HGNC:5996
+Kctd16	down	6	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Layer II/IV	-1.0060806611413613	0.00121747514528727	KCTD16	HGNC:29244
+Mlip	down	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.6680597762730719	0.01066470222127631	MLIP	HGNC:21355
+Myrip	down	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.8593238610693789	3.429535589141773e-4	MYRIP	HGNC:19156
+Ntm	down	6	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	7	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs ; Cerebellum | P4 | Choroid Plexus	-1.015576072388496	1.1902815621240498e-5	NTM	HGNC:17941
+Rorb	down	6	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5614515466191113	5.731254699418581e-5	RORB	HGNC:10259
+Gm3764	up	6	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.5769537537890921	2.1016418887774812e-4	MIR9-1HG	HGNC:30780
+L3mbtl3	up	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.7122578122284694	9.46724796219423e-5	L3MBTL3	HGNC:23035
+Mpp6	up	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.4662845798685575	0.00140996046956772	NA	NA
+Nrp1	up	6	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	1	CTX-HC | P4 | Layer II/IV	0.9269731084546056	0.00193233651449218	NRP1	HGNC:8004
+Rtn1	up	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	11	CTX-HC | P14 | Claustrum ; CTX-HC | P14 | Hippocampus ; CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer IV ; CTX-HC | P14 | Layer V ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer V/VI NP ; CTX-HC | P14 | Layer VI ; CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Pvalb)	0.6049560870340255	9.211642020590384e-7	RTN1	HGNC:10467
+Tuba1a	up	6	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	7	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.8078561682142431	0.00179199997038695	TUBA1A	HGNC:20766
+Tubb5	up	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	11	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	0.8980088005698167	7.383069806268107e-5	TUBB	HGNC:20778
+Vav3	up	6	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	1.4887950736018178	2.11390291645926e-6	VAV3	HGNC:12659
+Atp2b2	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.5347191821477467	3.1414753732185486e-5	ATP2B2	HGNC:815
+Atrnl1	down	5	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.6077055133973401	1.1237259385016503e-4	ATRNL1	HGNC:29063
+B3galt1	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-3.8483551146239474	0.00695029870436896	B3GALT1	HGNC:916
+Brinp3	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Granule cells	-2.501015693326994	2.6121594513335924e-4	BRINP3	HGNC:22393
+Cacna1c	down	5	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus	-2.7011288551064343	6.787237521298043e-4	CACNA1C	HGNC:1390
+Cdkl5	down	5	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.6444249126416116	4.180361931368756e-4	CDKL5	HGNC:11411
+Chgb	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6726762040413696	0.01806682697172664	CHGB	HGNC:1930
+Cmss1	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	10	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	-1.242056000654667	3.990466976258907e-10	CMSS1	HGNC:28666
+Cnksr2	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	6	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.6983737395131673	1.2326274404078905e-6	CNKSR2	HGNC:19701
+Cntn4	down	5	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	7	CTX-HC | P14 | Layer V/VI NP ; CTX-HC | P14 | Layer VI ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.7055550512648763	1.9908156245700073e-8	CNTN4	HGNC:2174
+Dalrd3	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.9376834109372078	7.003737107934873e-5	DALRD3	HGNC:25536
+Dcbld2	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.9986329417282888	1.4711546143856544e-5	DCBLD2	HGNC:24627
+Frmpd4	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Setd5+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | MLI	-0.9406739447328454	2.2496436476592187e-6	FRMPD4	HGNC:29007
+Fstl4	down	5	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.6181158680452224	0.00118725468571632	FSTL4	HGNC:21389
+Gabrb1	down	5	Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) ; Forebrain | E14.5 | Cortical hem ; Forebrain | E14.5 | RG	-1.5003083146969811	0.00798839523944658	GABRB1	HGNC:4081
+Gabrb2	down	5	Ash1l+/-,Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; Cerebellum | P4 | Choroid Plexus	-3.1677917999600513	0.00237202742566828	GABRB2	HGNC:4082
+Galnt18	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.6625555086904563	1.151721763685525e-4	GALNT18	HGNC:30488
+Gm15283	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | OPCs	-1.0732421761831883	0.00328864889412696	NA	NA
+Gm16599	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Setd5+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.1574243430210485	1.9501190776718977e-6	NA	NA
+Gm26917	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	10	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	-1.0591497718939886	5.446364099836969e-6	NA	NA
+Gm34544	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-2.723954693793974	1.8304147416066495e-8	NA	NA
+Gm38393	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.7430203253760703	1.572308890404732e-4	NA	NA
+Gm42418	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-	14	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Ependyma ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs ; CTX-HC | P4 | VLMC ; CTX-HC | P4 | Vend	-1.1016980100198297	8.277830260895656e-8	NA	NA
+Gpam	down	5	Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Usp7+/-,Wac+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.296993873105858	9.589091608852312e-4	GPAM	HGNC:24865
+Gpr158	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.6607357532293707	3.161654362850193e-5	GPR158	HGNC:23689
+Hecw2	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5857773257917023	0.00495998488520933	HECW2	HGNC:29853
+Hexb	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	5	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-1.314626608375001	1.5128048624825214e-6	HEXB	HGNC:4879
+Ipcef1	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.9238174829545353	1.9590987768496528e-4	IPCEF1	HGNC:21204
+Itga8	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.9143072215005812	1.4939126493533732e-5	ITGA8	HGNC:6144
+Jarid2	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.557329911839789	0.00802320895754575	JARID2	HGNC:6196
+Kirrel3	down	5	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-4.889109924934218	3.351756749877275e-4	KIRREL3	HGNC:23204
+Lingo2	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-2.089089633709748	2.9199899003709383e-4	LINGO2	HGNC:21207
+Mapk10	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.5357691351134136	0.00109887462446103	MAPK10	HGNC:6872
+Osbp2	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6497406879563538	1.5181655695203477e-5	OSBP2	HGNC:8504
+Oxr1	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV	-0.9995713156594146	1.8298394322718826e-5	OXR1	HGNC:15822
+Pcdh11x	down	5	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.548584450415735	0.00853839567202219	PCDH11X	HGNC:8656
+Pcdh11x	down	5	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.548584450415735	0.00853839567202219	PCDH11Y	HGNC:15813
+Pcsk2	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	4	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.8482625460231829	1.0416150875166534e-5	PCSK2	HGNC:8744
+Prkcb	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | OPCs	-0.6355446523729367	2.259813682193923e-4	PRKCB	HGNC:9395
+Rims2	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	7	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.6386788709499579	5.5245722474106735e-8	RIMS2	HGNC:17283
+Rora	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) ; Forebrain | E14.5 | RG	-0.5829901878893747	0.00488971141916721	RORA	HGNC:10258
+Rsrc1	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4238209422175721	0.01085544391110339	RSRC1	HGNC:24152
+Rtl4	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | OPCs	-0.954273247938712	0.00152757584064642	RTL4	HGNC:25214
+Sorbs2	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P4 | Layer II/IV	-0.4280453759332815	5.3863033677993495e-5	SORBS2	HGNC:24098
+Sorcs2	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.7656275238751968	0.0031031163110961002	SORCS2	HGNC:16698
+Stxbp5l	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.8146509996709465	2.591301887201569e-4	STXBP5L	HGNC:30757
+Thsd4	down	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.9329267587130252	0.00891772893183007	THSD4	HGNC:25835
+Thsd7a	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.8997794000646567	8.071477719185644e-5	THSD7A	HGNC:22207
+Thsd7b	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | OPCs ; Cerebellum | P4 | MLI	-1.3590703010884515	2.555707782252492e-4	THSD7B	HGNC:29348
+Unc5d	down	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | Cortical Plate	-0.6220208284409714	2.1072133848582317e-4	UNC5D	HGNC:18634
+Zfp407	down	5	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.6207546783509732	1.707451467696798e-4	ZNF407	HGNC:19904
+Actb	up	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	8	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	0.7273119947064435	8.071477719185644e-5	ACTB	HGNC:132
+Casp3	up	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	0.79454002902521	0.00529282764673217	CASP3	HGNC:1504
+Hsp90aa1	up	5	Ash1l+/-,Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	0.8018926523638704	8.33813375588098e-4	HSP90AA1	HGNC:5253
+Hsp90aa1	up	5	Ash1l+/-,Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	0.8018926523638704	8.33813375588098e-4	HSP90AA4P	HGNC:5255
+Idh1	up	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.6773341894213765	3.1261443933972325e-4	IDH1	HGNC:5382
+Mapt	up	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	5	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.5447374229819014	0.00281678001206517	MAPT	HGNC:6893
+Mllt3	up	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Usp7+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.6604690710996894	0.00141472675245906	MLLT3	HGNC:7136
+Nnat	up	5	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Trip12+/-,Wac+/-	5	CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	1.0388977740586582	6.224572503814822e-5	NNAT	HGNC:7860
+Slc38a1	up	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Wac+/-	1	CTX-HC | P4 | Layer II/IV	0.5930558036182068	3.145521236830656e-6	SLC38A1	HGNC:13447
+Sox4	up	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	4	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | OPCs	0.966631267134266	3.401634310732168e-5	SOX4	HGNC:11200
+St6gal1	up	5	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	1.356880264494476	3.397552975612044e-4	ST6GAL1	HGNC:10860
+2900026A02Rik	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.8339665168144466	1.535412727553732e-5	KIAA1671	HGNC:29345
+4930419G24Rik	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-1.1580453832524735	3.936002457989036e-4	NA	NA
+4930445B16Rik	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.641908304844213	0.00148179429500556	NA	NA
+A230006K03Rik	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	5	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | MLI	-1.014215195320933	1.8772041035092663e-4	NA	NA
+AY036118	down	4	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	15	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Ependyma ; CTX-HC | P4 | Ganglionic eminences ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs ; CTX-HC | P4 | VLMC ; CTX-HC | P4 | Vend	-1.2668423296379945	1.1608933774997656e-11	NA	NA
+Adcy8	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-1.0287673497365049	0.00263970756207305	ADCY8	HGNC:239
+Add3	down	4	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.5432225015989743	0.01428413803960326	ADD3	HGNC:245
+Adgrl3	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-3.8203371114210465	6.354116011008758e-4	ADGRL3	HGNC:20974
+Alk	down	4	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.893012765865733	0.00548532847681053	ALK	HGNC:427
+Anks1b	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P14 | Layer II/III ; Cerebellum | P4 | Choroid Plexus	-2.8095816958118185	2.426342345533456e-5	ANKS1B	HGNC:24600
+Antxr2	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.7463153946862409	0.02201707690094155	ANTXR2	HGNC:21732
+App	down	4	Bckdk-/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4820753279694557	0.00545977899389447	APP	HGNC:620
+Arpp21	down	4	Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-6.336882256104396	5.024609531559377e-4	ARPP21	HGNC:16968
+Atp13a4	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-1.3707737638465105	0.01068518822869729	ATP13A4	HGNC:25422
+Atp1b1	down	4	Ash1l+/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4038701900136687	0.00494519423152816	ATP1B1	HGNC:804
+Atp2a2	down	4	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.5771514299487315	0.00618233785914346	ATP2A2	HGNC:812
+Brinp1	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV	-0.9539170209414664	0.00300435443843045	BRINP1	HGNC:2687
+C77080	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-2.868427311056392	4.71236616158199e-4	NA	NA
+Ccser1	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb)	-0.5399367135361814	0.01165450082887711	CCSER1	HGNC:29349
+Cdc42bpa	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4410955607813911	5.3836300447604e-4	CDC42BPA	HGNC:1737
+Clu	down	4	Ash1l+/-,Cul3+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	-2.127387483605765	0.00453519884410449	CLU	HGNC:2095
+Cntn6	down	4	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; Cerebellum | P4 | Choroid Plexus	-2.1784843740474096	0.00368728384095825	CNTN6	HGNC:2176
+Cntnap5a	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | MLI	-2.048936327310025	8.071477719185644e-5	CNTNAP5	HGNC:18748
+Cpeb4	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Layer II/IV	-0.5619046174067869	0.01692668661454779	CPEB4	HGNC:21747
+Cpne4	down	4	Ash1l+/-,Bckdk-/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6409589064807517	5.083745692459056e-4	CPNE4	HGNC:2317
+Csmd2	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; Cerebellum | P4 | Choroid Plexus	-2.1055784618227515	0.0019930728085713	CSMD2	HGNC:19290
+Csmd3	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	3	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI CThPN ; Cerebellum | P4 | Choroid Plexus	-1.9032563179745177	2.426342345533456e-5	CSMD3	HGNC:19291
+Ctnnd2	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-2.488281597463122	3.4090188362164917e-4	CTNND2	HGNC:2516
+Dgki	down	4	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.44999798068828933	1.053871566106024e-4	DGKI	HGNC:2855
+Dync1i1	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.5102464002757287	4.637153057861397e-4	DYNC1I1	HGNC:2963
+Eml5	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.6175428332473115	0.00491102641873542	EML5	HGNC:18197
+Esrrg	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.8509698666362842	0.00894957995969124	ESRRG	HGNC:3474
+Fam155a	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-2.9733347694784396	3.171204817438547e-5	NA	NA
+Gabbr2	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4533834834102179	0.00199329414419218	GABBR2	HGNC:4507
+Galnt13	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-	5	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-1.571640346269413	2.555707782252492e-4	GALNT13	HGNC:23242
+Gm12709	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.2270725616533833	4.103423818688425e-4	NA	NA
+Gm15564	down	4	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-2.3230386614254925	3.0825877651333656e-11	NA	NA
+Gm31356	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.8581776258658271	8.6732666080106e-5	NA	NA
+Gm48747	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV	-0.9778053668714844	0.00108790524409933	NA	NA
+Gpcpd1	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5761556366299461	4.604180708612e-5	GPCPD1	HGNC:26957
+Gpm6a	down	4	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.518690585324169	0.00102834644635115	GPM6A	HGNC:4460
+Grb14	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6032045206774324	2.1016418887774812e-4	GRB14	HGNC:4565
+Gria1	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5381547469047059	4.991557399419368e-4	GRIA1	HGNC:4571
+Grik2	down	4	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | RG	-2.409506374924134	3.2348383301582886e-5	GRIK2	HGNC:4580
+Grin2a	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.7061216599207971	0.00303164821663804	GRIN2A	HGNC:4585
+Grm1	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus	-3.0949328130648137	0.00389221815022977	GRM1	HGNC:4593
+Grm5	down	4	Bckdk-/-,Cul3+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Myelin-forming OPCs	-4.314034859506278	6.230566107229542e-4	GRM5	HGNC:4597
+Inpp4b	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.6992655944221251	0.00501745800291503	INPP4B	HGNC:6075
+Kcnd2	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; Cerebellum | P4 | Choroid Plexus	-1.879970593366689	1.0810577562679491e-6	KCND2	HGNC:6238
+Kcnma1	down	4	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-,Usp7+/-	5	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; Forebrain | E14.5 | Cortical Plate	-0.5346725709648592	0.00307019491338991	KCNMA1	HGNC:6284
+Kcnq3	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.5752776205522212	3.297830034504588e-4	KCNQ3	HGNC:6297
+Kcnt1	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.8974009665115062	2.4960541462108683e-4	KCNT1	HGNC:18865
+Kcnt2	down	4	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.650409470011418	0.00721747329809178	KCNT2	HGNC:18866
+Krt12	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.2813983130291584	1.0082402096422409e-4	KRT12	HGNC:6414
+Lars2	down	4	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	8	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-1.4283240910871686	6.564695777016658e-17	LARS2	HGNC:17095
+Las1l	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.853517544836674	8.845013867778391e-4	LAS1L	HGNC:25726
+Lrba	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6199062711634735	0.00271905330779461	LRBA	HGNC:1742
+Lrp1b	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P14 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-1.6801742412985874	3.492023465471115e-4	LRP1B	HGNC:6693
+Lrrc4c	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	3	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-2.537192111805736	1.0810577562679491e-6	LRRC4C	HGNC:29317
+Lrrtm4	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; Cerebellum | P4 | Choroid Plexus	-3.2335688749306177	4.1926169426839205e-4	LRRTM4	HGNC:19411
+Lsamp	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; Cerebellum | P4 | Choroid Plexus	-2.8533149377731486	1.8722623698150037e-6	LSAMP	HGNC:6705
+Luzp2	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	1	CTX-HC | P4 | Int MGE (Pvalb)	-1.0119223382476368	0.00282960347353823	LUZP2	HGNC:23206
+Map7	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-1.284179398459941	1.0223629646623455e-5	MAP7	HGNC:6869
+Mdga2	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.897131899326455	2.486834904930728e-5	MDGA2	HGNC:19835
+Mgat5	down	4	Ash1l+/-,Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.6276195291471293	0.00386875467937712	MGAT5	HGNC:7049
+Myef2	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	5	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.5162553540361696	6.23804465438447e-5	MYEF2	HGNC:17940
+Myt1l	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.412679146557027	6.937229211310144e-4	MYT1L	HGNC:7623
+Nell1	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Layer II/IV	-1.044075721011312	1.546590830335135e-4	NELL1	HGNC:7750
+Neto1	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.9652540582575098	2.2358454684565733e-4	NETO1	HGNC:13823
+Nkain2	down	4	Ash1l+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-4.55089490505448	7.498390523279369e-4	NKAIN2	HGNC:16443
+Nrg1	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Usp7+/-,Wac+/-	6	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Myelin-forming OPCs ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-1.7708652523260568	1.850436905445433e-6	NRG1	HGNC:7997
+Nrg3	down	4	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	4	Cerebellum | P4 | Astrocytes ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Myelin-forming OPCs ; Forebrain | E14.5 | Cortical Plate	-3.044420571003236	1.2978944777400299e-20	NRG3	HGNC:7999
+Nrxn1	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-2.133282781150146	5.875197220159424e-7	NRXN1	HGNC:8008
+Opcml	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	CTX-HC | P4 | OPCs ; Cerebellum | P4 | Choroid Plexus	-3.374184550084262	3.0881103991303667e-4	OPCML	HGNC:8143
+Oprm1	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.7572288313189488	0.00307019491338991	OPRM1	HGNC:8156
+Otud7a	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.6598538516954835	6.835443951229878e-5	OTUD7A	HGNC:20718
+Peg3	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.7403279477582221	8.071477719185644e-5	PEG3	HGNC:8826
+Phf20l1	down	4	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.5160942227472092	8.054776502721485e-5	PHF20L1	HGNC:24280
+Pitpnm3	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.0148656226047073	4.588983914003817e-4	PITPNM3	HGNC:21043
+Plppr4	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.6706176790620194	0.00115196696671804	PLPPR4	HGNC:23496
+Pnpt1	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Sst)	-0.90836555115745	0.02527469131441537	PNPT1	HGNC:23166
+Prex2	down	4	Cul3+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.0830089176099622	0.01575677614501901	PREX2	HGNC:22950
+Ptprg	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV	-0.5793855313404113	0.00397746408335758	PTPRG	HGNC:9671
+Ptprt	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | OPCs ; Forebrain | E14.5 | Cortical Plate	-0.864895772189667	1.9579015093329583e-4	PTPRT	HGNC:9682
+Ralyl	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.228287611850457	1.363832995270479e-4	RALYL	HGNC:27036
+Rbfox1	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	6	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | OPCs ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Myelin-forming OPCs ; Forebrain | E14.5 | Cortical Plate	-1.2948306558070546	3.8490432495541825e-4	RBFOX1	HGNC:18222
+Rcan2	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-1.0360560594042525	9.406682857905364e-7	RCAN2	HGNC:3041
+Rian	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.6251979277433329	2.5237421927064626e-5	MEG8	HGNC:14574
+Rims1	down	4	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-1.7705629865453114	2.530506737818949e-4	RIMS1	HGNC:17282
+Rngtt	down	4	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.5346936525326472	0.01331370317463713	RNGTT	HGNC:10073
+Robo1	down	4	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; Cerebellum | P4 | Choroid Plexus	-2.7406589363010374	0.00847165172060287	ROBO1	HGNC:10249
+Rps6ka2	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.8523978882060642	0.00518303638687879	RPS6KA2	HGNC:10431
+Rtl1	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.0429531663417675	2.4960541462108683e-4	RTL1	HGNC:14665
+Ryr2	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.6026751599915344	7.598492567966771e-4	RYR2	HGNC:10484
+Sh3gl2	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5339361397866556	0.0012667886966616	SH3GL2	HGNC:10831
+Sipa1l1	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.7839240199624183	2.591301887201569e-4	SIPA1L1	HGNC:20284
+Slc1a2	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV	-1.3866344364162415	7.783144737161527e-4	SLC1A2	HGNC:10940
+Slco1c1	down	4	Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.116383862352774	1.6916030230586224e-4	SLCO1C1	HGNC:13819
+Stxbp5	down	4	Bckdk-/-,Kdm6b+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.4610141044111144	0.0117141223531572	STXBP5	HGNC:19665
+Sv2b	down	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.6712321643795324	6.023202265372342e-4	SV2B	HGNC:16874
+Syn2	down	4	Bckdk-/-,Hnrnpu+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.7806335168138969	5.731254699418581e-5	SYN2	HGNC:11495
+Syne1	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV	-0.8215672263423617	8.853260328406435e-4	SYNE1	HGNC:17089
+Tenm2	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-3.111754462829045	1.783364294875715e-4	TENM2	HGNC:29943
+Thrb	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.989075237356262	4.752302402254775e-6	THRB	HGNC:11799
+Tmem132b	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; Forebrain | E14.5 | RG	-0.8831444551313516	8.687205017054536e-7	TMEM132B	HGNC:29397
+Tnr	down	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | OPCs	-0.5997394617891019	1.6982618363469687e-4	TNR	HGNC:11953
+Trim9	down	4	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV	-0.5937621848854501	0.00389221815022977	TRIM9	HGNC:16288
+Ubr3	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4016479522648066	0.00367502425178695	UBR3	HGNC:30467
+Wdr33	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4015326058107545	0.00170769543230771	WDR33	HGNC:25651
+Wdr43	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.7809739457263393	0.00296729307179482	WDR43	HGNC:28945
+Zranb2	down	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.43117422187821475	0.03397010309068406	ZRANB2	HGNC:13058
+Actg1	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	8	CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.8271775655093723	4.6858642500350053e-5	ACTG1	HGNC:144
+Ankrd10	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	0.656524619984184	1.4711546143856544e-5	ANKRD10	HGNC:20265
+Basp1	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	6	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.624927979918985	7.303240522688837e-5	BASP1	HGNC:957
+Clmp	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.5616187452661647	0.00289499731997458	CLMP	HGNC:24039
+Cntn5	up	4	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.0460010101580393	1.6142458990075924e-10	CNTN5	HGNC:2175
+Csnk1e	up	4	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.6527366334179834	0.00666781555920807	CSNK1E	HGNC:2453
+Csnk1e	up	4	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.6527366334179834	0.00666781555920807	TPTEP2-CSNK1E	HGNC:53829
+Fam171a2	up	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.6873870928973186	0.00686819612179343	FAM171A2	HGNC:30480
+Fdps	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	0.7980268309981061	1.546590830335135e-4	FDPS	HGNC:3631
+Frmd4b	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.834399499179601	3.294237600511242e-6	FRMD4B	HGNC:24886
+Id2	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.9231559230661766	6.10122171665413e-5	ID2	HGNC:5361
+Jpt1	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	6	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.925593221789769	1.24449773574442e-5	JPT1	HGNC:14569
+Kif26b	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV	2.1742706660641726	4.2378950859011706e-5	KIF26B	HGNC:25484
+Letm2	up	4	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	1.3407644574010789	3.299033776050978e-5	LETM2	HGNC:14648
+Luzp2	up	4	Bckdk-/-,Cul3+/-,Ptchd1-/y,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.7621479736049882	0.00138737552604304	LUZP2	HGNC:23206
+Nfia	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.4254053719596758	4.2470322241199894e-17	NFIA	HGNC:7784
+Pantr1	up	4	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.9253533184674848	0.00434782030960884	PANTR1	HGNC:49513
+Ptprz1	up	4	Ash1l+/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	1.3280488250429912	3.7066557896600103e-19	PTPRZ1	HGNC:9685
+Rac3	up	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.4644314927874275	0.0086629464252653	RAC3	HGNC:9803
+Rack1	up	4	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.7456141407725485	6.04137693666057e-4	RACK1	HGNC:4399
+Rpl13a	up	4	Ash1l+/-,Bckdk-/-,Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.5989814025910514	0.00767216773189831	RPL13A	HGNC:10304
+Rpl8	up	4	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.6289902072585872	0.0031715092311546	RPL8	HGNC:10368
+Rps4x	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.7515908051445649	6.835443951229878e-5	RPS4X	HGNC:10424
+Rps6	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.6748747784794369	0.00142861892547591	RPS6	HGNC:10429
+Runx1t1	up	4	Bckdk-/-,Cul3+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV	1.459811334651384	8.816817238879598e-4	RUNX1T1	HGNC:1535
+Slc1a3	up	4	Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	1.6960321465641637	3.343492006447863e-8	SLC1A3	HGNC:10941
+Stx16	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	0.8298779791401644	0.0038459546564203	STX16	HGNC:11431
+Tsen2	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	1.0073421742365	1.901632751871043e-5	TSEN2	HGNC:28422
+Tubb2b	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	6	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.7934128431339229	9.461861555890446e-4	TUBB2B	HGNC:30829
+Tubb3	up	4	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-,Usp7+/-	8	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.7893331913727041	3.7773974315014904e-4	TUBB3	HGNC:20772
+Zfp804a	up	4	Bckdk-/-,Cul3+/-,Ptchd1-/y,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.7079840467539109	0.0016282081663162	ZNF804A	HGNC:21711
+4930467D21Rik	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-1.26732962198895	3.9832751552560735e-6	NA	NA
+4930590L20Rik	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.9982935661558142	5.195097305077817e-4	NA	NA
+4932438A13Rik	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.34932858163860037	0.00657400181914877	NA	NA
+5330434G04Rik	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.6046062992907126	0.01182901635867803	NA	NA
+9630028H03Rik	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.841827673030305	0.00131713454128432	NA	NA
+Aak1	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.4876889592898305	0.02820773428026049	AAK1	HGNC:19679
+Abca1	down	3	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-0.8214761134510243	0.005976370659574	ABCA1	HGNC:29
+Adam22	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.3911059460862259	0.00924030657611506	ADAM22	HGNC:201
+Adgrb3	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Wac+/-	3	CTX-HC | P4 | Int MGE (Pvalb) ; Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | RG	-1.519642037630484	2.121201264954163e-5	ADGRB3	HGNC:945
+Agbl4	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.7142952339803084	0.00506071760340602	AGBL4	HGNC:25892
+Amph	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.5284379550619884	1.9412298797635816e-4	AMPH	HGNC:471
+Angpt1	down	3	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	-2.5932180490270804	0.00642030768636067	ANGPT1	HGNC:484
+Ank2	down	3	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-1.9142744418691864	0.00363856312395101	ANK2	HGNC:493
+Ano4	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.6388864340236899	2.4045729267516175e-5	ANO4	HGNC:23837
+Ap2a2	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	4	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.6538036232322153	0.00245533941511452	AP2A2	HGNC:562
+Apba1	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.667462498015103	0.00853839567202219	APBA1	HGNC:578
+Arhgap15	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.8055802443010256	0.00236073070826306	ARHGAP15	HGNC:21030
+Arhgap26	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	4	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.8651574869518398	0.00199329414419218	ARHGAP26	HGNC:17073
+Asic2	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV	-0.7958344090026597	6.398439343455947e-4	ASIC2	HGNC:99
+Astn1	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.42902276189379	0.00587484497763864	ASTN1	HGNC:773
+Atp1a1	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.8355943838927506	0.00712573920799084	ATP1A1	HGNC:799
+Atp5k	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.9852141487762148	1.9150778175265173e-4	NA	NA
+Atp5mpl	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.7853242882666385	0.00463162054154249	NA	NA
+Atp9b	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.4742146293519057	0.00441798921321691	ATP9B	HGNC:13541
+B230209E15Rik	down	3	Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP	-1.0356147799576454	5.09980147863641e-4	NA	NA
+Brd9	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.8208591365589355	8.74911300877624e-6	BRD9	HGNC:25818
+C130071C03Rik	down	3	Bckdk-/-,Cul3+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.3884000118174646	0.02035055509852083	NA	NA
+Cacna1d	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5192678090697537	2.591301887201569e-4	CACNA1D	HGNC:1391
+Cacna1e	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.099675176652052	0.01428841663710124	CACNA1E	HGNC:1392
+Cadps2	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Layer II/IV	-0.5609720748994014	0.00107941025427734	CADPS2	HGNC:16018
+Ccdc47	down	3	Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.5672679138938277	0.00681571337229125	CCDC47	HGNC:24856
+Cck	down	3	Bckdk-/-,Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.9023071467844188	1.7905746893804763e-8	CCK	HGNC:1569
+Cd2ap	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.6660452561961434	0.00107838323642213	CD2AP	HGNC:14258
+Cdk5r2	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.076058077865622	0.0031031163110961002	CDK5R2	HGNC:1776
+Cdk8	down	3	Bckdk-/-,Cul3+/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5409349006132698	0.00368590312457622	CDK8	HGNC:1779
+Cdkl2	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.5587877092386955	0.00682193186802686	CDKL2	HGNC:1782
+Chrm3	down	3	Ash1l+/-,Bckdk-/-,Kmt5b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; Cerebellum | P4 | Choroid Plexus	-3.1342536069869893	4.091866924012092e-4	CHRM3	HGNC:1952
+Clstn2	down	3	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-1.2563734169994494	3.885496902087704e-4	CLSTN2	HGNC:17448
+Cntn3	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer V/VI NP	-0.8580111742833166	0.00506071760340602	CNTN3	HGNC:2173
+Cntn5	down	3	Bckdk-/-,Kdm6b+/-,Usp7+/-,Wac+/-	2	CTX-HC | P14 | Layer VI ; Cerebellum | P4 | Choroid Plexus	-3.279315048922846	0.00169777534118857	CNTN5	HGNC:2175
+Cpt1c	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-1.0663276817347629	0.0012413336367356	CPT1C	HGNC:18540
+Ctnna2	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-3.8918726734419766	0.00109994868363019	CTNNA2	HGNC:2510
+Ctnna3	down	3	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5966722710292884	2.9898720967673055e-5	CTNNA3	HGNC:2511
+Dab1	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-4.6521325402266704	0.0040215209962174	DAB1	HGNC:2661
+Dcc	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.085734174581072	0.00798073027111747	DCC	HGNC:2701
+Dennd1a	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | Cortical Plate	-0.3654528785993968	0.00719230072005119	DENND1A	HGNC:29324
+Diaph2	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6995291201344981	0.00638443784189213	DIAPH2	HGNC:2877
+Dlg1	down	3	Bckdk-/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV	-0.8348566494491179	0.00605526718864597	DLG1	HGNC:2900
+Dlgap1	down	3	Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; Forebrain | E14.5 | Cortical Plate	-0.44062981342315144	5.673115494403137e-4	DLGAP1	HGNC:2905
+Dmd	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-,Wac+/-	6	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-1.526473861352511	1.5032596336128366e-4	DMD	HGNC:2928
+Dnah14	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.724000117433378	2.913909416222596e-4	DNAH14	HGNC:2945
+Dock3	down	3	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.4046462127298883	0.0160182181197854	DOCK3	HGNC:2989
+Dock5	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.3469229692744775	0.00813390173981719	DOCK5	HGNC:23476
+Dok6	down	3	Hnrnpu+/-,Kdm6b+/-,Setd5+/-	1	Forebrain | E14.5 | Cortical Plate	-0.4184376841526348	0.02184786520644494	DOK6	HGNC:28301
+Dpp10	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; Forebrain | E14.5 | Cortical Plate	-1.1641245339241642	7.026159465934066e-5	DPP10	HGNC:20823
+Dpp6	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus	-3.262191151232385	6.954628346240064e-4	DPP6	HGNC:3010
+E530011L22Rik	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.2095168724696466	2.027437473441244e-6	NA	NA
+Ecrg4	down	3	Ash1l+/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Ependyma	-3.370232776997132	0.0030069865711359	ECRG4	HGNC:24642
+Efr3a	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.6774058878794975	7.007084060119733e-4	EFR3A	HGNC:28970
+Emid1	down	3	Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6532426971117267	0.01373085018805649	EMID1	HGNC:18036
+Enox1	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.11780174083715	9.18664718142028e-4	ENOX1	HGNC:25474
+Epha5	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.270489584807284	0.02031532362989707	EPHA5	HGNC:3389
+Epm2a	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.9865971373404856	1.0082402096422409e-4	EPM2A	HGNC:3413
+Eya4	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-1.3679154456366105	2.0329216365372752e-4	EYA4	HGNC:3522
+Fars2	down	3	Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.5668458911701736	0.00937881235497301	FARS2	HGNC:21062
+Fbxw7	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5284402202028669	9.667154998717762e-4	FBXW7	HGNC:16712
+Fgf12	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.47041387527385425	0.01919805961143533	FGF12	HGNC:3668
+Fgf13	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-4.9619397145869195	0.00944368915428117	FGF13	HGNC:3670
+Fgf14	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	5	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | OPCs ; Forebrain | E14.5 | Cortical Plate	-0.39571710169872815	0.01593372075091247	FGF14	HGNC:3671
+Fndc9	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.267957563332804	7.416435050911523e-4	FNDC9	HGNC:33547
+Frmd4a	down	3	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-0.919146614024019	1.1151329320590788e-5	FRMD4A	HGNC:25491
+Gabra4	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | RG	-1.162056053734514	2.121201264954163e-5	GABRA4	HGNC:4078
+Gabrb3	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.48942462367862544	0.0021590460181145	GABRB3	HGNC:4083
+Gabrg3	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.5036370676553292	0.01956849540014774	GABRG3	HGNC:4088
+Gda	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.9132399826574108	5.324738254525381e-4	GDA	HGNC:4212
+Glp2r	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.9000580102532466	2.504975437340794e-4	GLP2R	HGNC:4325
+Gls	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.4039142267425148	6.072115146159802e-4	GLS	HGNC:4331
+Gm10800	down	3	Ash1l+/-,Bckdk-/-,Kdm6b+/-	1	Cerebellum | P4 | Golgi cells	-2.665096384085307	0.00183639217423229	NA	NA
+Gm11149	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer V/VI CThPN	-0.8443404731058206	0.0023446962515488	NA	NA
+Gm15577	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.9311663643180668	0.03302770411544235	NA	NA
+Gm15813	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.207210600855134	0.01192089234711175	NA	NA
+Gm16105	down	3	Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.3165369979628092	0.00510412528692821	NA	NA
+Gm20275	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.5887880613738866	0.00827907292650285	NA	NA
+Gm27008	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.8911125567622995	0.01202350475676235	NA	NA
+Gm29237	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.2355418045465951	0.00223398804665143	NA	NA
+Gm33228	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-1.022333449297725	3.055165221624328e-5	NA	NA
+Gm45159	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5527261176823559	0.02977968645052331	NA	NA
+Gm47283	down	3	Ash1l+/-,Kdm6b+/-,Ptchd1-/y	4	CTX-HC | P4 | Int MGE (Pvalb) ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating) ; Forebrain | E14.5 | int Progenitors	-1.4754423972173245	9.579236523716184e-5	NA	NA
+Gm9801	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5614140399603652	0.00636879760429141	NA	NA
+Gpc6	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.7350217308374608	3.7973988853927783e-4	GPC6	HGNC:4454
+Gpr37l1	down	3	Cul3+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.6844582041916436	0.00990062528553899	GPR37L1	HGNC:14923
+Gria2	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	4	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; Cerebellum | P4 | Choroid Plexus	-1.493091571380234	0.0034095701946397	GRIA2	HGNC:4572
+Gria4	down	3	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P14 | Layer IV ; Cerebellum | P4 | Choroid Plexus	-3.215254438071969	5.276234311485885e-4	GRIA4	HGNC:4574
+Grid1	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | OPCs	-0.5180076741036987	0.00340561319695747	GRID1	HGNC:4575
+Grid2	down	3	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Wac+/-	4	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus	-2.042597261971959	2.102341092315444e-5	GRID2	HGNC:4576
+Grik1	down	3	Bckdk-/-,Hnrnpu+/-,Kmt5b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus	-2.823113277791506	4.726889215652645e-4	GRIK1	HGNC:4579
+Grik4	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Layer V/VI DLCPN	-1.1038183429660655	1.3669587942671083e-4	GRIK4	HGNC:4582
+Grin1	down	3	Bckdk-/-,Cul3+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5991552690472426	0.00566654857773775	GRIN1	HGNC:4584
+Grin2b	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Wac+/-	6	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Myelin-forming OPCs	-1.6736069477430269	2.853956682948811e-5	GRIN2B	HGNC:4586
+Grm8	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.6749185116348617	0.00501745800291503	GRM8	HGNC:4600
+Gtdc1	down	3	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; Forebrain | E14.5 | Cortical Plate	-0.44914567012579415	0.00100011207374229	NA	NA
+Hapln1	down	3	Cul3+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Int CGE (Vip)	-1.9964603749195824	0.01053392798536433	HAPLN1	HGNC:2380
+Hba-a1	down	3	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Vend	-3.5316851472539015	0.03461415364043441	HBA1	HGNC:4823
+Hba-a1	down	3	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Vend	-3.5316851472539015	0.03461415364043441	HBA2	HGNC:4824
+Hdac9	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5765060273220715	0.00618233785914346	HDAC9	HGNC:14065
+Hes1	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.4614126505653084	0.00307019491338991	HES1	HGNC:5192
+Hlcs	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.9556162448780784	0.00305421470769397	HLCS	HGNC:4976
+Hs3st2	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.9519015754489478	0.00383257440520886	HS3ST2	HGNC:5195
+Hs6st2	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Sst) ; Forebrain | E14.5 | Cortical Plate	-0.6987691923859518	2.0868765598697705e-4	HS6ST2	HGNC:19133
+Hs6st3	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.9113940746510768	2.555707782252492e-4	HS6ST3	HGNC:19134
+Htra1	down	3	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; Forebrain | E14.5 | RG	-1.5276847575320958	0.00362685267546131	HTRA1	HGNC:9476
+Icam5	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.3366798364857722	0.00180539747978803	ICAM5	HGNC:5348
+Il1rapl2	down	3	Hnrnpu+/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Int MGE (Sst)	-1.1893917271883756	7.016960527991907e-5	IL1RAPL2	HGNC:5997
+Iqgap2	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.9417808365561804	0.00570685347240158	IQGAP2	HGNC:6111
+Kalrn	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; Forebrain | E14.5 | Cortical Plate	-0.3294846212709205	0.009022991607348	KALRN	HGNC:4814
+Kcnb2	down	3	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Hippocampus ; Cerebellum | P4 | Choroid Plexus	-3.246414962404081	1.7617869206246935e-4	KCNB2	HGNC:6232
+Kcnh1	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5181893547532913	0.01160957148166122	KCNH1	HGNC:6250
+Kcnh5	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.5129620222047515	0.01786769792230457	KCNH5	HGNC:6254
+Kcnj3	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.7495666682202536	0.00121599665678092	KCNJ3	HGNC:6264
+Kcnj9	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.25633320252655	7.837340354188416e-4	KCNJ9	HGNC:6270
+Kcnn2	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Hippocampus	-0.7428502294332328	0.01563666694677322	KCNN2	HGNC:6291
+Lnpk	down	3	Ash1l+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.35610436573522963	0.02192257070540814	LNPK	HGNC:21610
+Lrrc7	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-1.1484241666910342	0.00950161286333114	LRRC7	HGNC:18531
+Lrrtm3	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5221256339279264	2.905026585066579e-4	LRRTM3	HGNC:19410
+Lysmd4	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.7775919202373226	0.003729864102469	LYSMD4	HGNC:26571
+Malat1	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Hippocampus ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.4831292615892671	8.192971841127995e-4	MALAT1	HGNC:29665
+Mapk1	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.563556615898983	0.00915350411226954	MAPK1	HGNC:6871
+March1	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-2.0950729361469804	0.00507281467398436	NA	NA
+Mbd5	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.3480780816299165	0.01111538394740364	MBD5	HGNC:20444
+Mef2c	down	3	Ash1l+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.6881689061607233	0.00231992588117677	MEF2C	HGNC:6996
+Meis2	down	3	Ash1l+/-,Kdm6b+/-,Setd5+/-,Trip12+/-	2	Cerebellum | P4 | MLI ; Cerebellum | P4 | PLI	-3.289506093389683	0.00103486987363819	MEIS2	HGNC:7001
+Mfsd4a	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.7919097383743715	0.00573335145883474	NA	NA
+Mia	down	3	Kdm6b+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	-2.6981977983296996	0.00424658285199432	MIA	HGNC:7076
+Moxd1	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.338615316466258	0.00315471721987984	MOXD1	HGNC:21063
+Mt3	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.3605592680658551	1.9412298797635816e-4	MT3	HGNC:7408
+Mtcl1	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5540666625538659	0.00380344953376804	MTCL1	HGNC:29121
+Myo18a	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.5057017352471824	0.00224485053521251	MYO18A	HGNC:31104
+Nalcn	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.036978883531359	0.01798204738245847	NALCN	HGNC:19082
+Ncam2	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; Cerebellum | P4 | Choroid Plexus	-2.9760721344491197	0.0013070056116027	NCAM2	HGNC:7657
+Ndrg4	down	3	Bckdk-/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	-0.7103664131620967	0.01551360728735368	NDRG4	HGNC:14466
+Ngef	down	3	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-1.8166002697241144	6.165541401277917e-4	NGEF	HGNC:7807
+Nhsl2	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.068988797086691	0.00524575823641909	NHSL2	HGNC:33737
+Nlgn1	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Wac+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; Cerebellum | P4 | Choroid Plexus	-2.5527183362663357	5.898321181294178e-4	NLGN1	HGNC:14291
+Nmt1	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.9075097149296164	5.195097305077817e-4	NMT1	HGNC:7857
+Nptn	down	3	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.504390046475553	0.00768535654574778	NPTN	HGNC:17867
+Nrp1	down	3	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.8509057122405741	6.126869380753989e-10	NRP1	HGNC:8004
+Nrxn3	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Setd5+/-,Trip12+/-,Usp7+/-,Wac+/-	5	CTX-HC | P14 | Layer VI ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Myelin-forming OPCs	-1.8695003127127308	2.061258765995241e-5	NRXN3	HGNC:8010
+Ntrk3	down	3	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	2	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-3.245968570367193	3.378253206368461e-4	NTRK3	HGNC:8033
+Nup93	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.47595234849744206	0.0094194914074046	NUP93	HGNC:28958
+Nyap2	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	3	CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-2.2312438531525864	0.00361342837059958	NYAP2	HGNC:29291
+Olfm3	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer V/VI CThPN	-0.6716152180335696	0.00921465340789135	OLFM3	HGNC:17990
+Pabpc4	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.9216175898792272	1.0082402096422409e-4	PABPC4	HGNC:8557
+Pcdh9	down	3	Bckdk-/-,Kdm6b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-2.5015776452645206	0.00200057128324443	PCDH9	HGNC:8661
+Pcsk2os2	down	3	Bckdk-/-,Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.223879095543967	6.703193190020262e-4	NA	NA
+Pde4b	down	3	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Wac+/-	3	CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P4 | CA1-Subiculum PN ; Cerebellum | P4 | Choroid Plexus	-2.2317671295238837	0.00587509987685685	PDE4B	HGNC:8781
+Pdzrn3	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-1.3926359064693783	0.00506071760340602	PDZRN3	HGNC:17704
+Pgbd5	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.8186721902905484	3.4911298780369e-4	PGBD5	HGNC:19405
+Plcb1	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	5	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | SVZ (migrating) ; Forebrain | E14.5 | int Progenitors	-1.53595378175395	6.787237521298043e-4	PLCB1	HGNC:15917
+Plxdc2	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Setd5+/-	2	CTX-HC | P4 | CA1-Subiculum PN ; Forebrain | E14.5 | SVZ (proliferating)	-2.278825434661568	0.00413909635203368	PLXDC2	HGNC:21013
+Pparg	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.970904682865668	3.9832751552560735e-6	PPARG	HGNC:9236
+Ppfia2	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-,Wac+/-	4	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-1.5079036609601064	0.00498755020125571	PPFIA2	HGNC:9246
+Prmt8	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5119744120258594	0.00885840341790005	PRMT8	HGNC:5188
+Psd3	down	3	Bckdk-/-,Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Hippocampus	-0.711633715934063	0.01923816466674198	PSD3	HGNC:19093
+Pspc1	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5424073305348986	0.00390274116548088	PSPC1	HGNC:20320
+Ptbp2	down	3	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.540736764006998	0.0051371803681256	PTBP2	HGNC:17662
+Ptprd	down	3	Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | MLI	-1.102813998123457	0.00179122683829618	PTPRD	HGNC:9668
+Ptprn	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.9263935773695848	6.37977982548107e-4	PTPRN	HGNC:9676
+Ptprn2	down	3	Ash1l+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.3836767830268035	0.01331370317463713	PTPRN2	HGNC:9677
+R3hdm1	down	3	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5080274001720928	0.0011576077291951	R3HDM1	HGNC:9757
+Ralgapa2	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.4592411887122777	0.01072017936742381	RALGAPA2	HGNC:16207
+Rasgef1b	down	3	Bckdk-/-,Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4479459635557	0.02063259499313985	RASGEF1B	HGNC:24881
+Rasgrf2	down	3	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5437905769312622	0.00963994176713076	RASGRF2	HGNC:9876
+Rasgrp1	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.9724097027016206	7.962664434099247e-4	RASGRP1	HGNC:9878
+Rgs7	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-	4	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-1.6766306151521235	0.00206093235329091	RGS7	HGNC:10003
+Rimbp2	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5348038256731403	0.00566654857773775	RIMBP2	HGNC:30339
+Rnasek	down	3	Bckdk-/-,Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.82563266897269	2.872349786377464e-4	RNASEK	HGNC:33911
+Rpgr	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.561729915518639	0.00727123680836578	RPGR	HGNC:10295
+Rpl38	down	3	Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.9354248196254468	3.148142691829953e-4	RPL38	HGNC:10349
+Rps21	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.8213578574466661	0.00815347822665491	RPS21	HGNC:10409
+Rps29	down	3	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.9033115694902314	8.585833041077569e-5	RPS29	HGNC:10419
+Rufy2	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.5251370558776424	0.01513346513641795	RUFY2	HGNC:19761
+Sash1	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV	-0.9016524793365764	0.00139153772167576	SASH1	HGNC:19182
+Scg3	down	3	Cul3+/-,Kdm6b+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-0.9929225054438306	0.01196229117506562	SCG3	HGNC:13707
+Schip1	down	3	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.8425220014252104	1.0710439602855509e-5	SCHIP1	HGNC:15678
+Scn8a	down	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.5081990634107307	0.00750337205003849	SCN8A	HGNC:10596
+Sgcd	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | RG	-0.8638834150927825	0.00507968518146902	SGCD	HGNC:10807
+Shank2	down	3	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.4491500244355946	0.00527192834497619	SHANK2	HGNC:14295
+Slc12a5	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.7864560971918947	0.01270698913484494	SLC12A5	HGNC:13818
+Slc6a7	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.9143165917481582	0.02377851995576865	SLC6A7	HGNC:11054
+Smpd3	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.6929408537948487	4.37817912599624e-5	SMPD3	HGNC:14240
+Snhg11	down	3	Bckdk-/-,Cul3+/-,Kdm6b+/-,Usp7+/-,Wac+/-	6	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-1.609869458674119	2.042223652570045e-5	SNHG11	HGNC:25046
+Snhg14	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-,Wac+/-	3	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	-1.840343225505404	0.00117422021320663	SNHG14	HGNC:37462
+Sorbs2os	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.7443208301171285	0.00116805076441118	NA	NA
+Sorcs3	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.7483239054783792	0.00331420618546319	SORCS3	HGNC:16699
+Spock1	down	3	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | Cortical Plate	-0.7201989891852654	0.00354320276077071	SPOCK1	HGNC:11251
+Ssx2ip	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.8988536898271977	3.2636080326278434e-4	SSX2IP	HGNC:16509
+St8sia5	down	3	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-1.3764871712389075	0.00215308942979173	ST8SIA5	HGNC:17827
+Strbp	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.309301715425208	0.00822181999470043	STRBP	HGNC:16462
+Sytl2	down	3	Bckdk-/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.2644978735597867	0.01804915323755648	SYTL2	HGNC:15585
+Tacc1	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.8468962512860297	3.4995425948065813e-4	TACC1	HGNC:11522
+Taf15	down	3	Ash1l+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.36399208771496944	0.02984813621159604	TAF15	HGNC:11547
+Taf1d	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.7092385530847527	0.00468195127944113	TAF1D	HGNC:28759
+Tcf25	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.6215596702216419	3.2856953716738926e-4	TCF25	HGNC:29181
+Tead1	down	3	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | SVZ (migrating)	-1.0018453804261498	0.00592768660970668	TEAD1	HGNC:11714
+Tenm1	down	3	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV	-0.55069066058811	0.00108411765194874	TENM1	HGNC:8117
+Tex10	down	3	Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.5514291618508528	0.00461760625657809	TEX10	HGNC:25988
+Timm44	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.892150823045079	0.00777966414404914	TIMM44	HGNC:17316
+Tmem68	down	3	Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6466473687964369	0.02664734931609408	TMEM68	HGNC:26510
+Tnfrsf19	down	3	Bckdk-/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-0.7649532105280622	0.00488971141916721	TNFRSF19	HGNC:11915
+Trpc3	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.8207099888141559	0.02348431463625273	TRPC3	HGNC:12335
+Trpc6	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	-0.9075858230543308	9.777265033169742e-4	TRPC6	HGNC:12338
+Ube2e2	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.36681011308504013	0.01687090882825559	UBE2E2	HGNC:12478
+Veph1	down	3	Cul3+/-,Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Ganglionic eminences	-1.0273213518508308	0.0273096072081636	VEPH1	HGNC:25735
+Wasf1	down	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.6331463902647723	8.533764288485932e-5	WASF1	HGNC:12732
+Xkr4	down	3	Kdm6b+/-,Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-4.667026480627497	6.721150024827343e-4	XKR4	HGNC:29394
+Zdhhc21	down	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.6078186880160514	0.01435402646056046	ZDHHC21	HGNC:20750
+Zfp46	down	3	Cul3+/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.7352256184499419	0.00692392805268199	ZNF436	HGNC:20814
+Zfp804a	down	3	Bckdk-/-,Cul3+/-,Kdm6b+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.8784469686015628	1.2222350950520167e-4	ZNF804A	HGNC:21711
+mt-Atp6	down	3	Cul3+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Ependyma ; CTX-HC | P4 | Vend	-1.9618692931894373	2.350839601270756e-11	ATP6	HGNC:7414
+mt-Atp8	down	3	Hnrnpu+/-,Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.7652986542636824	0.00135009842858053	ATP8	HGNC:7415
+mt-Co2	down	3	Cul3+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Ependyma ; CTX-HC | P4 | Vend	-1.547536383607209	5.897087948039348e-6	COX2	HGNC:7421
+mt-Co3	down	3	Cul3+/-,Kmt5b+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Ependyma ; CTX-HC | P4 | Vend	-1.439690246651824	4.959727982149744e-6	COX3	HGNC:7422
+mt-Nd1	down	3	Cul3+/-,Kmt5b+/-,Ptchd1-/y	1	CTX-HC | P4 | Vend	-1.9064481494728975	4.155860019510576e-6	ND1	HGNC:7455
+mt-Nd3	down	3	Bckdk-/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Vend	-2.1268866565506337	9.354553280470146e-16	ND3	HGNC:7458
+2610316D01Rik	up	3	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI DLCPN	0.8285667156995303	0.01291517388138473	NA	NA
+9330159F19Rik	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.6334121527713041	0.0025808036399453	KIAA0408	HGNC:21636
+Alcam	up	3	Cul3+/-,Kdm6b+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN	0.9124382422481416	0.01486200333255879	ALCAM	HGNC:400
+Alg5	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.7760674745726941	0.03176485970607394	ALG5	HGNC:20266
+Aplp1	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer VI ; CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.6202754209387412	3.4462568650006155e-5	APLP1	HGNC:597
+Atat1	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	1.0495950584129063	0.00268114417180597	ATAT1	HGNC:21186
+Atp6v0c	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer V ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer VI	0.723983827242404	2.158684721182291e-9	ATP6V0C	HGNC:855
+BC065397	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.992335787602113	0.01969569494556064	NA	NA
+C1qtnf4	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.5516536040774531	0.02133566711141955	C1QTNF4	HGNC:14346
+Cadm2	up	3	Ash1l+/-,Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Ependyma	3.997138952275923	3.442445640689027e-7	CADM2	HGNC:29849
+Cdc20b	up	3	Bckdk-/-,Cul3+/-,Trip12+/-	1	Cerebellum | P4 | Ependymal cells	6.782322148367328	8.524542431459668e-4	CDC20B	HGNC:24222
+Comt	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.5777364526550277	0.0056191166795842	COMT	HGNC:2228
+Cspg5	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	0.599744763838174	0.00112252735561591	CSPG5	HGNC:2467
+Cuedc2	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.9588973212928192	0.00114216048093746	CUEDC2	HGNC:28352
+Dctd	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	1.1964352999437096	7.031984086272611e-4	DCTD	HGNC:2710
+Ddost	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.7856132226893401	0.02026861533103982	DDOST	HGNC:2728
+Dpp10	up	3	Cul3+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Microglia	5.345147506795017	3.562917357932201e-9	DPP10	HGNC:20823
+Dpysl3	up	3	Ash1l+/-,Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	4	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	0.6550549613038562	9.61342680003951e-4	DPYSL3	HGNC:3015
+Eef1a1	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	15	CTX-HC | P14 | Hippocampus ; CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer IV ; CTX-HC | P14 | Layer V ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer VI ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	0.7703517576936099	1.652277616311831e-6	EEF1A1	HGNC:3189
+Eef1a1	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	15	CTX-HC | P14 | Hippocampus ; CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer IV ; CTX-HC | P14 | Layer V ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer VI ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	0.7703517576936099	1.652277616311831e-6	EEF1A1P5	HGNC:3200
+Emc10	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	0.5818273932363638	5.869689649767635e-5	EMC10	HGNC:27609
+Erbb4	up	3	Ash1l+/-,Cul3+/-,Kmt5b+/-,Ptchd1-/y,Trip12+/-	4	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Vend ; Forebrain | E14.5 | Cortical Plate	3.904795477873255	6.6087072855908785e-12	ERBB4	HGNC:3432
+Fbxl7	up	3	Cul3+/-,Ptchd1-/y,Setd5+/-	1	CTX-HC | P4 | Ependyma	3.3745842204805747	0.00684395776133867	FBXL7	HGNC:13604
+Fgf13	up	3	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	0.94034374940669	6.381394851569532e-4	FGF13	HGNC:3670
+Fmnl2	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.4865872282411688	0.01969569494556064	FMNL2	HGNC:18267
+Glt8d1	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	1.0537953275711376	2.520325319393996e-5	GLT8D1	HGNC:24870
+Gm26871	up	3	Bckdk-/-,Cul3+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-	3	CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Pvalb)	2.090825258791446	5.506675909157446e-13	MIR137HG	HGNC:42871
+Gm30382	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI NP	2.3097492197216387	7.589369098066397e-4	NA	NA
+Gnas	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.4357314124239455	0.01545902201777465	GNAS	HGNC:4392
+Gnb2	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.5903167649471659	0.00732046622926464	GNB2	HGNC:4398
+Grb10	up	3	Bckdk-/-,Hnrnpu+/-,Setd5+/-	1	Forebrain | E14.5 | Cortical hem	4.376081935799658	4.5611970149857795e-6	GRB10	HGNC:4564
+Hcn3	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.8800749606038409	0.00896411983834637	HCN3	HGNC:19183
+Hspa8	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	6	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	0.6840371059708996	5.0449514950865065e-6	HSPA8	HGNC:5241
+Kcnh8	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	1.5322142478463492	0.00224484733990075	KCNH8	HGNC:18864
+Kcnip4	up	3	Cul3+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Microglia ; CTX-HC | P4 | VLMC	3.146538418885018	0.0041361249996558	KCNIP4	HGNC:30083
+Kdm2b	up	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.7586302271948533	0.00228744321876821	KDM2B	HGNC:13610
+Ly6h	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer VI	0.6961272989527993	2.8267483229432044e-4	LY6H	HGNC:6728
+Maco1	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	0.5173210943144044	0.00996519922539554	MACO1	HGNC:25572
+Magt1	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.4249863849677435	0.00826734374202903	MAGT1	HGNC:28880
+Maml2	up	3	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	1.2775822661939098	3.152883750979372e-7	MAML2	HGNC:16259
+Marcksl1	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	0.8032292853950588	7.535562061349212e-4	MARCKSL1	HGNC:7142
+Msmo1	up	3	Bckdk-/-,Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.627055446831228	0.00130605954712417	MSMO1	HGNC:10545
+Nedd4l	up	3	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN	0.6424653057795036	0.0102303906714928	NEDD4L	HGNC:7728
+Nfix	up	3	Ash1l+/-,Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	0.558667814539729	0.00169988292279682	NFIX	HGNC:7788
+Nrg3	up	3	Ash1l+/-,Cul3+/-,Ptchd1-/y,Setd5+/-	4	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Ependyma ; CTX-HC | P4 | Ganglionic eminences ; CTX-HC | P4 | VLMC	4.198079942280375	1.3489459312677964e-16	NRG3	HGNC:7999
+Pafah1b3	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.8749983553425061	9.753684730829972e-5	PAFAH1B3	HGNC:8576
+Pcsk1n	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	7	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.6784574827255808	4.216931214494285e-5	PCSK1N	HGNC:17301
+Pde10a	up	3	Cul3+/-,Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Layer II/IV	0.5335899164691638	0.01339802051415866	PDE10A	HGNC:8772
+Pigt	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.8099414779305849	0.00129875479154445	PIGT	HGNC:14938
+Pou2f2	up	3	Cul3+/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.6574958813064604	0.02835150366440061	POU2F2	HGNC:9213
+Prmt1	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	0.8964797413162026	0.00292569491670138	PRMT1	HGNC:5187
+Rbfox1	up	3	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; Cerebellum | P4 | Endothelial cells_stalk	5.352909879531772	1.1568056432456499e-34	RBFOX1	HGNC:18222
+Rbmx	up	3	Bckdk-/-,Cul3+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.7148189734812326	0.00424927480993317	RBMX	HGNC:9910
+Rmdn1	up	3	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	0.5381139104697088	0.00892836132852776	RMDN1	HGNC:24285
+Rnf5	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.906729093599558	0.01729202809081718	RNF5	HGNC:10068
+Robo1	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | CA1-Subiculum PN	1.5782881365626638	1.4495877796521098e-6	ROBO1	HGNC:10249
+Robo2	up	3	Cul3+/-,Hnrnpu+/-,Kmt5b+/-,Ptchd1-/y	3	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | OPCs ; Forebrain | E14.5 | RG	1.2458289373735132	3.422937107350344e-6	ROBO2	HGNC:10250
+Rps7	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; Forebrain | E14.5 | Cortical Plate	0.5281768999330083	0.00280388366483677	RPS7	HGNC:10440
+Rps9	up	3	Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	3	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.8181098839747238	2.4960541462108683e-4	RPS9	HGNC:10442
+Sept3	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.4807114891702417	0.00394085292275211	NA	NA
+Slc25a27	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	5	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.6978977861860144	0.00293418115944233	SLC25A27	HGNC:21065
+Sox11	up	3	Bckdk-/-,Cul3+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	0.7032063106942293	0.00104896423856841	SOX11	HGNC:11191
+Sox12	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.7754391841532813	0.00324305575239292	SOX12	HGNC:11198
+Ssbp3	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.5872892645870675	0.00785570804928743	SSBP3	HGNC:15674
+St8sia4	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.0378028175471476	0.00107778310250197	ST8SIA4	HGNC:10871
+Tbr1	up	3	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	0.4585638793238594	7.986951815347458e-6	TBR1	HGNC:11590
+Tmem131l	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.8794396148367954	0.00418624548376022	TMEM131L	HGNC:29146
+Triobp	up	3	Bckdk-/-,Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI NP	1.3079070108258684	0.0056501620705687	TRIOBP	HGNC:17009
+Ttr	up	3	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-,Usp7+/-	6	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | OPCs ; Cerebellum | P4 | Choroid Plexus ; Cerebellum | P4 | Golgi cells ; Forebrain | E14.5 | Cortical hem	3.724914494622387	2.1400925573158378e-19	TTR	HGNC:12405
+Tubb2a	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer V ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer VI ; CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Int MGE (Pvalb)	0.8210287774001523	6.5850530797507994e-06	TUBB2A	HGNC:12412
+Uchl1	up	3	Bckdk-/-,Hnrnpu+/-,Trip12+/-	5	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.5224904121171312	0.00493094907279607	UCHL1	HGNC:12513
+1700111E14Rik	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.1503662225824387	0.00231992588117677	NA	NA
+1810013L24Rik	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6038274779498614	0.02674025260924524	NA	NA
+2010300C02Rik	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.5102223598023357	0.00425556768081327	NA	NA
+2600014E21Rik	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	-1.211865913498869	1.3870195159136492e-4	NA	NA
+4833422C13Rik	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.8247172572233779	0.00150850845551519	NA	NA
+4921539H07Rik	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-2.135142551471066	0.01446620492892055	NA	NA
+4930570G19Rik	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	-1.0227060558118248	0.00449602796039749	NA	NA
+4930587E11Rik	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.7398027746143843	0.00782087701797136	NA	NA
+8030451A03Rik	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-2.189622915692002	4.859892636801071e-4	NA	NA
+9130024F11Rik	down	2	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.638167085200409	0.01481236522863247	NA	NA
+A230077H06Rik	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	-1.1482967137129287	0.01738265291619066	NA	NA
+A530058N18Rik	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	-0.9087116045043332	0.03820496516370096	NA	NA
+A830036E02Rik	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	-1.1024041618237628	0.0105754337838268	NA	NA
+AW554918	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.3833125735726331	0.01373085018805649	KIAA1328	HGNC:29248
+Abca8b	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.1200282066624028	0.00830592333529477	ABCA8	HGNC:38
+Abr	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.0360591690722982	3.6611480096108675e-4	ABR	HGNC:81
+Adamtsl1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.6705098638428164	0.00122062613089244	ADAMTSL1	HGNC:14632
+Adgrv1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.45737693542955393	0.03472630302426849	ADGRV1	HGNC:17416
+Adra1a	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	-1.0209044835503345	0.00151418389166438	ADRA1A	HGNC:277
+Aff4	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.3974048592409297	0.01191320700804234	AFF4	HGNC:17869
+Ahi1	down	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.443789998441577	3.187761762077394e-5	AHI1	HGNC:21575
+Airn	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-1.0838579347081332	0.02853703901782043	AIRN	HGNC:34515
+Alcam	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	-0.4235624295764202	0.00986162435091571	ALCAM	HGNC:400
+Angptl3	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.2971130801487876	0.00602456723689673	ANGPTL3	HGNC:491
+Ano3	down	2	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.0964901598291914	1.135106741739739e-4	ANO3	HGNC:14004
+Arhgef9	down	2	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.6083250701143903	0.0337445421907323	ARHGEF9	HGNC:14561
+Armc9	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.6198489555647385	0.00507939170869193	ARMC9	HGNC:20730
+Armcx5	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.0518382633328474	0.02225826370267158	ARMCX5	HGNC:25772
+Asap1	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.3640518412862666	0.02930587120176968	ASAP1	HGNC:2720
+Asxl2	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.4996072528256103	0.0410027163216382	ASXL2	HGNC:23805
+Atp11b	down	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.6931183927287794	0.0193592188980161	ATP11B	HGNC:13553
+Atp2b1	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.30781378951321553	0.03001026400084393	ATP2B1	HGNC:814
+Atp6v0c	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	-0.7265820007440347	6.350962592400287e-4	ATP6V0C	HGNC:855
+Atp6v1h	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.44135528982851746	0.03152439567331758	ATP6V1H	HGNC:18303
+Atp8a1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5170192551074938	0.00363856312395101	ATP8A1	HGNC:13531
+Atxn1	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.6042880390758247	0.02439698985778634	ATXN1	HGNC:10548
+B230216N24Rik	down	2	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.3986123871530036	2.459184353181349e-4	NA	NA
+B230334C09Rik	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5445922811380554	0.02535582398236719	NA	NA
+B3galt2	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN	-0.8715468137802301	0.01879020661350576	B3GALT2	HGNC:917
+B930036N10Rik	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.6839547834226156	0.02534601161485614	NA	NA
+Bcar3	down	2	Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.8271068880406625	0.0240615651387532	BCAR3	HGNC:973
+Bcl2	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.6618109425523513	0.00150378400906184	BCL2	HGNC:990
+C030017B01Rik	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.3395686078437488	3.35472998983477e-4	NA	NA
+C1ql3	down	2	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-1.0345661253249143	5.722715209653815e-4	C1QL3	HGNC:19359
+Cacna2d3	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6157778136691637	0.04626819807047518	CACNA2D3	HGNC:15460
+Cadm1	down	2	Ash1l+/-,Bckdk-/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Sst)	-0.5466283112358552	0.00549392000377264	CADM1	HGNC:5951
+Cadm2	down	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | CA1-Subiculum PN ; Forebrain | E14.5 | Cortical Plate	-0.7447266490449249	0.00687791876144178	CADM2	HGNC:29849
+Cadps	down	2	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus	-2.5421684298574663	0.00228744321876821	CADPS	HGNC:1426
+Camk2d	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.5593466230661492	0.03373779476940777	CAMK2D	HGNC:1462
+Camk2g	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature)	-0.7325701154173957	0.02175174947672413	CAMK2G	HGNC:1463
+Camk2n1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.8728289422815123	0.01919805961143533	CAMK2N1	HGNC:24190
+Camkv	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.552569710083969	0.01100331512267732	CAMKV	HGNC:28788
+Ccdc39	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.7870044912768133	0.04135182356418006	CCDC39	HGNC:25244
+Ccn3	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	-1.36583715656979	0.01525653917762751	CCN3	HGNC:7885
+Ccsap	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.992200802917909	0.01919805961143533	CCSAP	HGNC:29578
+Cdh10	down	2	Kdm6b+/-,Setd5+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5123186637461821	0.02052479089089599	CDH10	HGNC:1749
+Cdh11	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.4634866422971341	0.01429421823442492	CDH11	HGNC:1750
+Cdh18	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI	-0.6254526765195936	0.00961600981702363	CDH18	HGNC:1757
+Cdh9	down	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI DLCPN	-0.9252293713317604	9.989801368659486e-9	CDH9	HGNC:1768
+Cdk6	down	2	Kdm6b+/-,Setd5+/-	1	Forebrain | E14.5 | SVZ (proliferating)	-1.540606468231636	0.00255672517054766	CDK6	HGNC:1777
+Cdkal1	down	2	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4437027503884397	0.03762242250919397	CDKAL1	HGNC:21050
+Cdr1os	down	2	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Hippocampus	-0.9200714849739272	0.03679474887790433	NA	NA
+Cebpz	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.6145886390239417	0.03985025425440499	CEBPZ	HGNC:24218
+Celf2	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.4243378699130728	4.199832229453617e-5	CELF2	HGNC:2550
+Cep112	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer V/VI NP	-0.6064327059819802	0.02715439971634484	CEP112	HGNC:28514
+Cers6	down	2	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.441653263451254	0.01025374374340936	CERS6	HGNC:23826
+Chd3	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.4453927930403747	0.01122630237359629	CHD3	HGNC:1918
+Chd4	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.5615504937986322	0.01799715274308679	CHD4	HGNC:1919
+Chrna7	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.41852058237172873	0.02991235575557417	CHRFAM7A	HGNC:15781
+Chrna7	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.41852058237172873	0.02991235575557417	CHRNA7	HGNC:1960
+Clmp	down	2	Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.22231645416866225	0.03870213045741687	CLMP	HGNC:24039
+Cnih3	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-1.5981207838452909	5.7114203466038e-4	CNIH3	HGNC:26802
+Cntnap3	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.7490218946538203	0.00122062613089244	CNTNAP3	HGNC:13834
+Cntnap3	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.7490218946538203	0.00122062613089244	CNTNAP3B	HGNC:32035
+Cntnap3	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.7490218946538203	0.00122062613089244	CNTNAP3C	HGNC:53878
+Cntnap5b	down	2	Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; Forebrain | E14.5 | Cortical Plate	-0.9618022100180088	1.1806142412202075e-4	CNTNAP5	HGNC:18748
+Cntnap5c	down	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-1.003845941281491	1.1982061986211272e-4	CNTNAP5	HGNC:18748
+Col11a1	down	2	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.0377818079394794	2.4863049083205378e-5	COL11A1	HGNC:2186
+Col19a1	down	2	Bckdk-/-,Setd5+/-	1	CTX-HC | P14 | Layer II/III	-0.901763830043945	9.669927953995423e-7	COL19A1	HGNC:2196
+Col25a1	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Sst)	-0.8677192498646032	0.02249474208073181	COL25A1	HGNC:18603
+Cpe	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-0.8801750803231656	0.00180800681994587	CPE	HGNC:2303
+Cpne6	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.2954388789140423	0.02765931990881125	CPNE6	HGNC:2319
+Cttnbp2	down	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P14 | Layer II/III ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-0.4011877025678169	1.783364294875715e-4	CTTNBP2	HGNC:15679
+Cwh43	down	2	Bckdk-/-,Wac+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.4560450263221196	0.03305492358959962	CWH43	HGNC:26133
+Cyp7b1	down	2	Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature)	-0.7764359043814032	0.03261438886145065	CYP7B1	HGNC:2652
+D430041D05Rik	down	2	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-	2	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-2.938198196773988	3.839926779228169e-4	KIAA1549L	HGNC:24836
+Daam2	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.123119353417361	0.02250344441486231	DAAM2	HGNC:18143
+Dbi	down	2	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	-2.2014968039014677	0.00245929806272668	DBI	HGNC:2690
+Dclk1	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.346565813930406	5.186067451626606e-4	DCLK1	HGNC:2700
+Dctn1	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.4618608099079928	0.01841553952646266	DCTN1	HGNC:2711
+Ddhd1	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature)	-0.6623394884374874	0.00206664632304478	DDHD1	HGNC:19714
+Ddx5	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.5051959955435195	0.00566251277632451	DDX5	HGNC:2746
+Dennd4a	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.6953221645251811	0.00558870739041057	DENND4A	HGNC:24321
+Dennd5b	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.38137948365752466	0.02310454885047473	DENND5B	HGNC:28338
+Dgkb	down	2	Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-	4	CTX-HC | P14 | CA1-Subiculum PN ; CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.8722692075766397	4.7582860041259353e-4	DGKB	HGNC:2850
+Dgkg	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.923727378239608	6.208119329902644e-4	DGKG	HGNC:2853
+Dlc1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.976932882241175	0.0018467872853576	DLC1	HGNC:2897
+Dlg2	down	2	Bckdk-/-,Kdm6b+/-,Usp7+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus	-1.4980935721768405	0.02552467020601451	DLG2	HGNC:2901
+Dnm1l	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.44126953849967887	0.01104768566726195	DNM1L	HGNC:2973
+Dock9	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | OPCs	-1.189197476697543	0.00133318819811426	DOCK9	HGNC:14132
+Dok5	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.6670016529120129	0.01390611705712871	DOK5	HGNC:16173
+Dpyd	down	2	Bckdk-/-,Cul3+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | OPCs	-0.8728260218465718	0.00109887462446103	DPYD	HGNC:3012
+Dscam	down	2	Kdm6b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-4.781706902827993	0.00940332448695822	DSCAM	HGNC:3039
+Dscaml1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	-0.9520230184274028	1.0084399252221472e-5	DSCAML1	HGNC:14656
+Dtna	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.8085331068841879	0.00531906278845126	DTNA	HGNC:3057
+Ebf1	down	2	Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.522143309100929	0.0124700715731013	EBF1	HGNC:3126
+Ecpas	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4041884243097623	0.00843883296966731	ECPAS	HGNC:29020
+Edil3	down	2	Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P4 | CA1-Subiculum PN	-1.4357693382761414	0.00508947202199775	EDIL3	HGNC:3173
+Egfem1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-1.5671604220965287	0.03432691837242196	EGFEM1P	HGNC:25149
+Ehbp1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.4197071007008491	0.00625086900972126	EHBP1	HGNC:29144
+Eipr1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.5526607171209635	0.02196016300502834	EIPR1	HGNC:12383
+Elk3	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.1683280121531627	0.01471294781245839	ELK3	HGNC:3325
+Elmo1	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	-0.6920627535996572	2.9336624579151673e-4	ELMO1	HGNC:16286
+Enpp2	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-3.0274839171985235	0.00139688620078999	ENPP2	HGNC:3357
+Epha6	down	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P4 | Layer II/IV	-0.6040426459893107	7.258853287673927e-4	EPHA6	HGNC:19296
+Ephb1	down	2	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Cerebellum | P4 | Choroid Plexus	-2.7550334165377173	0.00211926019336597	EPHB1	HGNC:3392
+Erc2	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.35786382004848016	0.02250200926898617	ERC2	HGNC:31922
+Etl4	down	2	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.7200716473619394	0.00833438987564167	KIAA1217	HGNC:25428
+Eya1	down	2	Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | Astrocytes (immature) ; Forebrain | E14.5 | RG	-0.930153309703422	0.0016767449133599	EYA1	HGNC:3519
+F3	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-1.5285780455588194	0.00256106737300555	F3	HGNC:3541
+Fam133b	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.62844000114583	0.02259715546924579	FAM133A	HGNC:26748
+Fam133b	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.62844000114583	0.02259715546924579	FAM133B	HGNC:28629
+Fam135b	down	2	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.5741753122743756	0.00735223843419045	FAM135B	HGNC:28029
+Fam81a	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-1.0098459768056895	0.00678626173602987	FAM81A	HGNC:28379
+Fer	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.37271761499448375	0.01867483269843399	FER	HGNC:3655
+Fhit	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	-0.9015085255058316	0.03024515017636418	FHIT	HGNC:3701
+Fhod3	down	2	Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-0.4781483546819843	7.980825320278631e-6	FHOD3	HGNC:26178
+Filip1l	down	2	Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-1.2026304013356368	0.03287977694051534	FILIP1L	HGNC:24589
+Fmn1	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	-1.2894669700856944	0.00642334083707741	FMN1	HGNC:3768
+Focad	down	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	3	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer V/VI NP ; Forebrain | E14.5 | SVZ (migrating)	-0.8113808687496986	5.946074889400086e-4	FOCAD	HGNC:23377
+Foxp2	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.49826052127338705	0.01563145280752085	FOXP2	HGNC:13875
+Fras1	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5933375418819263	0.00146092451749925	FRAS1	HGNC:19185
+Frmd4b	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	-0.5867074638085464	0.00113002083305481	FRMD4B	HGNC:24886
+Fut9	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.7584329785186295	0.00132023552078963	FUT9	HGNC:4020
+Gabrg1	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-1.1135360026008825	0.034362959220936	GABRG1	HGNC:4086
+Galnt17	down	2	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | RG ; Forebrain | E14.5 | SVZ (migrating)	-0.9999183382377972	0.00113002083305481	GALNT17	HGNC:16347
+Galntl6	down	2	Kdm6b+/-,Kmt5b+/-	1	Cerebellum | P4 | Choroid Plexus	-4.876341026507044	0.01149862858568109	GALNTL6	HGNC:33844
+Gas7	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.4655802430708288	0.01164068258576921	GAS7	HGNC:4169
+Gatb	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.9211074696537188	0.01191320700804234	GATB	HGNC:8849
+Gbe1	down	2	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-1.191708471054118	0.00853166795659628	GBE1	HGNC:4180
+Gm13883	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.8191579053333673	0.01021466493106735	NA	NA
+Gm15083	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.5421793728886448	0.00494519423152816	NA	NA
+Gm16183	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.103272340825426	1.6150385228281235e-4	NA	NA
+Gm19410	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.8983811496388884	7.709416177805924e-4	NA	NA
+Gm19461	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.681205670161195	0.00127115494837147	NA	NA
+Gm20642	down	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.6430042339656913	0.00625086900972126	NA	NA
+Gm20646	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.9943906609217826	0.00213202879708612	NA	NA
+Gm20752	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.7512487414982965	0.00415156014375802	NA	NA
+Gm26512	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature)	-1.2802333151702578	0.03259050900747864	NA	NA
+Gm26749	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.975503863937133	0.00433381809143234	NA	NA
+Gm28905	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.9935601851096052	0.01244876100918581	NA	NA
+Gm32647	down	2	Bckdk-/-,Cul3+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Sst) ; Cerebellum | P4 | Golgi cells	-1.2840390454739852	6.323495349399583e-5	NA	NA
+Gm37459	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.060330047044369	0.02251534777934666	NA	NA
+Gm42303	down	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	-0.6106452885754614	0.02033000962369637	NA	NA
+Gm4258	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.4448505128222917	0.01141742937513801	NA	NA
+Gm43948	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.2120457512724545	6.497931407182636e-5	NA	NA
+Gm45904	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.6462194907809269	0.00774467226426821	NA	NA
+Gm47350	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.1385369560782417	0.02017795562934441	NA	NA
+Gm48321	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.042976699351053	0.00782087701797136	NA	NA
+Gm48742	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	-1.6046708846297055	1.6192743816882452e-6	NA	NA
+Gm49575	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	-1.5467714776425927	9.37167644412682e-4	NA	NA
+Gm5441	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6592798488768721	0.01060618956781183	NA	NA
+Gphn	down	2	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5197860619538934	0.0100117409977903	GPHN	HGNC:15465
+Gpm6b	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.3954295452099379	0.01741018155722637	GPM6B	HGNC:4461
+Gpr156	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.6989793933449997	0.01532404478294377	GPR156	HGNC:20844
+Gramd1b	down	2	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-0.9045288857048864	4.630340605335347e-4	GRAMD1B	HGNC:29214
+Gria3	down	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P4 | Layer II/IV	-0.7187233213647884	6.949587793508496e-4	GRIA3	HGNC:4573
+Hcn1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.7669767518089088	0.00365687856364968	HCN1	HGNC:4845
+Hdac8	down	2	Cul3+/-,Kdm6b+/-	1	CTX-HC | P4 | Astrocytes (immature)	-0.7026853813838578	0.02572474714045886	HDAC8	HGNC:13315
+Hectd2os	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.059986784960961	0.00957329827735536	NA	NA
+Hivep2	down	2	Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.550956726620887	0.00305753349843428	HIVEP2	HGNC:4921
+Hs3st4	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer V/VI NP	-0.5861681162967448	1.7896712847070075e-4	HS3ST4	HGNC:5200
+Hs3st5	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.8314568569331756	7.980825320278631e-6	HS3ST5	HGNC:19419
+Htr1f	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.5375292125423607	9.033340506199542e-5	HTR1F	HGNC:5292
+Igip	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.237550416483557	0.01480922690945042	IGIP	HGNC:33847
+Igsf11	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.9477806270203852	0.00821282319009448	IGSF11	HGNC:16669
+Il1rap	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-1.1692999943800275	0.0137850102205873	IL1RAP	HGNC:5995
+Il34	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-3.060522059608033	7.84140867762247e-4	IL34	HGNC:28529
+Ildr2	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-1.573761876384908	0.00218586141985834	ILDR2	HGNC:18131
+Iqcm	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-2.015977591953233	0.00691012929657916	IQCM	HGNC:53443
+Iqsec1	down	2	Ash1l+/-,Bckdk-/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.5903922791773002	0.02591217277016755	IQSEC1	HGNC:29112
+Itgav	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	-0.6327195782706914	0.00606629150050712	ITGAV	HGNC:6150
+Itm2b	down	2	Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Ependyma	-1.5448992777183923	0.01277787635356887	ITM2B	HGNC:6174
+Itpr1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.6012800956431875	0.01288239744988477	ITPR1	HGNC:6180
+Kcnab1	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.7089657195314825	0.00985063764744381	KCNAB1	HGNC:6228
+Kcnc2	down	2	Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-0.46833786479416095	0.01979830776987217	KCNC2	HGNC:6234
+Kcnh7	down	2	Ash1l+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.4183705620754553	0.00957329827735536	KCNH7	HGNC:18863
+Kcnh8	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | OPCs	-0.9025719749727548	0.02925215847918266	KCNH8	HGNC:18864
+Kcnk9	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.8747785971457778	0.00243133844306533	KCNK9	HGNC:6283
+Kcnn3	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	-0.9155738761742972	0.00231801890218554	KCNN3	HGNC:6292
+Kcnq5	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer IV	-0.3653621557675184	0.02413336534832326	KCNQ5	HGNC:6299
+Kcnv1	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.0889079034099023	0.01291517388138473	KCNV1	HGNC:18861
+Kdm4c	down	2	Ash1l+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.5315410554129559	0.01292552928620097	KDM4C	HGNC:17071
+Kifap3	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.26802915667375027	0.03009961987637614	KIFAP3	HGNC:17060
+Kit	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int CGE (Vip)	-1.2962975435840975	0.00555799920041114	KIT	HGNC:6342
+Klf9	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.0061669930694856	0.01640646029855201	KLF9	HGNC:1123
+Klhl1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.8863060739636083	0.0236824067781386	KLHL1	HGNC:6352
+Klhl32	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.5904735877683673	0.00378762111899276	KLHL32	HGNC:21221
+Kmt2a	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Sst)	-0.5322368210651155	0.01180408078283366	KMT2A	HGNC:7132
+Ksr2	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.49576103650953784	0.01962063846694297	KSR2	HGNC:18610
+Lama4	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.0670788252140906	0.01435402646056046	LAMA4	HGNC:6484
+Large1	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.39812543993307514	0.02826218709912157	LARGE1	HGNC:6511
+Lcorl	down	2	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.44339494893001774	0.00258505310072886	LCORL	HGNC:30776
+Ldlrad4	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.9255655818483948	2.539856412778524e-4	LDLRAD4	HGNC:1224
+Leng9	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.342105327042828	0.02861586782859761	LENG9	HGNC:16306
+Lgi1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.898763245422666	0.0073557087455232	LGI1	HGNC:6572
+Limch1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.40927823928053264	0.01352171762346296	LIMCH1	HGNC:29191
+Lin7a	down	2	Bckdk-/-,Trip12+/-	2	CTX-HC | P14 | Layer IV ; CTX-HC | P4 | Layer II/IV	-0.6881802625921214	1.8748742626166183e-4	LIN7A	HGNC:17787
+Lncppara	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.7077381789627051	0.00826447544223365	NA	NA
+Lnx1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.887581949626926	0.01862075284350616	LNX1	HGNC:6657
+Lrfn5	down	2	Bckdk-/-,Trip12+/-	1	Cerebellum | P4 | MLI	-1.8662399234043088	0.02424187186450942	LRFN5	HGNC:20360
+Ltbp1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	-2.0213683484202503	0.00434865199060456	LTBP1	HGNC:6714
+Luc7l2	down	2	Cul3+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.43357550504645215	2.824518640844534e-4	LUC7L2	HGNC:21608
+Macrod2	down	2	Bckdk-/-,Hnrnpu+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.43669768282828303	0.00363743585378051	MACROD2	HGNC:16126
+Macrod2os1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.7714460994525305	0.03335396589712031	NA	NA
+Magi1	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4701322947958684	0.02822500244741707	MAGI1	HGNC:946
+Mbnl2	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.7380606348472967	0.02193917098521013	MBNL2	HGNC:16746
+Mctp1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.770320330927821	0.00329795928824587	MCTP1	HGNC:26183
+Mcu	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.4905052652641983	0.02488795154591184	MCU	HGNC:23526
+Mef2a	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.5294311439749433	0.01875982327622388	MEF2A	HGNC:6993
+Mgat4c	down	2	Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-	3	CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer V/VI CThPN	-0.6611400753703749	0.01327200351219478	MGAT4C	HGNC:30871
+Mid1	down	2	Cul3+/-,Hnrnpu+/-	1	Forebrain | E14.5 | RG	-0.4966132725393715	0.01155824998154922	MID1	HGNC:7095
+Mios	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4794242479558809	0.03738503748418182	MIOS	HGNC:21905
+Mir99ahg	down	2	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-0.6478630943558201	1.0544453331608798e-5	NA	NA
+Mirg	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	-0.8068656313355869	0.00115113711045604	NA	NA
+Mmd2	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-0.925802034664654	0.02359110183672867	MMD2	HGNC:30133
+Mpp6	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5027510719429339	6.981423714654801e-4	NA	NA
+Mpp7	down	2	Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | SVZ (migrating)	-1.136506894670697	6.796196836411584e-8	MPP7	HGNC:26542
+Mrps9	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.7069367531980728	0.02364637433424353	MRPS9	HGNC:14501
+Msra	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-1.000898766941995	0.00323480292275671	MSRA	HGNC:7377
+Myt1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.937267171737945	0.00119411355755089	MYT1	HGNC:7622
+Naaladl2	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6898716348139184	0.01532917380605817	NAALADL2	HGNC:23219
+Nav2	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.6848898377359415	2.0868765598697705e-4	NAV2	HGNC:15997
+Nav3	down	2	Hnrnpu+/-,Kdm6b+/-,Wac+/-	3	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	-1.422613132857531	6.787237521298043e-4	NAV3	HGNC:15998
+Nbas	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.4887512623915477	0.01484873509257694	NBAS	HGNC:15625
+Nbea	down	2	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.2983956709025233	0.01443834219278004	NBEA	HGNC:7648
+Nceh1	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-1.0469089300801029	0.0208003852557449	NCEH1	HGNC:29260
+Ncoa7	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.4679770818446128	0.03677239694666589	NCOA7	HGNC:21081
+Ndfip1	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN	-0.5563911974217428	0.01693049051397037	NDFIP1	HGNC:17592
+Ndst3	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Hippocampus	-1.4128749047545788	0.00433532686235959	NDST3	HGNC:7682
+Nectin3	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.081396391255984	0.00870465178287712	NECTIN3	HGNC:17664
+Nfe2l1	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.8224946978741767	0.02256640368504808	NFE2L1	HGNC:7781
+Nfib	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.3482527551845096	4.909385044679787e-5	NFIB	HGNC:7785
+Nfix	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.5519897883066176	0.0042631326196896	NFIX	HGNC:7788
+Nfkb2	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.8224709897342857	0.01638879536773061	NFKB2	HGNC:7795
+Nkain3	down	2	Ash1l+/-,Bckdk-/-	1	CTX-HC | P4 | Int MGE (Sst)	-0.5788759547356581	0.01466269190482805	NKAIN3	HGNC:26829
+Nktr	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.5010576649230802	0.00890656742670156	NKTR	HGNC:7833
+Nme7	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.5059506811718943	0.01797355001932028	NME7	HGNC:20461
+Nol4	down	2	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.44132219399826433	0.03160838093576838	NOL4	HGNC:7870
+Nos1ap	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.5794726992308799	0.01164006941525311	NOS1AP	HGNC:16859
+Nova1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	-1.139129130357449	0.03744207511922619	NOVA1	HGNC:7886
+Npas2	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.5849061550857949	6.910616988024003e-4	NPAS2	HGNC:7895
+Npas3	down	2	Bckdk-/-,Setd5+/-	1	Cerebellum | P4 | Granule cells	-1.769769459486946	0.00162660640485238	NPAS3	HGNC:19311
+Nr1d1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-2.0211411713322587	4.770408707492485e-4	NR1D1	HGNC:7962
+Nr3c2	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.006649402615574	0.0200225931034628	NR3C2	HGNC:7979
+Ntng1	down	2	Bckdk-/-,Ptchd1-/y	1	CTX-HC | P14 | Layer VI	-0.7159473354914235	0.04019843372158025	NTNG1	HGNC:23319
+Ntrk2	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.7423784929822492	0.00328345647333666	NTRK2	HGNC:8032
+Nwd2	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.7186847489468915	0.00981282823183895	NWD2	HGNC:29229
+Odf2	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Sst)	-0.6978611968581216	0.03257333313012923	ODF2	HGNC:8114
+Osbpl6	down	2	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | Ganglionic eminences	-0.940833886367768	0.01143032463784089	OSBPL6	HGNC:16388
+Pak3	down	2	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.43556129680606104	0.00673138932351426	PAK3	HGNC:8592
+Pam	down	2	Hnrnpu+/-,Setd5+/-	1	Forebrain | E14.5 | RG	-0.6205548865252333	0.00311528980156078	PAM	HGNC:8596
+Paqr8	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.4594005071017029	0.00468195127944113	PAQR8	HGNC:15708
+Pcca	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.7583609522828225	0.005733759876543	PCCA	HGNC:8653
+Pcdh15	down	2	Kdm6b+/-,Setd5+/-	1	Forebrain | E14.5 | RG	-0.794869349963572	0.00554728095777223	PCDH15	HGNC:14674
+Pcsk5	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.840063895834433	0.00303720090562058	PCSK5	HGNC:8747
+Pde10a	down	2	Bckdk-/-,Kdm6b+/-,Kmt5b+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; Cerebellum | P4 | Choroid Plexus	-1.972216480160637	1.0885728405982856e-4	PDE10A	HGNC:8772
+Pde7b	down	2	Bckdk-/-,Hnrnpu+/-,Setd5+/-	2	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer II/IV	-1.0689745475843009	0.00356091737821915	PDE7B	HGNC:8792
+Pex5l	down	2	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Setd5+/-,Trip12+/-	4	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	-0.8619342027409442	0.0040468825710061	PEX5L	HGNC:30024
+Pias2	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.36066488396929014	0.02861586782859761	PIAS2	HGNC:17311
+Pkp4	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.528598250586134	0.02173524242368212	PKP4	HGNC:9026
+Plcl1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-1.0129652890408347	0.0014498915472493	PLCL1	HGNC:9063
+Plppr1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.4316392892146405	0.0021896343779527	PLPPR1	HGNC:25993
+Ppm1h	down	2	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.3990119289635421	0.01865692608614054	PPM1H	HGNC:18583
+Ppp1r14c	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.6116519151395015	0.02028543981427185	PPP1R14C	HGNC:14952
+Prag1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.9208015118325944	5.311524979423301e-4	PRAG1	HGNC:25438
+Prepl	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Sst)	-0.6319644716165452	0.02757778410264933	PREPL	HGNC:30228
+Prickle1	down	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.843610592991658	2.3033682464719938e-7	PRICKLE1	HGNC:17019
+Prkca	down	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; Forebrain | E14.5 | RG	-0.5211772253974141	0.01127485890105782	PRKCA	HGNC:9393
+Prkg1	down	2	Hnrnpu+/-,Setd5+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | Cortical hem	-1.4787051410788086	5.804150161540205e-4	PRKG1	HGNC:9414
+Prune2	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.299917189515852	0.02048109670001488	PRUNE2	HGNC:25209
+Ptgds	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | VLMC	-1.812648856399231	0.00817739638572479	PTGDS	HGNC:9592
+Ptn	down	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	-2.3136977717241582	4.915271144902679e-6	PTN	HGNC:9630
+Ptprk	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5859362267773691	2.0868765598697705e-4	PTPRK	HGNC:9674
+Ptprz1	down	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5504631168596216	0.00695206011793964	PTPRZ1	HGNC:9685
+Pxdn	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.7775787892638182	0.03431553747048922	PXDN	HGNC:14966
+R3hdm2	down	2	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN	-0.5731383593111816	0.00666035998732691	R3HDM2	HGNC:29167
+Rab28	down	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	-0.7701865023275513	1.5271129396682311e-4	RAB28	HGNC:9768
+Rab40b	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.1381392949442837	0.00756828562057017	RAB40A	HGNC:18283
+Rab40b	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.1381392949442837	0.00756828562057017	RAB40AL	HGNC:25410
+Rab40b	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.1381392949442837	0.00756828562057017	RAB40B	HGNC:18284
+Rai14	down	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.6753569982498567	5.854769340917212e-5	RAI14	HGNC:14873
+Rarres2	down	2	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	-2.5766791373516185	0.00396945595586051	RARRES2	HGNC:9868
+Rasa2	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature)	-0.6315364362858507	0.00346730864748783	RASA2	HGNC:9872
+Rasgef1a	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.7760071047891096	0.00180539747978803	RASGEF1A	HGNC:24246
+Rb1	down	2	Ptchd1-/y,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature)	-0.9015724945067818	0.04012268971724175	RB1	HGNC:9884
+Rbfox3	down	2	Bckdk-/-,Cul3+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Myelin-forming OPCs	-2.654410422196861	2.2380187415009208e-4	RBFOX3	HGNC:27097
+Rbm24	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.6238897144526402	0.03578638504003422	RBM24	HGNC:21539
+Reps2	down	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; Forebrain | E14.5 | Cortical Plate	-0.7114219378346678	9.438819123530742e-4	REPS2	HGNC:9963
+Rev1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.5791832748983154	0.01858466870388859	REV1	HGNC:14060
+Rgs20	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	-0.535423484886872	0.00635293945465167	RGS20	HGNC:14600
+Rgs4	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.3215089318060016	8.605948325678338e-4	RGS4	HGNC:10000
+Rgs6	down	2	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.43334261904992233	0.0347847862792364	RGS6	HGNC:10002
+Ric8b	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.6965377102047616	0.03148322544844474	RIC8B	HGNC:25555
+Rmst	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-1.2359081430133003	0.00123814423800372	NA	NA
+Rpl37	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.7504233422721502	0.003729864102469	RPL37	HGNC:10347
+Rplp2	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	-0.47620327850864685	0.02219035719556894	RPLP2	HGNC:10377
+Runx1t1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.371287084832186	0.0028588574304441	RUNX1T1	HGNC:1535
+Ryr3	down	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	-0.8535509990998049	0.00433352989042933	RYR3	HGNC:10485
+Samd12	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5038846761025552	0.0028588574304441	SAMD12	HGNC:31750
+Satb2	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5815769777131005	7.338860399289183e-5	SATB2	HGNC:21637
+Scube1	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer IV	-0.8002999408877486	0.03222123185424326	SCUBE1	HGNC:13441
+Sec62	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.560100775754066	0.01875982327622388	SEC62	HGNC:11846
+Sema5a	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-1.1740103551582406	0.0208209861204549	SEMA5A	HGNC:10736
+Sema6a	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.013537638942667	0.01005183849289073	SEMA6A	HGNC:10738
+Setbp1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.23472002755553265	0.02573321415167368	SETBP1	HGNC:15573
+Sf3b1	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.4819254767802178	0.0064263943605818	SF3B1	HGNC:10768
+Sgcz	down	2	Kdm6b+/-,Kmt5b+/-	1	Cerebellum | P4 | Choroid Plexus	-5.576172936980262	3.827444131802557e-4	SGCZ	HGNC:14075
+Sgip1	down	2	Bckdk-/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.3556947329315159	0.02976327230529738	SGIP1	HGNC:25412
+Shc3	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.7905117471819245	0.00296729307179482	SHC3	HGNC:18181
+Shtn1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5094785703231356	0.0028588574304441	SHTN1	HGNC:29319
+Sirpa	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.9984993298243824	0.02064195209025936	SIRPA	HGNC:9662
+Slc16a11	down	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	-1.7444221444308852	5.608888702209532e-4	SLC16A11	HGNC:23093
+Slc1a3	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-0.764203052008932	0.0108111914133619	SLC1A3	HGNC:10941
+Slc24a2	down	2	Bckdk-/-,Setd5+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer V	-0.5331762265383352	2.7572304129142317e-5	SLC24A2	HGNC:10976
+Slc24a3	down	2	Ash1l+/-,Bckdk-/-,Hnrnpu+/-,Kdm6b+/-	3	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | RG	-0.8888122453901433	1.0936552630043098e-4	SLC24A3	HGNC:10977
+Slc24a4	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-2.0923760073827693	0.003561918921564	SLC24A4	HGNC:10978
+Slc2a13	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	-1.028185914321794	0.00982631176460826	SLC2A13	HGNC:15956
+Slc35f4	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.49614450781607655	0.02817531419964179	SLC35F4	HGNC:19845
+Slc4a10	down	2	Ash1l+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6270582712239854	0.0029599338314395	SLC4A10	HGNC:13811
+Slc4a4	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.1437177652222963	0.0338368371558158	SLC4A4	HGNC:11030
+Slc8a1	down	2	Hnrnpu+/-,Kdm6b+/-,Kmt5b+/-	2	Cerebellum | P4 | Choroid Plexus ; Forebrain | E14.5 | Cortical Plate	-2.6731643864215164	4.237845939624389e-5	SLC8A1	HGNC:11068
+Slc9a9	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.6183350329383789	0.00602456723689673	SLC9A9	HGNC:20653
+Slit2	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.8137911165245729	0.00493094907279607	SLIT2	HGNC:11086
+Slit3	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.7808612381028393	0.00177349517177985	SLIT3	HGNC:11087
+Smarca2	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	-0.410173471253675	0.04556352846229117	SMARCA2	HGNC:11098
+Smyd3	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.4185241214097774	0.01165137945566024	SMYD3	HGNC:15513
+Snca	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.6050176319679534	0.00236073070826306	SNCA	HGNC:11138
+Snhg9	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.5930799920910583	0.03389824917670215	SNHG9	HGNC:33102
+Snrnp70	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.6603045074004616	0.00890656742670156	SNRNP70	HGNC:11150
+Sntg1	down	2	Bckdk-/-,Trip12+/-	1	Cerebellum | P4 | MLI	-1.3426634539648918	0.0170757174791121	SNTG1	HGNC:13740
+Snx13	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4418022177895564	0.02817531419964179	SNX13	HGNC:21335
+Sobp	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	-0.8660321549937163	0.00239319823422719	SOBP	HGNC:29256
+Son	down	2	Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.51438310134235	9.408456496413914e-4	SON	HGNC:11183
+Sorl1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.9697453426027016	0.00968645897883512	SORL1	HGNC:11185
+Sparcl1	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-0.8333703609440546	0.00138074832689674	SPARCL1	HGNC:11220
+Spats2l	down	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	-0.9025072137935874	0.01640108430962615	SPATS2L	HGNC:24574
+Speg	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.7679001492294987	0.00498268875552054	SPEG	HGNC:16901
+Sphkap	down	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer II/IV	-0.4888014479943996	0.0034095701946397	SPHKAP	HGNC:30619
+Ssbp2	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.5275371274029912	0.02505199182401881	SSBP2	HGNC:15831
+Stk19	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.6521590176800308	0.02739215789663807	NA	NA
+Stox2	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.3706956618687004	6.418346401187652e-5	STOX2	HGNC:25450
+Stum	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.8130983137623853	0.04383294966608789	STUM	HGNC:30491
+Syt1	down	2	Ash1l+/-,Bckdk-/-,Trip12+/-	2	CTX-HC | P14 | Layer VI ; CTX-HC | P4 | Layer V/VI DLCPN	-0.4009281124841055	0.00622573122471415	SYT1	HGNC:11509
+Syt13	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.3194230498044952	0.00184869320932958	SYT13	HGNC:14962
+Tafa1	down	2	Bckdk-/-,Trip12+/-	1	Cerebellum | P4 | MLI	-4.984152269738313	0.02084722712837319	TAFA1	HGNC:21587
+Tafa2	down	2	Bckdk-/-,Setd5+/-	1	Cerebellum | P4 | MLI	-2.974863818855786	6.0173549072150785e-5	TAFA2	HGNC:21589
+Tbc1d30	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.6505339632404028	0.00418611020222072	TBC1D30	HGNC:29164
+Tbl1xr1	down	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.5871705564081902	0.01588748978575745	TBL1XR1	HGNC:29529
+Tcf4	down	2	Hnrnpu+/-,Kdm6b+/-	2	Forebrain | E14.5 | RG ; Forebrain | E14.5 | int Progenitors	-0.4221245825893789	2.827511234120892e-4	TCF4	HGNC:11634
+Tenm3	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.4342484665014672	0.00202542787322884	TENM3	HGNC:29944
+Tfrc	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.6237611660007407	0.01411620135229517	TFRC	HGNC:11763
+Thoc1	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.46299446155025825	0.02863343199853323	THOC1	HGNC:19070
+Timp4	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.205552638634332	0.01402957911865282	TIMP4	HGNC:11823
+Tjp1	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	-0.2904305037138835	0.00945360198402443	TJP1	HGNC:11827
+Tle4	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-0.9088007777767212	1.642417104616448e-4	TLE4	HGNC:11840
+Tmem132d	down	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | OPCs	-2.2386029083416	3.70595955175519e-4	TMEM132D	HGNC:29411
+Tmem178	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI CThPN	-0.7766355925379934	0.00819204876865751	TMEM178A	HGNC:28517
+Tmem200a	down	2	Trip12+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.4081708363891656	0.01753450497097634	TMEM200A	HGNC:21075
+Top2b	down	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	-0.3400662145830451	0.00496394493331147	TOP2B	HGNC:11990
+Trhde	down	2	Bckdk-/-,Trip12+/-,Wac+/-	2	CTX-HC | P14 | Layer II/III ; Cerebellum | P4 | Astrocytes	-2.1173138785784444	2.7426737147482535e-14	TRHDE	HGNC:30748
+Trim2	down	2	Hnrnpu+/-,Kdm6b+/-	3	Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | RG ; Forebrain | E14.5 | int Progenitors	-0.5014163348902974	6.418346401187652e-5	TRIM2	HGNC:15974
+Trip12	down	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	-0.4810214092167955	0.01197729070407056	TRIP12	HGNC:12306
+Trps1	down	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer VI ; CTX-HC | P4 | Layer V/VI DLCPN	-0.828094977687069	5.22272388323411e-4	TRPS1	HGNC:12340
+Tsc22d2	down	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature)	-0.8494644806677267	0.02809217750153966	TSC22D2	HGNC:29095
+Ttc7b	down	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-0.43979177015200976	0.03046552161726088	TTC7B	HGNC:19858
+Tubb4b	down	2	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	-2.480816240895594	5.718444307657542e-5	TUBB4B	HGNC:20771
+Ube3a	down	2	Cul3+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI NP	-0.518784721743161	9.57271551717062e-4	UBE3A	HGNC:12496
+Unc13c	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | OPCs	-1.1306826484567147	0.00355131114357838	UNC13C	HGNC:23149
+Unc5c	down	2	Kdm6b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-2.833693680175219	0.02487719416833935	UNC5C	HGNC:12569
+Uqcr11	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	-1.006406091341643	0.00736916702070347	UQCR11	HGNC:30862
+Usp16	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.6033187238402633	0.01537655227004811	USP16	HGNC:12614
+Usp50	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.7595323933176492	0.00490072128913789	USP50	HGNC:20079
+Vcam1	down	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	-1.3077570792583646	0.01014320330650972	VCAM1	HGNC:12663
+Vmn2r85	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.5384214389683772	0.00801990017512564	NA	NA
+Vps13b	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.5441945057515041	0.00575993609715669	VPS13B	HGNC:2183
+Vstm2l	down	2	Bckdk-/-,Wac+/-	1	CTX-HC | P4 | Layer II/IV	-0.6869542108172454	0.02219676824489225	VSTM2L	HGNC:16096
+Vxn	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.301840945663791	0.02559776104474481	VXN	HGNC:28498
+Wdr17	down	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; Forebrain | E14.5 | RG	-0.6011678514951158	5.7114203466038e-4	WDR17	HGNC:16661
+Wnt9a	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-2.3210608905036896	0.00909638717026526	WNT9A	HGNC:12778
+Wwc1	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	-0.5143348807123126	0.02538898890000672	WWC1	HGNC:29435
+Ywhaz	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-0.38197423880756953	0.02496008050930128	YWHAZ	HGNC:12855
+Zbtb20	down	2	Hnrnpu+/-,Kdm6b+/-	4	Forebrain | E14.5 | RG ; Forebrain | E14.5 | SVZ (migrating) ; Forebrain | E14.5 | SVZ (proliferating) ; Forebrain | E14.5 | int Progenitors	-0.8948845764615191	7.366764739956466e-5	ZBTB20	HGNC:13503
+Zdhhc14	down	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	-1.2076546226968818	0.01357306042806189	ZDHHC14	HGNC:20341
+Zeb1	down	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | OPCs	-0.5159184855580903	0.01154550849428853	ZEB1	HGNC:11642
+Zfhx4	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	-1.8461337643842088	6.307208519816066e-4	ZFHX4	HGNC:30939
+Zfpm2	down	2	Kmt5b+/-,Wac+/-	1	Cerebellum | P4 | Choroid Plexus	-5.594501547198094	7.131974079028154e-4	ZFPM2	HGNC:16700
+Zmat4	down	2	Bckdk-/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P14 | Layer IV ; CTX-HC | P14 | Layer VI	-0.8297586225351757	2.07070725276151e-5	ZMAT4	HGNC:25844
+Zpbp	down	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	-1.88850918544838	0.01531648124678532	ZPBP	HGNC:15662
+mt-Cytb	down	2	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	-1.5802828296815787	9.004135898245354e-4	CYTB	HGNC:7427
+mt-Nd2	down	2	Cul3+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Ependyma ; CTX-HC | P4 | Vend	-2.077902865907987	0.00138828780500749	ND2	HGNC:7456
+mt-Nd4	down	2	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	-1.6202761748398244	2.998001946279757e-4	ND4	HGNC:7459
+1700025G04Rik	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.5049556193189016	0.02164565950842586	C1orf21	HGNC:15494
+4632427E13Rik	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.6947060809721612	0.01026616162226074	NA	NA
+4921524J17Rik	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	0.8393097105142971	0.02085287500145489	HDIP1	HGNC:33754
+6330403K07Rik	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.808188670188777	0.0239252472616485	NA	NA
+A830018L16Rik	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	4.696689740354499	2.757563198988016e-5	C8orf34	HGNC:30905
+Acly	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.7125164490090911	0.00648378647430912	ACLY	HGNC:115
+Acot7	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.6165433399864033	0.02275613935108985	ACOT7	HGNC:24157
+Adarb2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI DLCPN	1.991467131096671	7.33299964555135e-5	ADARB2	HGNC:227
+Adgrl2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.1675158550712306	0.00652223468057766	ADGRL2	HGNC:18582
+Adrm1	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.8983321772735557	0.00461760625657809	ADRM1	HGNC:15759
+Akr1a1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.6124131348991244	0.02445378317711994	AKR1A1	HGNC:380
+Ank2	up	2	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	1.9492016648108748	0.01157679223034344	ANK2	HGNC:493
+Ank3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.161481080985954	3.3173692794593213e-15	ANK3	HGNC:494
+Ankrd26	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.8945332430862978	0.01746707914248168	ANKRD26	HGNC:29186
+Anks1b	up	2	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	3	CTX-HC | P14 | Vend ; CTX-HC | P4 | Astrocytes (immature) ; Cerebellum | P4 | Endothelial cells_stalk	3.6544746405605935	1.425697689926213e-9	ANKS1B	HGNC:24600
+Apoe	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.1193536859383482	6.681180130018436e-7	APOE	HGNC:613
+Arpc1a	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.4542040632347656	0.02548106865646104	ARPC1A	HGNC:703
+Arpp21	up	2	Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Microglia	4.220635499031757	2.9274422826973905e-10	ARPP21	HGNC:16968
+Arx	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	0.9449999059550752	0.00783609270181781	ARX	HGNC:18060
+Asic2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia	5.469448004054081	0.00662952114968923	ASIC2	HGNC:99
+Atp11c	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.6925635255433328	0.03202697903575326	ATP11C	HGNC:13554
+Atp1b1	up	2	Bckdk-/-,Trip12+/-	3	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer VI ; CTX-HC | P14 | Layer VI CThPN	0.5969893076901777	1.1634757906889334e-6	ATP1B1	HGNC:804
+Atp7a	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.8336425032672844	0.02138157910690119	ATP7A	HGNC:869
+B4gat1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	1.1209791012531132	1.6258085063778675e-4	B4GAT1	HGNC:15685
+BC052040	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.7409700452857093	0.02732490608115853	NA	NA
+Bcl11b	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.585795235974638	0.00247288608520997	BCL11B	HGNC:13222
+Bsg	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI CThPN	0.7414017722141497	0.00118592517928533	BSG	HGNC:1116
+Cacna1b	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	4.600385844479772	1.8613065232691377e-4	CACNA1B	HGNC:1389
+Cacna1c	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.6556194137112257	2.8044597088981633e-8	CACNA1C	HGNC:1390
+Cacna1e	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.3705342456932472	7.203727416779269e-4	CACNA1E	HGNC:1392
+Cacna2d3	up	2	Kdm6b+/-,Ptchd1-/y	1	CTX-HC | P14 | Vend	3.8846830033633006	0.02331661878191251	CACNA2D3	HGNC:15460
+Cacnb4	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.12783690151441	0.01253445109689289	CACNB4	HGNC:1404
+Cacng4	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer V/VI NP	0.9287107540525228	0.03458991453103915	CACNG4	HGNC:1408
+Calm1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	0.9207466901320378	0.00427000127955009	CALM1	HGNC:1442
+Caln1	up	2	Cul3+/-,Kdm6b+/-,Ptchd1-/y,Setd5+/-	2	CTX-HC | P14 | Layer IV ; CTX-HC | P4 | Astrocytes (immature)	1.749649221961604	0.00998402977712153	CALN1	HGNC:13248
+Camk1d	up	2	Kdm6b+/-,Setd5+/-,Usp7+/-	4	CTX-HC | P14 | Astrocytes ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P14 | OPCs	0.8489315554304291	6.416769118307697e-5	CAMK1D	HGNC:19341
+Cbfa2t2	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.3756908885208564	0.02949064430581623	CBFA2T2	HGNC:1536
+Ccser1	up	2	Kdm6b+/-,Setd5+/-	1	CTX-HC | P14 | Layer IV	0.34906979149696576	0.02318551914879603	CCSER1	HGNC:29349
+Cct3	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.805964432545642	4.029688172668656e-4	CCT3	HGNC:1616
+Cct7	up	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.4994054427730681	0.01172534748234549	CCT7	HGNC:1622
+Cd81	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	4	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | OPCs	0.6446399326970021	7.523632561687603e-4	CD81	HGNC:1701
+Cd9	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature)	0.8252812175077537	0.00108790524409933	CD9	HGNC:1709
+Cdh11	up	2	Kdm6b+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	2.9497634197462905	0.01177705427216846	CDH11	HGNC:1750
+Cdh8	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer V/VI CThPN	1.2397985307861092	0.00138737552604304	CDH8	HGNC:1767
+Cdk4	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.7635411747557757	0.01906966335113915	CDK4	HGNC:1773
+Celf2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	0.7612415443974501	7.525096468896918e-4	CELF2	HGNC:2550
+Celf4	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.6382978325931496	2.366935975579667e-10	CELF4	HGNC:14015
+Cenpv	up	2	Bckdk-/-,Hnrnpu+/-	3	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	0.75009307870228	0.00112603463210732	CENPV	HGNC:29920
+Cfl1	up	2	Bckdk-/-,Trip12+/-	4	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	0.5753812980570374	0.0058106740311887	CFL1	HGNC:1874
+Cited2	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.8699834120277149	0.02928704647221452	CITED2	HGNC:1987
+Cks2	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	0.6864123889730499	0.03108952648177962	CKS2	HGNC:2000
+Clic6	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	4.769049494258397	0.00926649231389322	CLIC6	HGNC:2065
+Clstn2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	5.64477573872567	8.859746381835661e-9	CLSTN2	HGNC:17448
+Clta	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	0.5629794622568867	0.01892248849807364	CLTA	HGNC:2090
+Cnksr2	up	2	Cul3+/-,Kdm6b+/-,Ptchd1-/y	3	CTX-HC | P14 | Vend ; CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | VLMC	4.16731480107348	3.0070509860280615e-10	CNKSR2	HGNC:19701
+Cntnap5a	up	2	Kdm6b+/-,Setd5+/-	1	CTX-HC | P14 | Layer V/VI ET	0.4297738336162362	0.01668159274753231	CNTNAP5	HGNC:18748
+Cntnap5b	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.9679019128575137	0.02883110093241006	CNTNAP5	HGNC:18748
+Cox4i1	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst)	0.6705647628880407	0.00246566287572402	COX4I1	HGNC:2265
+Cox6a1	up	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	3	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | Cortical Plate	0.5874520303021538	0.00229692102477127	COX6A1	HGNC:2277
+Crip2	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.8238133312421323	0.00390274116548088	CRIP2	HGNC:2361
+Crmp1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	0.4452317395605059	0.0185240045522409	CRMP1	HGNC:2365
+Csmd3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia	4.536109602065048	0.0041361249996558	CSMD3	HGNC:19291
+Csrnp3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.901818259816743	7.203727416779269e-4	CSRNP3	HGNC:30729
+Ctnnd2	up	2	Ptchd1-/y,Wac+/-	1	CTX-HC | P4 | Ependyma	1.7284273498218037	0.01916112101168561	CTNND2	HGNC:2516
+Dab1	up	2	Cul3+/-,Wac+/-	1	CTX-HC | P4 | Microglia	4.662685767054158	0.01935909642828938	DAB1	HGNC:2661
+Dapk1	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.4810617446397541	0.02767523895854478	DAPK1	HGNC:2674
+Dcc	up	2	Ash1l+/-,Cul3+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | VLMC ; Forebrain | E14.5 | Ganglionic eminences	2.6818714536044728	3.9050958680043445e-4	DCC	HGNC:2701
+Dclk2	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.5404751676368793	0.03590251874238124	DCLK2	HGNC:19002
+Ddah2	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.0504688635652866	0.00675119868229513	DDAH2	HGNC:2716
+Dkk2	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.524796391409822	0.00447239498944758	DKK2	HGNC:2892
+Dlg2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.3602635276401767	2.366935975579667e-10	DLG2	HGNC:2901
+Dlgap2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	5.105924535156095	8.657876938989836e-8	DLGAP2	HGNC:2906
+Dnajc3	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	0.8733723023604176	0.00150850845551519	DNAJC3	HGNC:9439
+Dock11	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	1.0639306850592112	0.00542996372746927	DOCK11	HGNC:23483
+Dpysl5	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.7571786249884203	0.00535129142834385	DPYSL5	HGNC:20637
+Draxin	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	1.2374164166270074	0.04889630859313192	DRAXIN	HGNC:25054
+Dscam	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia	5.211988648077011	0.00582644054364542	DSCAM	HGNC:3039
+Eef2	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.7895458973070169	0.0038752333510802	EEF2	HGNC:3214
+Egfem1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia	6.541793845758831	1.3615379904483056e-5	EGFEM1P	HGNC:25149
+Eif4a1	up	2	Bckdk-/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.6201943004957567	0.00437524111942961	EIF4A1	HGNC:3282
+Elavl3	up	2	Bckdk-/-,Cul3+/-,Kdm6b+/-,Trip12+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	0.351609670381293	0.02818048071780828	ELAVL3	HGNC:3314
+Eno1	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.7986925697348262	7.441747893528956e-4	ENO1	HGNC:3350
+Epha5	up	2	Cul3+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P14 | Vend ; CTX-HC | P4 | VLMC	3.004068110804083	0.00116053479383897	EPHA5	HGNC:3389
+Epha6	up	2	Kdm6b+/-,Ptchd1-/y	1	CTX-HC | P14 | Vend	4.823526344028923	0.00333477470288817	EPHA6	HGNC:19296
+Epha7	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	0.5498891997158414	0.01058600593711375	EPHA7	HGNC:3390
+Ergic3	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.6288924462562602	0.00569787346705262	ERGIC3	HGNC:15927
+Ezh2	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	1.0406292245530775	0.00477714088008145	EZH2	HGNC:3527
+Fabp7	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Astrocytes (immature)	0.7309874930185618	0.01183931085392983	FABP7	HGNC:3562
+Faim	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.9562143049436388	0.03460958143324547	FAIM	HGNC:18703
+Fam155a	up	2	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; Cerebellum | P4 | Endothelial cells_stalk	3.6981654690186	1.3063834819060312e-10	NA	NA
+Fam189a1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.4007172561617085	0.02680443559715615	NA	NA
+Fat1	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.7747849591905271	0.01245323886186812	FAT1	HGNC:3595
+Fbn2	up	2	Hnrnpu+/-,Trip12+/-,Wac+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.6596102102417334	0.01266923953523192	FBN2	HGNC:3604
+Fkbp8	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.885815777096699	0.01080740933111548	FKBP8	HGNC:3724
+Foxp2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.3078456022805298	4.488998519593549e-4	FOXP2	HGNC:13875
+Frmd5	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.5131251232887633	2.068028671192936e-4	FRMD5	HGNC:28214
+Frmpd4	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.4470257262152004	2.366935975579667e-10	FRMPD4	HGNC:29007
+Fscn1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.8658785715824603	0.01195308654491453	FSCN1	HGNC:11148
+Ftl1	up	2	Bckdk-/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.665480279361229	0.00735223843419045	FTL	HGNC:3999
+Fxyd6	up	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.5204818924591623	0.02234687558160113	FXYD6	HGNC:4030
+Fxyd6	up	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.5204818924591623	0.02234687558160113	FXYD6P3	HGNC:31124
+Gabrg1	up	2	Cul3+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.9833407590037554	0.01062834792789418	GABRG1	HGNC:4086
+Gabrg3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia	5.199866630418328	0.00311686905600661	GABRG3	HGNC:4088
+Galnt13	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.518163012967115	9.378051545341536e-4	GALNT13	HGNC:23242
+Galntl6	up	2	Cul3+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P14 | Vend ; CTX-HC | P4 | Astrocytes (immature)	4.256521049356705	2.930445101026388e-15	GALNTL6	HGNC:33844
+Gap43	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.4558380305262526	2.3358962383002895e-4	GAP43	HGNC:4140
+Gapdh	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.6298625062041293	0.01828104241492393	GAPDH	HGNC:4141
+Gm11110	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	2.049366818019588	0.00380456487598558	NA	NA
+Gm13830	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.6795331273516536	1.8746182585961064e-4	NA	NA
+Gm20754	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia	4.964828467024943	0.0041361249996558	NA	NA
+Gm5468	up	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	1.083763805356325	5.722715209653815e-4	NA	NA
+Gmip	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.88197794731802	0.03405687730238461	GMIP	HGNC:24852
+Gpc3	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	5.508215105728006	9.249222765747009e-5	GPC3	HGNC:4451
+Gpr27	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.6972062851977824	0.02201707690094155	GPR27	HGNC:4482
+Grcc10	up	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.5471239847991952	0.02372927852092907	C12orf57	HGNC:29521
+Gria4	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.0231022483410444	9.245515016527147e-5	GRIA4	HGNC:4574
+Grik2	up	2	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | VLMC ; Cerebellum | P4 | Endothelial cells_stalk	3.808473230466775	8.886622298711943e-4	GRIK2	HGNC:4580
+Grin2a	up	2	Cul3+/-,Kdm6b+/-,Kmt5b+/-,Ptchd1-/y	3	CTX-HC | P14 | Layer V/VI NP ; CTX-HC | P14 | Vend ; CTX-HC | P4 | Astrocytes (immature)	2.7711895469401924	1.4466615860753311e-5	GRIN2A	HGNC:4585
+Grin2b	up	2	Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | VLMC	2.952220399707754	6.978062451712782e-6	GRIN2B	HGNC:4586
+Grin3a	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.2548482836462664	2.393321251045124e-5	GRIN3A	HGNC:16767
+Grm3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Int CGE (Vip)	2.6776029089809725	1.1668503294319183e-4	GRM3	HGNC:4595
+Grm5	up	2	Kdm6b+/-,Ptchd1-/y	1	CTX-HC | P14 | Vend	3.629150416501328	0.0091578911406641	GRM5	HGNC:4597
+Grm7	up	2	Cul3+/-,Kmt5b+/-,Ptchd1-/y	4	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Ganglionic eminences ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Oligo pre-myelinated	3.18012258528481	4.6205692688038945e-8	GRM7	HGNC:4599
+Gtpbp2	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.7519049569768379	0.00600958731985623	GTPBP2	HGNC:4670
+H2afz	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.9168035425890408	0.00237202742566828	NA	NA
+Hdac9	up	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	2.128458215622264	0.02200885643483046	HDAC9	HGNC:14065
+Hecw1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	4.088118942655762	8.657876938989836e-8	HECW1	HGNC:22195
+Hecw2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.840582413720286	0.00136450963201374	HECW2	HGNC:29853
+Hmmr	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	0.8961868953344342	0.00661815707203707	HMMR	HGNC:5012
+Homer1	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P14 | Layer V/VI NP	0.6460464198942327	3.51622466375489e-5	HOMER1	HGNC:17512
+Hsp90ab1	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Int Sst ; CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer IV ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer VI ; CTX-HC | P14 | Layer VI CThPN	0.7278634411097977	2.07070725276151e-5	HSP90AB1	HGNC:5258
+Hsp90ab1	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	6	CTX-HC | P14 | Int Sst ; CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer IV ; CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer VI ; CTX-HC | P14 | Layer VI CThPN	0.7278634411097977	2.07070725276151e-5	HSP90AB3P	HGNC:5259
+Htr2c	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	8.806596385955103	7.940348178218979e-7	HTR2C	HGNC:5295
+Igfbp2	up	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	4	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; Cerebellum | P4 | Choroid Plexus	1.4340688252576512	4.685645645767271e-4	IGFBP2	HGNC:5471
+Il1rapl2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	5.84060937280244	2.137798928077159e-5	IL1RAPL2	HGNC:5997
+Ina	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.5384370968336024	0.02605809758645539	INA	HGNC:6057
+Islr2	up	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	0.6089578183127827	8.109395196782231e-9	ISLR2	HGNC:29286
+Jak2	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.7626580636545621	7.598492567966771e-4	JAK2	HGNC:6192
+Jmjd7	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	2.212834373451173	0.00750304339939126	JMJD7	HGNC:34397
+Kcnb2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.6643215469769617	4.731310850169222e-10	KCNB2	HGNC:6232
+Kcnd2	up	2	Hnrnpu+/-,Kdm6b+/-	1	Cerebellum | P4 | Endothelial cells_stalk	3.773067129516547	0.00136445902312738	KCND2	HGNC:6238
+Kcnk2	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Sst)	0.7040751810794597	0.02371657916849241	KCNK2	HGNC:6277
+Kcnq5	up	2	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; Cerebellum | P4 | Endothelial cells_stalk	4.6761074990391585	9.739617321116984e-21	KCNQ5	HGNC:6299
+Kctd16	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	5.04058825813841	2.212383942984389e-7	KCTD16	HGNC:29244
+Khdrbs2	up	2	Bckdk-/-,Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer V/VI CThPN	2.0288370944934964	1.9691567316979475e-6	KHDRBS2	HGNC:18114
+Khdrbs3	up	2	Ash1l+/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Sst)	0.6101615443380446	0.00970642964671457	KHDRBS3	HGNC:18117
+Kif23	up	2	Cul3+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	0.5724173456936547	0.00558575897303731	KIF23	HGNC:6392
+Krit1	up	2	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	0.5130959322516215	0.00175377626550989	KRIT1	HGNC:1573
+L3mbtl4	up	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer II/IV	0.6017476830883505	0.02095243107557244	L3MBTL4	HGNC:26677
+Lancl3	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	0.9987727104574716	0.03160752021775543	LANCL3	HGNC:24767
+Larp1	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.45242173413148623	0.01041819938023227	LARP1	HGNC:29531
+Lars2	up	2	Kdm6b+/-,Kmt5b+/-	1	CTX-HC | P14 | Int Pvalb	1.4895102567958092	0.00257256016238452	LARS2	HGNC:17095
+Ldb2	up	2	Kdm6b+/-,Setd5+/-	1	CTX-HC | P14 | Layer V/VI ET	0.4109422789764228	0.02679668195463708	LDB2	HGNC:6533
+Ldha	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.6333911884279664	0.02571935178350714	LDHA	HGNC:6535
+Lingo2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia	5.9714038608217175	0.0041361249996558	LINGO2	HGNC:21207
+Lrfn5	up	2	Cul3+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P14 | Vend ; CTX-HC | P4 | Astrocytes (immature)	3.626940742048126	3.044067108191858e-8	LRFN5	HGNC:20360
+Lrrc7	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.2220066043439122	3.754088733751045e-4	LRRC7	HGNC:18531
+Lrrtm4	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.134657749121464	1.6653083588548546e-16	LRRTM4	HGNC:19411
+Lsamp	up	2	Cul3+/-,Setd5+/-	1	CTX-HC | P4 | Ganglionic eminences	1.107659099750309	0.04371170279931023	LSAMP	HGNC:6705
+Map1b	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.039913878668698	3.6941772835206656e-6	MAP1B	HGNC:6836
+Map4	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.4412832452847123	0.0031031163110961002	MAP4	HGNC:6862
+March1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.9409592396931936	0.00142925914449762	NA	NA
+Marcks	up	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	5	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | SVZ (migrating)	0.5253313799593565	0.00267631815063784	MARCKS	HGNC:6759
+Mcrip1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.6309682682161042	0.02559776104474481	MCRIP1	HGNC:28007
+Mctp1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	4.155565898827898	7.401895750190586e-9	MCTP1	HGNC:26183
+Mdfic	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	4.263604732127642	0.02213489230275648	MDFIC	HGNC:28870
+Meg3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.2487328937867477	5.8676386595496565e-24	MEG3	HGNC:14575
+Mex3a	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	0.8760526422080125	0.04730102703151577	MEX3A	HGNC:33482
+Mif	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.6060318489669145	2.941845380198666e-4	MIF	HGNC:7097
+Mitf	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	4.278165292192202	0.00213092740767663	MITF	HGNC:7105
+Mki67	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	0.455592645726003	0.01481651844795006	MKI67	HGNC:7107
+Mon1a	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.5065255962198263	0.00239110994053841	MON1A	HGNC:28207
+Morf4l2	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.5731735300775305	0.0402716572021196	MORF4L2	HGNC:16849
+Mri1	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.5900867848096838	0.02917317873231607	MRI1	HGNC:28469
+Msi2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.4448367006992586	1.4162037461756965e-4	MSI2	HGNC:18585
+Myo16	up	2	Bckdk-/-,Setd5+/-	1	CTX-HC | P14 | Layer II/III	0.5472180327287846	6.707508525268677e-4	MYO16	HGNC:29822
+Myt1l	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.8172976460824515	1.1958250052355069e-8	MYT1L	HGNC:7623
+Nasp	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.7772533317896114	0.00599059881037176	NASP	HGNC:7644
+Ndn	up	2	Bckdk-/-,Trip12+/-,Usp7+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	0.6742931044948499	0.00474741005185303	NDN	HGNC:7675
+Ndrg1	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.9935018952223336	0.01819884784951274	NDRG1	HGNC:7679
+Ndufa8	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.8909973022332899	0.02191110890689612	NDUFA8	HGNC:7692
+Negr1	up	2	Ash1l+/-,Hnrnpu+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Ependyma ; Forebrain | E14.5 | Cortical Plate	1.6107374050422434	7.167545869968344e-4	NEGR1	HGNC:17302
+Nell2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.1037470633824955	9.41527238025516e-4	NELL2	HGNC:7751
+Nfib	up	2	Cul3+/-,Ptchd1-/y,Wac+/-	2	CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Microglia	2.7604919632180787	0.00132684324329213	NFIB	HGNC:7785
+Nhs	up	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | int Progenitors	1.4644117753326835	0.00410401814104426	NHS	HGNC:7820
+Nkain2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | OPCs	3.225322023659224	0.01154550849428853	NKAIN2	HGNC:16443
+Nkain3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.6540417774430107	1.928493693824575e-5	NKAIN3	HGNC:26829
+Npdc1	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Sst)	0.5824328203247551	0.03221593174339021	NPDC1	HGNC:7899
+Nr2f1	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.620597764817515	0.0436502839282814	NR2F1	HGNC:7975
+Nr2f2	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.98964762201167	0.00427780712722673	NR2F2	HGNC:7976
+Nr3c2	up	2	Bckdk-/-,Setd5+/-	1	CTX-HC | P14 | Layer II/III	0.5308463221428312	0.00767894995809988	NR3C2	HGNC:7979
+Nrcam	up	2	Hnrnpu+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical Plate	0.3668914460112134	0.00354320276077071	NRCAM	HGNC:7994
+Nrg1	up	2	Hnrnpu+/-,Kdm6b+/-	1	Cerebellum | P4 | Endothelial cells_stalk	4.892377758605984	0.00206681170197994	NRG1	HGNC:7997
+Nrxn3	up	2	Hnrnpu+/-,Kdm6b+/-	1	Cerebellum | P4 | Endothelial cells_stalk	3.4871624592403103	0.01189197943196129	NRXN3	HGNC:8010
+Ntf3	up	2	Kdm6b+/-,Trip12+/-	1	CTX-HC | P4 | CA1-Subiculum PN	1.4944932329426002	1.700167285079683e-5	NTF3	HGNC:8023
+Ntm	up	2	Kdm6b+/-,Setd5+/-	1	CTX-HC | P4 | Ganglionic eminences	1.257916731302859	0.00709216529466031	NTM	HGNC:17941
+Nudt13	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.1757683855207373	0.01919805961143533	NUDT13	HGNC:18827
+Nxn	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	1.011967718265793	3.038324510187316e-5	NXN	HGNC:18008
+Nxph1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	2.965063058701915	8.118016105645543e-15	NXPH1	HGNC:20693
+Nyap2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	4.959976054703839	3.0213944502738953e-6	NYAP2	HGNC:29291
+Opcml	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.2040395109971884	5.459756585173462e-7	OPCML	HGNC:8143
+Pak2	up	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.41384536289439167	0.01746707914248168	PAK2	HGNC:8591
+Pak7	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.649809796073291	3.268567285505274e-6	NA	NA
+Pax3	up	2	Bckdk-/-,Trip12+/-	1	Cerebellum | P4 | MLI	1.5002371892070805	0.03974013038380904	PAX3	HGNC:8617
+Pbx3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.7562493399480592	3.679217718816666e-5	PBX3	HGNC:8634
+Pcbp1	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.8620488989025542	0.0056191166795842	PCBP1	HGNC:8647
+Pcdh15	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.8992645411527995	2.366935975579667e-10	PCDH15	HGNC:14674
+Pebp1	up	2	Bckdk-/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer VI CThPN	0.7944285861963458	1.0616742289405726e-5	PEBP1	HGNC:8630
+Pgam1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI	0.9336681341890032	0.00512077873073556	PGAM1	HGNC:8888
+Pgam1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI	0.9336681341890032	0.00512077873073556	PGAM4	HGNC:21731
+Pgk1	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.6441106581129936	0.00719230072005119	PGK1	HGNC:8896
+Pgrmc1	up	2	Bckdk-/-,Trip12+/-	3	CTX-HC | P14 | Layer V/VI ET ; CTX-HC | P14 | Layer V/VI NP ; CTX-HC | P14 | Layer VI	1.191829512923231	2.4402522679713975e-4	PGRMC1	HGNC:16090
+Phactr2	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	4.113731045848807	0.01764278955577811	PHACTR2	HGNC:20956
+Phb2	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.6963852815582287	0.01021115815370354	PHB2	HGNC:30306
+Phf20	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.7328839090921466	0.0022416535596206	PHF20	HGNC:16098
+Plppr1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.65850384212229	1.539400455704124e-5	PLPPR1	HGNC:25993
+Podxl2	up	2	Bckdk-/-,Hnrnpu+/-,Usp7+/-	2	CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.6563345580227501	0.01385433064989567	PODXL2	HGNC:17936
+Ppfia2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.207389353445003	1.1308206445809842e-4	PPFIA2	HGNC:9246
+Ppia	up	2	Bckdk-/-,Cul3+/-,Trip12+/-	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Layer V/VI NP	0.5568747421816477	0.00114238110091346	PPIA	HGNC:9253
+Ppp1r14b	up	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	2	CTX-HC | P4 | Layer II/IV ; Forebrain | E14.5 | Cortical Plate	0.6984687811987101	7.523632561687603e-4	PPP1R14B	HGNC:9057
+Prdx2	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	0.547603585422216	0.01387928991151849	PRDX2	HGNC:9353
+Ptn	up	2	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Int CGE (Vip) ; Forebrain | E14.5 | int Progenitors	1.2508694123266693	7.769257318125985e-4	PTN	HGNC:9630
+Ptprd	up	2	Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | VLMC	2.7668717059242582	1.0485321344541831e-21	PTPRD	HGNC:9668
+Ralyl	up	2	Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Pvalb)	2.356922527812864	0.00268904072646957	RALYL	HGNC:27036
+Rapgef5	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.985887616794049	0.00489560752876473	RAPGEF5	HGNC:16862
+Rasgef1b	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.969927633054302	0.00359073960683007	RASGEF1B	HGNC:24881
+Rcor1	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.9448752066647186	4.563437141701225e-4	RCOR1	HGNC:17441
+Reln	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.9863178666501228	0.00313499093850237	RELN	HGNC:9957
+Rhoq	up	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Astrocytes (immature)	0.6665404403963409	0.03261438886145065	RHOQ	HGNC:17736
+Rims1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.2118897582650536	2.156881557826942e-7	RIMS1	HGNC:17282
+Rims2	up	2	Bckdk-/-,Kdm6b+/-	1	CTX-HC | P14 | Astrocytes	0.6983095733996467	9.812864089251233e-5	RIMS2	HGNC:17283
+Rnaseh2a	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.1153586360343772	0.03116556186139782	RNASEH2A	HGNC:18518
+Rnf182	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.9171069056284488	0.00673138932351426	RNF182	HGNC:28522
+Rp9	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.44863769789199226	0.01650036271503846	RP9	HGNC:10288
+Rpl10	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.6787410187039586	0.00775854591493733	RPL10	HGNC:10298
+Rpl10a	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.545397073773384	0.00951642244338399	RPL10A	HGNC:10299
+Rpl11	up	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-	3	CTX-HC | P4 | Int MGE (Sst) ; Forebrain | E14.5 | Cortical Plate ; Forebrain | E14.5 | RG	0.512378362700313	0.00956320549818553	RPL11	HGNC:10301
+Rpl13	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	0.6718461162141078	0.02802186180215002	RPL13	HGNC:10303
+Rpl14	up	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	4	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP ; Forebrain | E14.5 | Cortical Plate	0.6194074772435224	0.00235437929326943	RPL14	HGNC:10305
+Rpl15	up	2	Ash1l+/-,Bckdk-/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.5339636540519985	0.02805355587933385	RPL15	HGNC:10306
+Rpl18	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.3669417737614507	0.00252606183896225	RPL18	HGNC:10310
+Rpl18a	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.340446618545058	0.01208867178397	RPL18A	HGNC:10311
+Rpl19	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	2	CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Int MGE (Pvalb)	0.8380927289713473	0.00108411765194874	RPL19	HGNC:10312
+Rpl29	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.4530979450106381	0.01048017425842419	RPL29	HGNC:10331
+Rpl4	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	0.7465398843823747	0.00344894016961165	RPL4	HGNC:10353
+Rpl7	up	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-	3	CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; Forebrain | E14.5 | Cortical Plate	0.6303488585928737	0.00767216773189831	RPL7	HGNC:10363
+Rpl7a	up	2	Bckdk-/-,Trip12+/-	3	CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN	0.6732697480914883	0.00236073070826306	RPL7A	HGNC:10364
+Rplp0	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb)	1.2241512844316291	4.991948749819178e-4	RPLP0	HGNC:10371
+Rplp0	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Int MGE (Pvalb)	1.2241512844316291	4.991948749819178e-4	RPLP0P6	HGNC:36404
+Rps10	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	0.5738047779833394	0.01588044992104924	RPS10	HGNC:10383
+Rps16	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.3345126861827483	0.03763742618019945	RPS16	HGNC:10396
+Rps27a	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.2894741139266945	0.02947924522173794	RPS27A	HGNC:10417
+Rps3	up	2	Bckdk-/-,Trip12+/-	5	CTX-HC | P14 | Layer VI CThPN ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI NP	0.8005960245913191	2.330455121533332e-5	RPS3	HGNC:10420
+Rps3a1	up	2	Bckdk-/-,Trip12+/-	3	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer V/VI CThPN	0.7518233127366151	2.0550790268320204e-4	RPS3A	HGNC:10421
+Rps5	up	2	Bckdk-/-,Trip12+/-	2	CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI CThPN	0.8181143614155791	9.461861555890446e-4	RPS5	HGNC:10426
+Rps8	up	2	Bckdk-/-,Cul3+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | OPCs	0.7929361874194699	0.01563666694677322	RPS8	HGNC:10441
+Rpsa	up	2	Bckdk-/-,Trip12+/-	4	CTX-HC | P14 | Hippocampus ; CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer VI ; CTX-HC | P14 | Layer VI CThPN	0.9298609012318192	1.367406841235626e-7	RPSA	HGNC:6502
+Rpsa	up	2	Bckdk-/-,Trip12+/-	4	CTX-HC | P14 | Hippocampus ; CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer VI ; CTX-HC | P14 | Layer VI CThPN	0.9298609012318192	1.367406841235626e-7	RPSA2	HGNC:36809
+Rrp1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	0.7378595944811985	0.01791189833614762	RRP1	HGNC:18785
+Sap30	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.8856726449993209	0.002175024619946	SAP30	HGNC:10532
+Satb2	up	2	Bckdk-/-,Cul3+/-,Ptchd1-/y,Wac+/-	3	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int CGE (Vip) ; CTX-HC | P4 | Layer II/IV	2.5421179344122775	4.767924845573132e-5	SATB2	HGNC:21637
+Scg5	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.49607834999016576	0.02167820551613252	SCG5	HGNC:10816
+Scn2a	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.566999853543005	5.9781900522036256e-5	SCN2A	HGNC:10588
+Scn3a	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.943182130603142	0.0015195568595658	SCN3A	HGNC:10590
+Scn9a	up	2	Hnrnpu+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	0.7797709866041347	0.0040538008518366	SCN9A	HGNC:10597
+Sdk1	up	2	Bckdk-/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	3.1571230753057433	0.00440346929810703	SDK1	HGNC:19307
+Selenow	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.4110370616775646	0.00980445314215028	SELENOW	HGNC:10752
+Serinc1	up	2	Bckdk-/-,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer VI CThPN	0.5793827044342126	0.00255905562809534	SERINC1	HGNC:13464
+Serpinf1	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature)	1.5773253113966406	7.355871438594342e-4	SERPINF1	HGNC:8824
+Serpini1	up	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.7301282633322828	0.01151055003561456	SERPINI1	HGNC:8943
+Sh3yl1	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.0734841016696497	0.00260915333748424	SH3YL1	HGNC:29546
+Skp1a	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | Cortical Plate	0.5236393223862155	0.01710075359631956	NA	NA
+Slc1a2	up	2	Hnrnpu+/-,Kdm6b+/-	1	CTX-HC | P14 | Oligo post-mitotic	2.838443208806338	0.01252868698633996	SLC1A2	HGNC:10940
+Slc25a4	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	0.6283476500294756	0.00163443272524053	SLC25A4	HGNC:10990
+Slc27a3	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	1.0120382026370616	0.02157954094367423	SLC27A3	HGNC:10997
+Slc35b2	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	1.307024507416319	0.00791607258084202	SLC35B2	HGNC:16872
+Slc38a2	up	2	Kdm6b+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.7941580641317001	0.01532917380605817	SLC38A2	HGNC:13448
+Slc3a2	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.8663214307595077	3.89679366014139e-10	SLC3A2	HGNC:11026
+Slc6a1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.6535609045153308	0.01098298204620374	SLC6A1	HGNC:11042
+Slc6a15	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	6.339559428743609	2.460400539341387e-7	SLC6A15	HGNC:13621
+Slit3	up	2	Bckdk-/-,Cul3+/-,Ptchd1-/y,Usp7+/-	2	CTX-HC | P4 | Astrocytes (immature) ; Forebrain | E14.5 | Cortical hem	3.227838048034278	2.467769148767433e-4	SLIT3	HGNC:11087
+Smarcd3	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI CThPN	0.7333277442496144	0.00839102513841148	SMARCD3	HGNC:11108
+Snap25	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.0185567523279957	9.321056311758166e-4	SNAP25	HGNC:11132
+Snhg11	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.4171224071525064	0.00216865352119892	SNHG11	HGNC:25046
+Snrpc	up	2	Bckdk-/-,Cul3+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN	0.8161507646932724	0.01692668661454779	SNRPC	HGNC:11157
+Sorbs2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.983824782166654	0.00109725710705734	SORBS2	HGNC:24098
+Sox2	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Astrocytes (immature)	0.8741283544551992	0.00914925737243069	SOX2	HGNC:11195
+Sox6	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	4.0598547154053195	7.661479504166585e-12	SOX6	HGNC:16421
+Spink10	up	2	Bckdk-/-,Cul3+/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; Cerebellum | P4 | Golgi cells	1.324394472091479	3.161654362850193e-5	NA	NA
+Spock3	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.8130675999560375	0.01158833017885005	SPOCK3	HGNC:13565
+St6galnac5	up	2	Cul3+/-,Setd5+/-	1	CTX-HC | P4 | Ganglionic eminences	2.1566070267599633	0.0160195472521572	ST6GALNAC5	HGNC:19342
+Stip1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.7275589371506401	0.01435402646056046	STIP1	HGNC:11387
+Stmn1	up	2	Bckdk-/-,Cul3+/-,Trip12+/-	4	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer VI ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer V/VI CThPN	0.6316874523963268	0.00476049827467714	STMN1	HGNC:6510
+Stmn2	up	2	Bckdk-/-,Cul3+/-,Ptchd1-/y,Trip12+/-	2	CTX-HC | P14 | Layer II/III ; CTX-HC | P4 | Astrocytes (immature)	0.9080739633053716	6.168915947174723e-4	STMN2	HGNC:10577
+Stmn3	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	0.5753941409192725	0.00242650958809903	STMN3	HGNC:15926
+Stmn4	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	0.5593685149160701	0.01138955988134421	STMN4	HGNC:16078
+Sulf1	up	2	Hnrnpu+/-,Setd5+/-	1	Forebrain | E14.5 | Cortical hem	3.5625015347200817	0.00840358386208773	SULF1	HGNC:20391
+Supt20	up	2	Hnrnpu+/-,Usp7+/-	1	CTX-HC | P4 | Layer II/IV	0.5394471557958547	0.01443834219278004	SUPT20H	HGNC:20596
+Syt1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.5311398468922706	2.5799111417155034e-25	SYT1	HGNC:11509
+Syt16	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.277416092185657	0.01826572128065069	SYT16	HGNC:23142
+Syt4	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.6748173551200446	8.426192333677155e-4	SYT4	HGNC:11512
+Syt5	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.5803661129304138	0.0013527340643624	SYT5	HGNC:11513
+Tafa1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	4.012888086370879	3.044067108191858e-8	TAFA1	HGNC:21587
+Tafa2	up	2	Cul3+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | VLMC	4.621133269276502	1.1552100783318783e-10	TAFA2	HGNC:21589
+Tecr	up	2	Bckdk-/-,Hnrnpu+/-,Trip12+/-	3	CTX-HC | P14 | Layer V ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV	0.5678298183963617	0.00128008160491182	TECR	HGNC:4551
+Telo2	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.69943238013409	0.02782403507888569	TELO2	HGNC:29099
+Tenm1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	3.098504616122007	1.2824558310995803e-4	TENM1	HGNC:8117
+Tenm2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	4.237486178539361	9.613137950517428e-9	TENM2	HGNC:29943
+Tenm4	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Microglia	5.097837614131285	0.00582644054364542	TENM4	HGNC:29945
+Tes	up	2	Bckdk-/-,Cul3+/-	1	CTX-HC | P4 | Layer II/IV	1.2855266974521404	0.00208497250690518	TES	HGNC:14620
+Tia1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	0.570779706398086	0.0296908454488572	TIA1	HGNC:11802
+Timmdc1	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	1.110958733293905	0.01295196102426214	TIMMDC1	HGNC:1321
+Tmcc1	up	2	Cul3+/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.5026433302147252	0.00594340950445631	TMCC1	HGNC:29116
+Tmeff2	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.1691774790213163	0.02956479153288583	TMEFF2	HGNC:11867
+Tmem108	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	1.552534413024223	0.01233058056335705	TMEM108	HGNC:28451
+Tmem178b	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer VI CThPN	0.3893260119377073	0.0322600228087529	TMEM178B	HGNC:44112
+Tmem50a	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Int MGE (Pvalb)	1.1440103860384236	0.00281693154849067	TMEM50A	HGNC:30590
+Tmsb4x	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | RG	0.4526816991783724	0.01864957060773047	TMSB4X	HGNC:11881
+Tpt1	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer V/VI ET	1.0434329026814382	0.00148504198559128	TPT1	HGNC:12022
+Tpt1	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P14 | Layer V/VI ET	1.0434329026814382	0.00148504198559128	TPT1P8	HGNC:24088
+Tra2a	up	2	Bckdk-/-,Hnrnpu+/-	5	CTX-HC | P4 | Astrocytes (immature) ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.7026072170766571	9.626869485470488e-5	TRA2A	HGNC:16645
+Trpm3	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	5.58138766302841	7.513782948979662e-5	TRPM3	HGNC:17992
+Tsn	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.4683332093687945	0.01948723927577414	TSN	HGNC:12379
+Tspan6	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI NP	0.7862402492097886	0.03534961494214605	TSPAN6	HGNC:11858
+Ttc28	up	2	Kdm6b+/-,Wac+/-	1	CTX-HC | P4 | Ependyma	1.2694326011364887	0.02661345498997611	TTC28	HGNC:29179
+Tubb4b	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P14 | Layer II/III	0.8529441780693199	0.0062042340851581	TUBB4B	HGNC:20771
+Ubb	up	2	Bckdk-/-,Trip12+/-	11	CTX-HC | P14 | Layer II/III ; CTX-HC | P14 | Layer VI ; CTX-HC | P4 | CA1-Subiculum PN ; CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Int MGE (Pvalb) ; CTX-HC | P4 | Int MGE (Sst) ; CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI CThPN ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP ; CTX-HC | P4 | OPCs	0.7656955761718524	3.962282823120032e-7	UBB	HGNC:12463
+Vat1l	up	2	Setd5+/-,Usp7+/-	1	Forebrain | E14.5 | Cortical hem	4.158868609837942	0.00206072274351693	VAT1L	HGNC:29315
+Vegfa	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.9630537021015616	0.00955655554721285	VEGFA	HGNC:12680
+Vps37d	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.7658182138434064	0.00600958731985623	VPS37D	HGNC:18287
+Wsb1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	0.6029085747969969	0.03334834040990317	WSB1	HGNC:19221
+Wwc1	up	2	Bckdk-/-,Setd5+/-	1	CTX-HC | P14 | Layer V/VI ET	0.472518511215622	0.03221969964035773	WWC1	HGNC:29435
+Xkr4	up	2	Cul3+/-,Hnrnpu+/-,Kdm6b+/-,Ptchd1-/y	2	CTX-HC | P4 | Astrocytes (immature) ; Cerebellum | P4 | Endothelial cells_stalk	4.458338308029992	2.7842296124884685e-10	XKR4	HGNC:29394
+Ybx1	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	0.3905254534095519	0.01480922690945042	YBX1	HGNC:8014
+Ydjc	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	1.0089008036490297	6.669797428107408e-4	YDJC	HGNC:27158
+Zbtb20	up	2	Cul3+/-,Hnrnpu+/-,Ptchd1-/y	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	0.7859346848646394	0.00205158194704882	ZBTB20	HGNC:13503
+Zcchc12	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Sst)	0.955234939853264	0.01499118535021229	ZCCHC12	HGNC:27273
+Zcchc12	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Int MGE (Sst)	0.955234939853264	0.01499118535021229	ZCCHC18	HGNC:32459
+Zeb1	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Layer II/IV	1.5742170484332267	0.00216951398056806	ZEB1	HGNC:11642
+Zfp536	up	2	Cul3+/-,Ptchd1-/y	1	CTX-HC | P4 | Astrocytes (immature)	2.5866892993118293	0.02752524148247771	ZNF536	HGNC:29025
+Zfp692	up	2	Bckdk-/-,Hnrnpu+/-	3	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI DLCPN ; CTX-HC | P4 | Layer V/VI NP	0.7987879814448741	0.00136012494015381	ZNF692	HGNC:26049
+Zfp707	up	2	Hnrnpu+/-,Trip12+/-	1	CTX-HC | P4 | Layer II/IV	1.0301659248522643	0.0223555555339044	ZNF707	HGNC:27815
+Zfp846	up	2	Bckdk-/-,Trip12+/-	1	CTX-HC | P4 | Layer V/VI NP	0.6930821434897242	0.02181964830238773	ZNF846	HGNC:27260
+Zfp867	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	1.0133082971845322	0.03505147728950615	ZNF124	HGNC:12907
+Zfp867	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	1.0133082971845322	0.03505147728950615	ZNF136	HGNC:12920
+Zfp867	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer V/VI DLCPN	1.0133082971845322	0.03505147728950615	ZNF670	HGNC:28167
+Zfpm2	up	2	Hnrnpu+/-,Kdm6b+/-	1	Cerebellum | P4 | Endothelial cells_stalk	5.1464861216644335	0.0355561382790003	ZFPM2	HGNC:16700
+Znrf1	up	2	Bckdk-/-,Hnrnpu+/-	1	CTX-HC | P4 | Layer II/IV	0.3816321491165521	0.00957329827735536	ZNRF1	HGNC:18452
+Zswim5	up	2	Bckdk-/-,Hnrnpu+/-	2	CTX-HC | P4 | Layer II/IV ; CTX-HC | P4 | Layer V/VI NP	0.9035885870789164	0.01066470222127631	ZSWIM5	HGNC:29299
+mt-Atp6	up	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus ; Forebrain | E14.5 | SVZ (migrating)	1.0509131687226354	3.297830034504588e-4	ATP6	HGNC:7414
+mt-Co2	up	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Trip12+/-,Usp7+/-	3	CTX-HC | P4 | Hippocampus ; CTX-HC | P4 | Layer I (Cajal-Retzius) ; Forebrain | E14.5 | SVZ (migrating)	1.36987217508527	2.8224094135925885e-6	COX2	HGNC:7421
+mt-Co3	up	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus ; Forebrain | E14.5 | SVZ (migrating)	0.9946466504797424	1.1631240313000667e-5	COX3	HGNC:7422
+mt-Cytb	up	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus ; Forebrain | E14.5 | SVZ (migrating)	1.0963048653163596	1.4650220747547176e-6	CYTB	HGNC:7427
+mt-Nd1	up	2	Bckdk-/-,Usp7+/-	1	CTX-HC | P4 | Hippocampus	1.1851995363922694	0.01251103264700289	ND1	HGNC:7455
+mt-Nd2	up	2	Bckdk-/-,Hnrnpu+/-,Kdm6b+/-,Usp7+/-	2	CTX-HC | P4 | Hippocampus ; Forebrain | E14.5 | SVZ (migrating)	1.0494261064764427	3.0739206356049744e-4	ND2	HGNC:7456
+mt-Nd4	up	2	Hnrnpu+/-,Kdm6b+/-	1	Forebrain | E14.5 | SVZ (migrating)	0.7747753377937405	1.5617223692676924e-4	ND4	HGNC:7459

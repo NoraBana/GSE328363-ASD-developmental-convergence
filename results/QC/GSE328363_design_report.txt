@@ -1,0 +1,144 @@
+====================================================
+GSE328363 - EXPERIMENTAL DESIGN REPORT
+====================================================
+
+Total cells: 200373 
+Total biological samples: 251 
+Biological sample identifier: InternalSample_name 
+
+----------------------------------------------------
+REPLICATE COUNTS
+----------------------------------------------------
+
+# A tibble: 48 × 7
+   timepoint tissue    genotype  n_biological_replicates n_males n_females
+   <chr>     <chr>     <chr>                       <int>   <int>     <int>
+ 1 E14.5     Forebrain Ash1l+/-                        6       3         3
+ 2 E14.5     Forebrain Bckdk-/-                        6       3         3
+ 3 E14.5     Forebrain Cul3+/-                         7       3         4
+ 4 E14.5     Forebrain Hnrnpu+/-                       6       3         3
+ 5 E14.5     Forebrain Kdm6b+/-                        7       3         4
+ 6 E14.5     Forebrain Kmt5b+/-                        6       3         3
+ 7 E14.5     Forebrain Ptchd1-/y                       3       3         0
+ 8 E14.5     Forebrain Setd5+/-                        6       3         3
+ 9 E14.5     Forebrain Trip12+/-                       7       3         4
+10 E14.5     Forebrain Usp7+/-                         6       3         3
+# ℹ 38 more rows
+# ℹ 1 more variable: replicate_status <chr>
+
+
+----------------------------------------------------
+GROUPS WITH N < 3
+----------------------------------------------------
+
+NONE
+
+
+----------------------------------------------------
+SEX BALANCE
+----------------------------------------------------
+
+ timepoint     tissue  genotype sex n_biological_replicates
+     E14.5  Forebrain  Ash1l+/-   F                       3
+     E14.5  Forebrain  Ash1l+/-   M                       3
+     E14.5  Forebrain  Bckdk-/-   F                       3
+     E14.5  Forebrain  Bckdk-/-   M                       3
+     E14.5  Forebrain   Cul3+/-   F                       4
+     E14.5  Forebrain   Cul3+/-   M                       3
+     E14.5  Forebrain Hnrnpu+/-   F                       3
+     E14.5  Forebrain Hnrnpu+/-   M                       3
+     E14.5  Forebrain  Kdm6b+/-   F                       4
+     E14.5  Forebrain  Kdm6b+/-   M                       3
+     E14.5  Forebrain  Kmt5b+/-   F                       3
+     E14.5  Forebrain  Kmt5b+/-   M                       3
+     E14.5  Forebrain Ptchd1-/y   M                       3
+     E14.5  Forebrain  Setd5+/-   F                       3
+     E14.5  Forebrain  Setd5+/-   M                       3
+     E14.5  Forebrain Trip12+/-   F                       4
+     E14.5  Forebrain Trip12+/-   M                       3
+     E14.5  Forebrain   Usp7+/-   F                       3
+     E14.5  Forebrain   Usp7+/-   M                       3
+     E14.5  Forebrain        WT   F                       3
+     E14.5  Forebrain        WT   M                       3
+     E14.5  Forebrain    Wac+/-   F                       3
+     E14.5  Forebrain    Wac+/-   M                       3
+       P14     CTX-HC  Ash1l+/-   F                       4
+       P14     CTX-HC  Ash1l+/-   M                       4
+       P14     CTX-HC  Bckdk-/-   F                       3
+       P14     CTX-HC  Bckdk-/-   M                       3
+       P14     CTX-HC   Cul3+/-   F                       4
+       P14     CTX-HC   Cul3+/-   M                       4
+       P14     CTX-HC Hnrnpu+/-   F                       3
+       P14     CTX-HC Hnrnpu+/-   M                       3
+       P14     CTX-HC  Kdm6b+/-   F                       3
+       P14     CTX-HC  Kdm6b+/-   M                       3
+       P14     CTX-HC  Kmt5b+/-   F                       3
+       P14     CTX-HC  Kmt5b+/-   M                       3
+       P14     CTX-HC Ptchd1-/y   M                       3
+       P14     CTX-HC  Setd5+/-   F                       2
+       P14     CTX-HC  Setd5+/-   M                       4
+       P14     CTX-HC Trip12+/-   F                       3
+       P14     CTX-HC Trip12+/-   M                       3
+       P14     CTX-HC   Usp7+/-   F                       3
+       P14     CTX-HC   Usp7+/-   M                       3
+       P14     CTX-HC        WT   F                       4
+       P14     CTX-HC        WT   M                       3
+       P14     CTX-HC    Wac+/-   F                       3
+       P14     CTX-HC    Wac+/-   M                       3
+        P4     CTX-HC  Ash1l+/-   F                       3
+        P4     CTX-HC  Ash1l+/-   M                       3
+        P4     CTX-HC  Bckdk-/-   F                       3
+        P4     CTX-HC  Bckdk-/-   M                       3
+        P4     CTX-HC   Cul3+/-   F                       3
+        P4     CTX-HC   Cul3+/-   M                       3
+        P4     CTX-HC Hnrnpu+/-   F                       3
+        P4     CTX-HC Hnrnpu+/-   M                       3
+        P4     CTX-HC  Kdm6b+/-   F                       3
+        P4     CTX-HC  Kdm6b+/-   M                       3
+        P4     CTX-HC  Kmt5b+/-   F                       3
+        P4     CTX-HC  Kmt5b+/-   M                       3
+        P4     CTX-HC Ptchd1-/y   M                       3
+        P4     CTX-HC  Setd5+/-   F                       3
+        P4     CTX-HC  Setd5+/-   M                       3
+        P4     CTX-HC Trip12+/-   F                       3
+        P4     CTX-HC Trip12+/-   M                       3
+        P4     CTX-HC   Usp7+/-   F                       3
+        P4     CTX-HC   Usp7+/-   M                       3
+        P4     CTX-HC        WT   F                       3
+        P4     CTX-HC        WT   M                       3
+        P4     CTX-HC    Wac+/-   F                       3
+        P4     CTX-HC    Wac+/-   M                       3
+        P4 Cerebellum  Ash1l+/-   M                       3
+        P4 Cerebellum  Bckdk-/-   M                       3
+        P4 Cerebellum   Cul3+/-   M                       3
+        P4 Cerebellum Hnrnpu+/-   M                       3
+        P4 Cerebellum  Kdm6b+/-   M                       3
+        P4 Cerebellum  Kmt5b+/-   M                       3
+        P4 Cerebellum Ptchd1-/y   M                       3
+        P4 Cerebellum  Setd5+/-   M                       3
+        P4 Cerebellum Trip12+/-   M                       3
+        P4 Cerebellum   Usp7+/-   M                       3
+        P4 Cerebellum        WT   M                       3
+        P4 Cerebellum    Wac+/-   M                       3
+
+
+----------------------------------------------------
+METADATA CONSISTENCY PROBLEMS
+----------------------------------------------------
+
+# A tibble: 8 × 5
+  biological_sample n_genotype n_sex n_tissue n_timepoint
+  <chr>                  <int> <int>    <int>       <int>
+1 2-1                        2     2        1           1
+2 2-2                        2     2        1           1
+3 2-3                        2     1        1           1
+4 2-4                        2     1        1           1
+5 4-1                        2     2        1           1
+6 4-2                        2     1        1           1
+7 4-3                        2     1        1           1
+8 4-4                        2     2        1           1
+
+
+====================================================
+DESIGN CHECK FINISHED
+====================================================

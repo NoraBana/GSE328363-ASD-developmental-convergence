@@ -1,0 +1,113 @@
+====================================================
+GSE328363 PSEUDOBULK SUMMARY
+====================================================
+
+Genes: 32285 
+Pseudobulk samples: 4708 
+Unique biological animals: 251 
+Unique cell types: 54 
+
+Pseudobulk samples per cell type:
+
+            Golgi cells           Granule cells                     MLI 
+                     36                      36                      36 
+             Astrocytes           Bergmann Glia                    OPCs 
+                    179                      36                     179 
+            Fibroblasts     Myelin-forming OPCs          Purkinje cells 
+                     36                      36                      35 
+                    PLI          Choroid Plexus         Ependymal cells 
+                     36                     135                      34 
+              Microglia Endothelial cells_stalk               Pericytes 
+                    231                      34                     228 
+                    UBC          Cortical Plate                      RG 
+                     34                      72                      72 
+        SVZ (migrating)        Interneurons MGE         int Progenitors 
+                     72                      72                      72 
+   Ganglionic eminences     SVZ (proliferating) Layer I (Cajal-Retzius) 
+                    141                      72                     207 
+           Cortical hem         Polydendrocytes            Layer II/III 
+                     64                      32                      74 
+          Layer V/VI NP                Layer IV          Layer VI CThPN 
+                    143                      74                      74 
+            Hippocampus                Layer VI                 Layer V 
+                    143                      74                      74 
+              Int Pvalb           Layer V/VI ET      Oligo post-mitotic 
+                     74                      74                      74 
+                Int Sst    Oligo pre-myelinated                    VLMC 
+                     74                     142                     142 
+              Int Lamp5        CA1-Subiculum PN                    Vend 
+                     74                     141                     142 
+                Int Vip               Claustrum          Int Sncg (Vip) 
+                     74                      74                      71 
+               Ependyma             Layer II/IV        Layer V/VI DLCPN 
+                    128                      69                      69 
+       Layer V/VI CThPN           Int MGE (Sst)   Astrocytes (immature) 
+                     69                      69                      69 
+        Int MGE (Pvalb)           Int CGE (Vip)       migrating Neurons 
+                     69                      69                      68 
+
+
+Biological samples per genotype/timepoint/tissue:
+# A tibble: 48 × 4
+   timepoint tissue    genotype  n_biological_samples
+   <chr>     <chr>     <chr>                    <int>
+ 1 E14.5     Forebrain Ash1l+/-                     6
+ 2 E14.5     Forebrain Bckdk-/-                     6
+ 3 E14.5     Forebrain Cul3+/-                      7
+ 4 E14.5     Forebrain Hnrnpu+/-                    6
+ 5 E14.5     Forebrain Kdm6b+/-                     7
+ 6 E14.5     Forebrain Kmt5b+/-                     6
+ 7 E14.5     Forebrain Ptchd1-/y                    3
+ 8 E14.5     Forebrain Setd5+/-                     6
+ 9 E14.5     Forebrain Trip12+/-                    7
+10 E14.5     Forebrain Usp7+/-                      6
+# ℹ 38 more rows
+
+
+Pseudobulk metadata preview:
+              pseudobulk_id     sample multiplex_id  genotype sex     tissue
+    sSL0222_#6__Golgi cells sSL0222_#6      sSL0222  Kmt5b+/-   M Cerebellum
+            sSL0222_#5__MLI sSL0222_#5      sSL0222 Hnrnpu+/-   M Cerebellum
+    sSL0222_#1__Golgi cells sSL0222_#1      sSL0222        WT   M Cerebellum
+    sSL0222_#4__Golgi cells sSL0222_#4      sSL0222    Wac+/-   M Cerebellum
+    sSL0222_#5__Fibroblasts sSL0222_#5      sSL0222 Hnrnpu+/-   M Cerebellum
+    sSL0222_#3__Golgi cells sSL0222_#3      sSL0222   Cul3+/-   M Cerebellum
+            sSL0222_#6__PLI sSL0222_#6      sSL0222  Kmt5b+/-   M Cerebellum
+    sSL0222_#5__Golgi cells sSL0222_#5      sSL0222 Hnrnpu+/-   M Cerebellum
+  sSL0222_#4__Bergmann Glia sSL0222_#4      sSL0222    Wac+/-   M Cerebellum
+  sSL0222_#6__Granule cells sSL0222_#6      sSL0222  Kmt5b+/-   M Cerebellum
+     sSL0222_#6__Astrocytes sSL0222_#6      sSL0222  Kmt5b+/-   M Cerebellum
+           sSL0222_#5__OPCs sSL0222_#5      sSL0222 Hnrnpu+/-   M Cerebellum
+            sSL0222_#6__MLI sSL0222_#6      sSL0222  Kmt5b+/-   M Cerebellum
+            sSL0222_#3__MLI sSL0222_#3      sSL0222   Cul3+/-   M Cerebellum
+  sSL0222_#1__Bergmann Glia sSL0222_#1      sSL0222        WT   M Cerebellum
+  sSL0222_#4__Granule cells sSL0222_#4      sSL0222    Wac+/-   M Cerebellum
+    sSL0222_#2__Golgi cells sSL0222_#2      sSL0222 Ptchd1-/y   M Cerebellum
+ sSL0222_#1__Choroid Plexus sSL0222_#1      sSL0222        WT   M Cerebellum
+           sSL0222_#3__OPCs sSL0222_#3      sSL0222   Cul3+/-   M Cerebellum
+ sSL0222_#4__Purkinje cells sSL0222_#4      sSL0222    Wac+/-   M Cerebellum
+ timepoint      cell_type                               source_file n_cells
+        P4    Golgi cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds     170
+        P4            MLI GSE328363_cb_p4_diet_seurat_RNA_assay.rds      43
+        P4    Golgi cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds     129
+        P4    Golgi cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds      94
+        P4    Fibroblasts GSE328363_cb_p4_diet_seurat_RNA_assay.rds      20
+        P4    Golgi cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds      93
+        P4            PLI GSE328363_cb_p4_diet_seurat_RNA_assay.rds      10
+        P4    Golgi cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds     169
+        P4  Bergmann Glia GSE328363_cb_p4_diet_seurat_RNA_assay.rds       6
+        P4  Granule cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds     108
+        P4     Astrocytes GSE328363_cb_p4_diet_seurat_RNA_assay.rds      13
+        P4           OPCs GSE328363_cb_p4_diet_seurat_RNA_assay.rds      16
+        P4            MLI GSE328363_cb_p4_diet_seurat_RNA_assay.rds      50
+        P4            MLI GSE328363_cb_p4_diet_seurat_RNA_assay.rds      13
+        P4  Bergmann Glia GSE328363_cb_p4_diet_seurat_RNA_assay.rds      22
+        P4  Granule cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds      35
+        P4    Golgi cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds     108
+        P4 Choroid Plexus GSE328363_cb_p4_diet_seurat_RNA_assay.rds       8
+        P4           OPCs GSE328363_cb_p4_diet_seurat_RNA_assay.rds      12
+        P4 Purkinje cells GSE328363_cb_p4_diet_seurat_RNA_assay.rds       4
+
+====================================================
+PSEUDOBULK CREATION FINISHED
+====================================================

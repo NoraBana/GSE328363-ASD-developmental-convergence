@@ -1,0 +1,4 @@
+category	convergence_genes	background_genes	sfari_genes_in_background	sfari_genes_in_convergence	non_sfari_convergence_genes	odds_ratio	pvalue	padj
+SFARI_Cat1	1063	1063	54	54	1009	0	1	1
+SFARI_Cat1_2	1063	1063	187	187	876	0	1	1
+SFARI_Cat1_3	1063	1063	230	230	833	0	1	1
